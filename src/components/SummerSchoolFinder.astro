@@ -1,0 +1,414 @@
+---
+// Summer School Finder (2 Dec 2026): a filterable table of summer programmes for school students in
+// India, from src/data/summer-schools-2027.json. Every fact was checked on the programme's official
+// page on the date in `checked` below. Without JavaScript every row shows; with it, filters narrow it.
+import { z } from 'astro/zod';
+import { formatDateString } from '../lib/deadlines';
+import raw from '../data/summer-schools-2027.json';
+
+const areaLabel: Record<string, string> = {
+  science: 'Science and maths',
+  tech: 'AI, coding and robotics',
+  business: 'Business and entrepreneurship',
+  humanities: 'Humanities, law and social sciences',
+  design: 'Design and the arts',
+  leadership: 'Leadership',
+  research: 'Research projects',
+};
+const modeLabel: Record<string, string> = {
+  residential: 'Residential',
+  day: 'Day programme',
+  online: 'Online',
+  hybrid: 'Campus + online',
+  unknown: 'Format not stated',
+};
+
+const schema = z.array(
+  z.object({
+    id: z.string(),
+    name: z.string().min(3),
+    programme: z.string().min(3),
+    where: z.string().min(3),
+    state: z.string().min(3),
+    mode: z.enum(['residential', 'day', 'online', 'hybrid', 'unknown']),
+    length: z.string().min(3),
+    dates: z.array(z.string().min(3)).min(1),
+    dates_year: z.number().int(),
+    grades: z.string().min(5).max(120),
+    gmin: z.number().int().min(1).max(12),
+    gmax: z.number().int().min(1).max(12),
+    fee: z.string().min(3).max(120),
+    areas: z.array(z.enum(Object.keys(areaLabel) as [string, ...string[]])).min(1),
+    summary: z.string().min(20).max(170),
+    url: z.string().url(),
+    deadline: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+    deadline_note: z.string().optional(),
+    post: z.string().optional(),
+    note: z.string().optional(),
+  }),
+);
+const all = schema.parse(raw);
+// Programmes with 2027 dates first, then the rest; A to Z within each.
+const rows = [...all].sort((a, b) => b.dates_year - a.dates_year || a.name.localeCompare(b.name));
+const states = Array.from(new Set(rows.map((r) => r.state))).sort((a, b) => a.localeCompare(b));
+const n2027 = rows.filter((r) => r.dates_year === 2027).length;
+const grades = [3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
+---
+
+<section class="ss" data-ss aria-labelledby="ss-heading">
+  <h2 id="ss-heading">Find a summer programme</h2>
+  <p class="ss-lead">
+    <strong>{rows.length} programmes</strong>; {n2027} already have 2027 dates. For the others, the last edition's dates are
+    shown so you know roughly when to look. Every link opens the official page.
+  </p>
+
+  <form class="ss-filters js-only" data-ss-form aria-label="Filter summer programmes">
+    <label class="ss-search">
+      <span>Search</span>
+      <input type="search" name="q" placeholder="Name, city or subject" autocomplete="off" />
+    </label>
+    <label>
+      <span>My grade next year</span>
+      <select name="grade">
+        <option value="">Any grade</option>
+        {grades.map((g) => <option value={String(g)}>Grade {g}</option>)}
+      </select>
+    </label>
+    <label>
+      <span>Subject area</span>
+      <select name="area">
+        <option value="">Any subject</option>
+        {Object.entries(areaLabel).map(([k, v]) => <option value={k}>{v}</option>)}
+      </select>
+    </label>
+    <label>
+      <span>Format</span>
+      <select name="mode">
+        <option value="">Any format</option>
+        <option value="residential">Residential (stay on campus)</option>
+        <option value="day">Day programme</option>
+        <option value="online">Online or partly online</option>
+      </select>
+    </label>
+    <label>
+      <span>Where</span>
+      <select name="state">
+        <option value="">Anywhere</option>
+        {states.map((s) => <option value={s}>{s}</option>)}
+      </select>
+    </label>
+    <label class="ss-check">
+      <input type="checkbox" name="y2027" value="1" />
+      <span>2027 dates announced</span>
+    </label>
+    <button type="button" class="btn btn--outline btn--small" data-ss-clear>Clear</button>
+  </form>
+  <p class="ss-count" data-ss-count aria-live="polite"></p>
+
+  <div class="ss-table-wrap">
+    <table class="ss-table">
+      <thead>
+        <tr>
+          <th scope="col">Programme</th>
+          <th scope="col">Who can apply</th>
+          <th scope="col">When</th>
+          <th scope="col">Format and cost</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          rows.map((r) => (
+            <tr
+              data-row
+              id={`ss-${r.id}`}
+              data-text={`${r.name} ${r.programme} ${r.where} ${r.summary} ${r.areas.map((a) => areaLabel[a]).join(' ')}`.toLowerCase()}
+              data-gmin={String(r.gmin)}
+              data-gmax={String(r.gmax)}
+              data-areas={r.areas.join(' ')}
+              data-mode={r.mode}
+              data-state={r.state}
+              data-year={String(r.dates_year)}
+            >
+              <th scope="row" data-label="Programme">
+                <a href={r.url} target="_blank" rel="noopener">
+                  {r.programme} <span class="ss-ext" aria-label="(official site, opens in a new tab)">↗</span>
+                </a>
+                <span class="ss-sub">
+                  {r.name} · {r.where}
+                </span>
+                <span class="ss-summary">{r.summary}</span>
+                {r.post && (
+                  <a class="ss-guide" href={r.post}>
+                    Read my full guide
+                  </a>
+                )}
+              </th>
+              <td data-label="Who can apply">{r.grades}</td>
+              <td data-label="When">
+                {r.dates_year !== 2027 && <span class="ss-past">Last held in {r.dates_year}; 2027 not out yet</span>}
+                {r.dates.map((d) => (
+                  <span class="ss-line">{d}</span>
+                ))}
+                {r.deadline && (
+                  <span class="ss-apply">
+                    Apply by <strong>{formatDateString(r.deadline)}</strong>
+                    {r.deadline_note && <span class="ss-sub">{r.deadline_note}</span>}
+                  </span>
+                )}
+                {r.note && <span class="ss-sub">{r.note}</span>}
+              </td>
+              <td data-label="Format and cost">
+                <span class="ss-mode">{modeLabel[r.mode]}</span>, {r.length}
+                <span class="ss-sub">{r.fee}</span>
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+  <p class="ss-empty" data-ss-empty hidden>No programmes match. Try clearing a filter.</p>
+  <p class="ss-note">
+    Checked on each official page on 2 December 2026. Fees and dates change every year and are not always published early;
+    where a fee is marked 2026, expect the 2027 fee to be similar or a little higher. Always confirm on the official page
+    before you pay.
+  </p>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-ss]').forEach((root) => {
+    const form = root.querySelector<HTMLFormElement>('[data-ss-form]')!;
+    const rows = Array.from(root.querySelectorAll<HTMLTableRowElement>('[data-row]'));
+    const count = root.querySelector<HTMLElement>('[data-ss-count]')!;
+    const empty = root.querySelector<HTMLElement>('[data-ss-empty]')!;
+    const params = new URLSearchParams(location.search);
+    for (const el of Array.from(form.elements) as HTMLInputElement[]) {
+      const v = params.get(el.name);
+      if (v === null) continue;
+      if (el.type === 'checkbox') el.checked = v === el.value;
+      else el.value = v;
+    }
+    function apply() {
+      const f = new FormData(form);
+      const q = String(f.get('q') || '').trim().toLowerCase();
+      const grade = Number(f.get('grade') || 0);
+      const area = String(f.get('area') || '');
+      const mode = String(f.get('mode') || '');
+      const state = String(f.get('state') || '');
+      const y2027 = f.get('y2027') === '1';
+      let shown = 0;
+      for (const r of rows) {
+        const d = r.dataset;
+        const ok =
+          (!q || q.split(/\s+/).every((w) => (d.text || '').includes(w))) &&
+          (!grade || (grade >= Number(d.gmin) && grade <= Number(d.gmax))) &&
+          (!area || (d.areas || '').split(' ').includes(area)) &&
+          (!mode || (mode === 'online' ? d.mode === 'online' || d.mode === 'hybrid' : d.mode === mode)) &&
+          (!state || d.state === state) &&
+          (!y2027 || d.year === '2027');
+        r.hidden = !ok;
+        if (ok) shown++;
+      }
+      count.textContent = shown === rows.length ? `Showing all ${rows.length}` : `${shown} of ${rows.length} match`;
+      empty.hidden = shown > 0;
+      const out = new URLSearchParams();
+      f.forEach((v, k) => v && out.set(k, String(v)));
+      const qs = out.toString();
+      history.replaceState(null, '', qs ? `?${qs}` : location.pathname + location.hash);
+    }
+    form.addEventListener('input', apply);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    root.querySelector('[data-ss-clear]')!.addEventListener('click', () => {
+      form.reset();
+      apply();
+    });
+    apply();
+  });
+</script>
+
+<style>
+  .ss {
+    margin: 2rem 0 2.4rem;
+  }
+  .ss h2 {
+    margin: 0 0 0.3rem;
+  }
+  .ss-lead {
+    margin: 0 0 1rem;
+    color: var(--text-muted);
+  }
+  .ss-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 0.8rem;
+    align-items: flex-end;
+    margin-bottom: 0.5rem;
+  }
+  .ss-filters label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    font-weight: 600;
+    font-size: 0.85rem;
+  }
+  .ss-filters label > span {
+    color: var(--text-muted);
+  }
+  .ss-filters select,
+  .ss-filters input[type='search'] {
+    font: inherit;
+    font-weight: 400;
+    font-size: 0.95rem;
+    min-height: 40px;
+    padding: 0.3rem 0.6rem;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    color: var(--text);
+  }
+  .ss-search {
+    flex: 1 1 100%;
+  }
+  .ss-search input {
+    width: 100%;
+    font-size: 1.05rem;
+    min-height: 46px;
+  }
+  .ss-filters .ss-check {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 40px;
+  }
+  .ss-check input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--blue);
+  }
+  .ss-count {
+    margin: 0.3rem 0 0.6rem;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+  }
+  .ss-table-wrap {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .ss-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.93rem;
+    margin: 0;
+  }
+  .ss-table thead th {
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    background: var(--bg-soft);
+    padding: 0.6rem 0.8rem;
+  }
+  .ss-table td,
+  .ss-table tbody th {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.7rem 0.8rem;
+    border-top: 1px solid var(--border);
+    font-weight: 400;
+  }
+  .ss-table tbody th {
+    width: 34%;
+  }
+  .ss-table tbody th > a:first-child {
+    font-weight: 700;
+  }
+  .ss-sub,
+  .ss-summary,
+  .ss-line,
+  .ss-past {
+    display: block;
+  }
+  .ss-sub {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+  .ss-summary {
+    font-size: 0.88rem;
+    margin-top: 0.25rem;
+  }
+  .ss-guide {
+    display: inline-block;
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  .ss-past {
+    color: var(--gold-text);
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+  .ss-apply {
+    display: block;
+    margin-top: 0.35rem;
+    color: var(--gold-text);
+  }
+  .ss-mode {
+    font-weight: 600;
+  }
+  .ss-ext {
+    font-size: 0.85em;
+    opacity: 0.75;
+  }
+  .ss-empty {
+    color: var(--text-muted);
+    padding: 1rem 0;
+  }
+  .ss-note {
+    margin-top: 0.8rem;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+  }
+  @media (max-width: 760px) {
+    .ss-table thead {
+      display: none;
+    }
+    .ss-table,
+    .ss-table tbody,
+    .ss-table tr,
+    .ss-table td,
+    .ss-table tbody th {
+      display: block;
+      width: 100%;
+    }
+    .ss-table tr {
+      border-top: 1px solid var(--border);
+      padding: 0.6rem 0.2rem;
+    }
+    .ss-table tr[hidden] {
+      display: none;
+    }
+    .ss-table td,
+    .ss-table tbody th {
+      border: 0;
+      padding: 0.2rem 0.8rem;
+    }
+    .ss-table td::before {
+      content: attr(data-label);
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .ss-filters label {
+      flex: 1 1 45%;
+    }
+    .ss-filters .ss-search {
+      flex: 1 1 100%;
+    }
+  }
+</style>

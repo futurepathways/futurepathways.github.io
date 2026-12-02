@@ -96,6 +96,8 @@ const opportunityFields = {
   mode: z.enum(['online', 'in-person', 'hybrid']).optional(),
   cost: z.enum(['free', 'paid']).optional(),
   apply_link: z.string().url().optional(),
+  // Shows a filterable table under the post body (2 Dec 2026). 'summer-2027' = src/data/summer-schools-2027.json.
+  finder: z.enum(['summer-2027']).optional(),
 };
 
 type Common = z.infer<z.ZodObject<typeof commonFields>>;

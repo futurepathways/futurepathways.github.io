@@ -28,6 +28,7 @@ function byMonth(list: DatedItem[]): [string, DatedItem[]][] {
   return Array.from(m.entries());
 }
 const monthLabel = (key: string) => `${monthNames[+key.slice(5, 7) - 1]} ${key.slice(0, 4)}`;
+const shortLabel = (key: string) => `${monthNames[+key.slice(5, 7) - 1].slice(0, 3)} ${key.slice(0, 4)}`;
 const upcomingMonths = byMonth(upcoming);
 const pastMonths = byMonth(past);
 const kicker = (it: DatedItem) =>
@@ -50,7 +51,34 @@ const kicker = (it: DatedItem) =>
       <a href="#past">Past dates ({past.length})</a>
     </p>
 
+    <div class="dl-layout">
+    {
+      upcomingMonths.length > 0 && (
+        <aside class="dl-cal" aria-labelledby="dl-cal-heading">
+          <h2 id="dl-cal-heading" class="dl-cal-title">Calendar</h2>
+          <nav aria-label="Show one month">
+            <ul data-cal>
+              <li>
+                <a href="#upcoming" data-cal-month="" aria-current="true">
+                  <span class="dl-full">All months</span><span class="dl-short">All</span> <span class="dl-n">({upcoming.length})</span>
+                </a>
+              </li>
+              {upcomingMonths.map(([key, list]) => (
+                <li>
+                  <a href={`#m-${key}`} data-cal-month={key}>
+                    <span class="dl-full">{monthLabel(key)}</span><span class="dl-short">{shortLabel(key)}</span>{' '}
+                    <span class="dl-n">({list.length})</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </aside>
+      )
+    }
+    <div class="dl-main">
     <h2 id="upcoming" class="part-heading">Upcoming</h2>
+    <p class="dl-showing" data-cal-showing hidden aria-live="polite"></p>
     {
       upcoming.length === 0 && (
         <p class="note">
@@ -60,7 +88,7 @@ const kicker = (it: DatedItem) =>
     }
     {
       upcomingMonths.map(([key, list]) => (
-        <section class="month">
+        <section class="month" id={`m-${key}`} data-month={key}>
           <h3>{monthLabel(key)}</h3>
           <ul class="deadline-list">
             {list.map((it) => (
@@ -94,7 +122,7 @@ const kicker = (it: DatedItem) =>
 
     {
       rolling.length > 0 && (
-        <section class="month" id="rolling">
+        <section class="month" id="rolling" data-cal-other>
           <h2 class="part-heading">No fixed deadline (rolling)</h2>
           <ul class="deadline-list">
             {rolling.map((p) => (
@@ -117,7 +145,7 @@ const kicker = (it: DatedItem) =>
       )
     }
 
-    <details class="past" id="past" open={upcoming.length === 0}>
+    <details class="past" id="past" open={upcoming.length === 0} data-cal-other>
       <summary>Past dates ({past.length})</summary>
       <p class="prose past-intro">
         Dates that have gone by, newest first. They show how each cycle runs, so you can plan the next one. A
@@ -157,14 +185,185 @@ const kicker = (it: DatedItem) =>
       Want to see these with filters? Go to <a href="/opportunities/?sort=deadline">Internships &amp; Opportunities</a> or
       <a href="/universities/?sort=deadline">Universities</a> and sort by deadline.
     </p>
+    </div>
+    </div>
   </div>
 </Base>
 
 <script>
   import '../scripts/deadlines';
+
+  // Calendar (2 Dec 2026): pick a month to see only that month's dates; "All months" shows everything.
+  // The choice is kept in the address (?month=2026-12) so it can be shared. Without JavaScript the
+  // links simply jump to each month.
+  const cal = document.querySelector<HTMLElement>('[data-cal]');
+  if (cal) {
+    const links = Array.from(cal.querySelectorAll<HTMLAnchorElement>('[data-cal-month]'));
+    const months = Array.from(document.querySelectorAll<HTMLElement>('[data-month]'));
+    const others = Array.from(document.querySelectorAll<HTMLElement>('[data-cal-other]'));
+    const showing = document.querySelector<HTMLElement>('[data-cal-showing]')!;
+    const show = (key: string, push: boolean) => {
+      if (key && !months.some((m) => m.dataset.month === key)) key = '';
+      for (const m of months) m.hidden = !!key && m.dataset.month !== key;
+      for (const o of others) o.hidden = !!key;
+      for (const a of links) {
+        if (a.dataset.calMonth === key) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      }
+      const active = links.find((a) => a.dataset.calMonth === key);
+      if (key && active) {
+        showing.hidden = false;
+        showing.textContent = `Showing ${active.querySelector('.dl-full')!.textContent} only. Choose All months to see every date.`;
+        active.scrollIntoView({ block: 'nearest', inline: 'center' });
+      } else {
+        showing.hidden = true;
+      }
+      if (push) {
+        const url = new URL(location.href);
+        if (key) url.searchParams.set('month', key);
+        else url.searchParams.delete('month');
+        url.hash = '';
+        history.replaceState(null, '', url);
+      }
+    };
+    for (const a of links) {
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        show(a.dataset.calMonth || '', true);
+        document.getElementById('upcoming')!.scrollIntoView({ block: 'start' });
+      });
+    }
+    show(new URLSearchParams(location.search).get('month') || '', false);
+  }
 </script>
 
 <style>
+  .dl-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 230px;
+    gap: 2rem;
+    align-items: start;
+  }
+  .dl-main {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+  }
+  .dl-cal {
+    grid-column: 2;
+    grid-row: 1;
+    position: sticky;
+    top: 7rem;
+    margin-top: 1.6rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.9rem 0.8rem;
+    background: var(--surface);
+  }
+  .dl-cal-title {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin: 0 0 0.5rem 0.4rem;
+  }
+  .dl-cal ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+  .dl-cal a {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.45rem 0.6rem;
+    border-radius: var(--radius-sm);
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .dl-cal a:hover {
+    background: var(--bg-soft);
+  }
+  .dl-cal a[aria-current='true'] {
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .dl-n {
+    color: var(--text-muted);
+    font-weight: 400;
+  }
+  .dl-cal a[aria-current='true'] .dl-n {
+    color: inherit;
+  }
+  .dl-short {
+    display: none;
+  }
+  #upcoming {
+    scroll-margin-top: 7.5rem;
+  }
+  .dl-showing {
+    margin: 0.6rem 0 0;
+    color: var(--text-muted);
+  }
+  [data-month][hidden],
+  [data-cal-other][hidden] {
+    display: none;
+  }
+  /* Phones and small tablets: the calendar becomes a row of month chips above the list. */
+  @media (max-width: 899px) {
+    .dl-layout {
+      display: block;
+    }
+    .dl-cal {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      margin: 0.8rem -1rem 0;
+      padding: 0.5rem 1rem;
+      border: 0;
+      border-bottom: 1px solid var(--border);
+      border-radius: 0;
+      background: var(--bg);
+    }
+    .dl-cal-title {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+    }
+    .dl-cal ul {
+      flex-direction: row;
+      overflow-x: auto;
+      gap: 0.4rem;
+      scrollbar-width: none;
+    }
+    .dl-cal a {
+      white-space: nowrap;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.35rem 0.8rem;
+      min-height: 40px;
+      align-items: center;
+    }
+    .dl-full {
+      display: none;
+    }
+    .dl-short {
+      display: inline;
+    }
+  }
+  /* 800-899px: the site header is sticky here (Header.astro), so sit the chips just under it. */
+  @media (min-width: 800px) and (max-width: 899px) {
+    .dl-cal {
+      top: 153px;
+    }
+  }
   .jump {
     display: flex;
     flex-wrap: wrap;

@@ -59,6 +59,7 @@ export interface Post {
   opportunity: OpportunityInfo | null;
   glance: Glance | null;
   faq: { q: string; a: string }[];
+  finder: string | null;
   body: string;
 }
 
@@ -217,6 +218,7 @@ function normalise(entry: AnyEntry): Post {
     opportunity,
     glance: (d.glance as Glance | undefined) ?? null,
     faq: (d.faq as { q: string; a: string }[] | undefined) ?? [],
+    finder: (d.finder as string | undefined) ?? null,
     body: entry.body ?? '',
   };
 }
