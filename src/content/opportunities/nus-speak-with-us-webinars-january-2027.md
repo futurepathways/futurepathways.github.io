@@ -39,16 +39,16 @@ published_date: 2026-12-03
 
 NUS runs a separate session for each group of qualifications. Register only for the one that matches yours.
 
-| Your qualification | Date and time (India) | Register |
+| Your qualification | Date and time (India) | Register on Zoom |
 |---|---|---|
-| Indian Standard 12: CBSE or ISC (Class 12) | Friday 15 January 2027, 7 to 8 pm (9:30 to 10:30 pm Singapore) | [qrstud.io/nus150127](https://qrstud.io/nus150127) |
-| International A Levels (including Cambridge) or IB Diploma | Friday 22 January 2027, 7 to 8 pm (9:30 to 10:30 pm Singapore) | [qrstud.io/nus220127](https://qrstud.io/nus220127) |
+| Indian Standard 12: CBSE or ISC (Class 12) | Friday 15 January 2027, 7 to 8 pm (9:30 to 10:30 pm Singapore) | [Register for 15 January](https://nus-sg.zoom.us/webinar/register/WN_F80LwgtkTM6OFjYqIwDkhA) (or the poster link [qrstud.io/nus150127](https://qrstud.io/nus150127)) |
+| International A Levels (including Cambridge) or IB Diploma | Friday 22 January 2027, 7 to 8 pm (9:30 to 10:30 pm Singapore) | [Register for 22 January](https://nus-sg.zoom.us/webinar/register/WN_v9akubTDSU-cNTmiWi41Pg) (or the poster link [qrstud.io/nus220127](https://qrstud.io/nus220127)) |
 
 ## How to register
 
 1. **Make a free Zoom account first** at [zoom.us/signup](https://zoom.us/signup), using your own email address. NUS asks every participant to have one.
 2. **Register for your session** with the link above, using the **same email address** as your Zoom account. Registrations made with a different email can fail.
-3. Zoom normally sends a confirmation email with your joining link. Keep it for the day.
+3. After you register, Zoom sends a confirmation email with your joining link. Keep it for the day.
 
 ## Questions worth asking
 

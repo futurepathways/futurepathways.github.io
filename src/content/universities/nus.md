@@ -29,11 +29,11 @@ key_dates:
   - date: 2027-01-15
     label: "NUS Speak-With-Us webinar for Indian Standard 12 (CBSE, ISC) applicants, 7 to 8 pm IST"
     note: "Free, on Zoom. Make a free Zoom account first, then register with the same email."
-    url: "https://qrstud.io/nus150127"
+    url: "https://nus-sg.zoom.us/webinar/register/WN_F80LwgtkTM6OFjYqIwDkhA"
   - date: 2027-01-22
     label: "NUS Speak-With-Us webinar for International A Level and IB Diploma applicants, 7 to 8 pm IST"
     note: "Free, on Zoom. Make a free Zoom account first, then register with the same email."
-    url: "https://qrstud.io/nus220127"
+    url: "https://nus-sg.zoom.us/webinar/register/WN_v9akubTDSU-cNTmiWi41Pg"
   - date: 2027-02-17
     label: "Application deadline for 2027 entry"
     note: "Offers for most applicants by the third week of May 2027; all outcomes by July 2027"
