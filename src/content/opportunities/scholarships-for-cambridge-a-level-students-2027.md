@@ -196,7 +196,7 @@ Few Indian universities say how they read Cambridge grades for scholarships. The
 
 Manipal (MAHE) and Christ University also give merit scholarships on Class 12 marks for some programmes, but their pages do not say how Cambridge results are counted, so ask first. BITS Pilani admits A Level students through BITSAT, but gives no scholarship on board marks.
 
-**Get your equivalence certificate early.** Shiv Nadar requires a "UGC equivalence certificate" from Cambridge students, and other universities refer to recognition by the Association of Indian Universities (AIU). Without it, an offer or scholarship can be held up.
+**Get your equivalence certificate early.** Shiv Nadar requires a "UGC equivalence certificate" from Cambridge students. Some universities still mention the Association of Indian Universities (AIU), but since 2025 the University Grants Commission (UGC) issues equivalence for foreign school qualifications, so apply to UGC. Without the certificate, an offer or scholarship can be held up.
 
 ## What I would do now
 
