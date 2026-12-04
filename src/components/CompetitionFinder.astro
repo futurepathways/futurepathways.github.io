@@ -1,0 +1,510 @@
+---
+// Competition Finder (4 Dec 2026): a filterable table of competitions and selective programmes open to
+// school students in India, from src/data/competitions-2027.json. Every fact was checked on the
+// organiser's official page on the date in the note below. Without JavaScript every row shows; with it,
+// filters narrow the list, and rows whose deadline has passed are marked closed on the reader's own date.
+import { z } from 'astro/zod';
+import { formatDateString } from '../lib/deadlines';
+import raw from '../data/competitions-2027.json';
+
+const areaLabel: Record<string, string> = {
+  science: 'Science',
+  maths: 'Maths',
+  coding: 'Coding, tech and robotics',
+  environment: 'Environment and climate',
+  business: 'Business and entrepreneurship',
+  essay: 'Essays, debate and policy',
+  arts: 'Art, writing and film',
+  research: 'Research projects',
+};
+const entryLabel: Record<string, string> = {
+  solo: 'On your own',
+  team: 'As a team',
+  'solo-or-team': 'On your own or in a team',
+  school: 'Through your school',
+  qualifier: 'Through a national round',
+};
+const statusLabel: Record<string, string> = {
+  open: 'Open now',
+  upcoming: 'Opens later this cycle',
+  closed: 'Closed for 2026-27',
+  tba: '2027 dates not out yet',
+};
+
+const schema = z.array(
+  z.object({
+    id: z.string(),
+    title: z.string().min(3),
+    org: z.string().min(2),
+    type: z.enum(['competition', 'programme']),
+    areas: z.array(z.enum(Object.keys(areaLabel) as [string, ...string[]])).min(1),
+    entry: z.enum(['solo', 'team', 'solo-or-team', 'school', 'qualifier']),
+    who: z.string().min(5).max(160),
+    gmin: z.number().int().min(1).max(12),
+    gmax: z.number().int().min(1).max(12),
+    format: z.enum(['online', 'in-person', 'hybrid']),
+    where: z.string().min(3).max(100),
+    cost: z.enum(['free', 'paid']),
+    cost_note: z.string().min(3).max(110),
+    status: z.enum(['open', 'upcoming', 'closed', 'tba']),
+    deadline: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+    deadline_label: z.string().max(110).optional(),
+    dates: z.array(z.string().min(3)).default([]),
+    next_round: z.string().optional(),
+    summary: z.string().min(30).max(200),
+    prize: z.string().max(110).optional(),
+    url: z.string().url(),
+    post: z.string().optional(),
+    note: z.string().max(170).optional(),
+    sources: z
+      .array(z.object({ label: z.string().min(3), url: z.string().url(), publisher: z.string().min(2), year: z.string() }))
+      .min(1),
+  }),
+);
+const all = schema.parse(raw);
+const rank = { open: 0, upcoming: 1, tba: 2, closed: 3 } as const;
+// Soonest deadline first among open and upcoming; then dates not out; then closed. A to Z within ties.
+const rows = [...all].sort(
+  (a, b) =>
+    rank[a.status] - rank[b.status] ||
+    (a.deadline ?? '9999').localeCompare(b.deadline ?? '9999') ||
+    a.title.localeCompare(b.title),
+);
+const nComp = rows.filter((r) => r.type === 'competition').length;
+const nProg = rows.length - nComp;
+const classes = [6, 7, 8, 9, 10, 11, 12];
+// References: every official page the rows were checked against, grouped by opportunity, A to Z.
+const refs = [...all]
+  .sort((a, b) => a.title.localeCompare(b.title))
+  .flatMap((r) => r.sources.map((s) => ({ ...s, title: r.title })));
+const seen = new Set<string>();
+const references = refs.filter((s) => !seen.has(s.url) && seen.add(s.url));
+---
+
+<section class="cf" data-cf aria-labelledby="cf-heading">
+  <h2 id="cf-heading">Find a competition or programme</h2>
+  <p class="cf-lead">
+    <strong>{nComp} competitions and {nProg} programmes</strong>, soonest deadline first. Closed ones stay on the list
+    with the month the next round usually opens, so you can plan. Every link opens the official page.
+  </p>
+
+  <form class="cf-filters js-only" data-cf-form aria-label="Filter competitions and programmes">
+    <label class="cf-search">
+      <span>Search</span>
+      <input type="search" name="q" placeholder="Name, organiser or subject" autocomplete="off" />
+    </label>
+    <label>
+      <span>My class</span>
+      <select name="cls">
+        <option value="">Any class</option>
+        {classes.map((c) => <option value={String(c)}>Class {c}</option>)}
+      </select>
+    </label>
+    <label>
+      <span>Subject</span>
+      <select name="area">
+        <option value="">Any subject</option>
+        {Object.entries(areaLabel).map(([k, v]) => <option value={k}>{v}</option>)}
+      </select>
+    </label>
+    <label>
+      <span>Type</span>
+      <select name="type">
+        <option value="">Both</option>
+        <option value="competition">Competitions</option>
+        <option value="programme">Programmes</option>
+      </select>
+    </label>
+    <label>
+      <span>How you enter</span>
+      <select name="entry">
+        <option value="">Any way</option>
+        <option value="solo">On my own</option>
+        <option value="team">In a team</option>
+        <option value="school">Through my school</option>
+        <option value="qualifier">Through a national round</option>
+      </select>
+    </label>
+    <label class="cf-check">
+      <input type="checkbox" name="free" value="1" />
+      <span>Free only</span>
+    </label>
+    <label class="cf-check">
+      <input type="checkbox" name="open" value="1" />
+      <span>Open or opening soon</span>
+    </label>
+    <button type="button" class="btn btn--outline btn--small" data-cf-clear>Clear</button>
+  </form>
+  <p class="cf-count" data-cf-count aria-live="polite"></p>
+
+  <div class="cf-table-wrap">
+    <table class="cf-table">
+      <thead>
+        <tr>
+          <th scope="col">Opportunity</th>
+          <th scope="col">Who can enter</th>
+          <th scope="col">Key dates</th>
+          <th scope="col">Entry and cost</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          rows.map((r) => (
+            <tr
+              data-row
+              id={`cf-${r.id}`}
+              data-text={`${r.title} ${r.org} ${r.summary} ${r.where} ${r.areas.map((a) => areaLabel[a]).join(' ')}`.toLowerCase()}
+              data-gmin={String(r.gmin)}
+              data-gmax={String(r.gmax)}
+              data-areas={r.areas.join(' ')}
+              data-type={r.type}
+              data-entry={r.entry}
+              data-cost={r.cost}
+              data-status={r.status}
+              data-deadline={r.deadline ?? ''}
+            >
+              <th scope="row" data-label="Opportunity">
+                <a href={r.url} target="_blank" rel="noopener">
+                  {r.title} <span class="cf-ext" aria-label="(official site, opens in a new tab)">↗</span>
+                </a>
+                <span class="cf-sub">
+                  {r.type === 'programme' ? 'Programme' : 'Competition'} · {r.org}
+                </span>
+                <span class="cf-summary">{r.summary}</span>
+                {r.prize && <span class="cf-sub">Prize: {r.prize}</span>}
+                {r.post && (
+                  <a class="cf-guide" href={r.post}>
+                    Read my full guide
+                  </a>
+                )}
+              </th>
+              <td data-label="Who can enter">{r.who}</td>
+              <td data-label="Key dates">
+                <span class={`cf-status cf-status--${r.status}`} data-cf-status>
+                  {statusLabel[r.status]}
+                </span>
+                {r.deadline && (
+                  <span class="cf-apply">
+                    <strong>{formatDateString(r.deadline)}</strong>
+                    {r.deadline_label && <span class="cf-sub">{r.deadline_label}</span>}
+                  </span>
+                )}
+                {r.dates.map((d) => (
+                  <span class="cf-line">{d}</span>
+                ))}
+                {r.next_round && <span class="cf-sub">{r.next_round}</span>}
+                {r.note && <span class="cf-sub">{r.note}</span>}
+              </td>
+              <td data-label="Entry and cost">
+                <span class="cf-mode">{entryLabel[r.entry]}</span>
+                <span class="cf-sub">{r.where}</span>
+                <span class="cf-line">{r.cost_note}</span>
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+  <p class="cf-empty" data-cf-empty hidden>Nothing matches. Try clearing a filter.</p>
+  <p class="cf-note">
+    Checked on each organiser's official page on 4 December 2026. Dates and fees change every year, and some organisers
+    publish late; always confirm on the official page before you register or pay. Times are in India Standard Time
+    where the organiser gives one.
+  </p>
+
+  <section class="cf-refs" aria-labelledby="cf-refs-heading">
+    <h2 id="cf-refs-heading">References</h2>
+    <p class="cf-note">Official pages each entry was checked against, retrieved on 4 December 2026.</p>
+    <ol>
+      {
+        references.map((s) => (
+          <li>
+            {s.publisher}. ({s.year}). {s.label} [{s.title}].{' '}
+            <a href={s.url} target="_blank" rel="noopener">
+              {s.url}
+            </a>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+</section>
+
+<script>
+  function istToday(): string {
+    return new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
+  }
+  document.querySelectorAll<HTMLElement>('[data-cf]').forEach((root) => {
+    const form = root.querySelector<HTMLFormElement>('[data-cf-form]')!;
+    const rows = Array.from(root.querySelectorAll<HTMLTableRowElement>('[data-row]'));
+    const count = root.querySelector<HTMLElement>('[data-cf-count]')!;
+    const empty = root.querySelector<HTMLElement>('[data-cf-empty]')!;
+    // A row marked open or upcoming whose only deadline has passed is closed now.
+    const today = istToday();
+    for (const r of rows) {
+      const d = r.dataset;
+      if ((d.status === 'open' || d.status === 'upcoming') && d.deadline && d.deadline < today) {
+        d.status = 'closed';
+        const s = r.querySelector<HTMLElement>('[data-cf-status]');
+        if (s) {
+          s.textContent = 'Deadline passed';
+          s.className = 'cf-status cf-status--closed';
+        }
+      }
+    }
+    const params = new URLSearchParams(location.search);
+    for (const el of Array.from(form.elements) as HTMLInputElement[]) {
+      const v = params.get(el.name);
+      if (v === null) continue;
+      if (el.type === 'checkbox') el.checked = v === el.value;
+      else el.value = v;
+    }
+    function apply() {
+      const f = new FormData(form);
+      const q = String(f.get('q') || '').trim().toLowerCase();
+      const cls = Number(f.get('cls') || 0);
+      const area = String(f.get('area') || '');
+      const type = String(f.get('type') || '');
+      const entry = String(f.get('entry') || '');
+      const free = f.get('free') === '1';
+      const open = f.get('open') === '1';
+      let shown = 0;
+      for (const r of rows) {
+        const d = r.dataset;
+        const ok =
+          (!q || q.split(/\s+/).every((w) => (d.text || '').includes(w))) &&
+          (!cls || (cls >= Number(d.gmin) && cls <= Number(d.gmax))) &&
+          (!area || (d.areas || '').split(' ').includes(area)) &&
+          (!type || d.type === type) &&
+          (!entry || (entry === 'solo' || entry === 'team' ? d.entry === entry || d.entry === 'solo-or-team' : d.entry === entry)) &&
+          (!free || d.cost === 'free') &&
+          (!open || d.status === 'open' || d.status === 'upcoming');
+        r.hidden = !ok;
+        if (ok) shown++;
+      }
+      count.textContent = shown === rows.length ? `Showing all ${rows.length}` : `${shown} of ${rows.length} match`;
+      empty.hidden = shown > 0;
+      const out = new URLSearchParams();
+      f.forEach((v, k) => v && out.set(k, String(v)));
+      const qs = out.toString();
+      history.replaceState(null, '', qs ? `?${qs}` : location.pathname + location.hash);
+    }
+    form.addEventListener('input', apply);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    root.querySelector('[data-cf-clear]')!.addEventListener('click', () => {
+      form.reset();
+      apply();
+    });
+    apply();
+  });
+</script>
+
+<style>
+  .cf {
+    margin: 2rem 0 2.4rem;
+  }
+  .cf h2 {
+    margin: 0 0 0.3rem;
+  }
+  .cf-lead {
+    margin: 0 0 1rem;
+    color: var(--text-muted);
+  }
+  .cf-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 0.8rem;
+    align-items: flex-end;
+    margin-bottom: 0.5rem;
+  }
+  .cf-filters label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    font-weight: 600;
+    font-size: 0.85rem;
+  }
+  .cf-filters label > span {
+    color: var(--text-muted);
+  }
+  .cf-filters select,
+  .cf-filters input[type='search'] {
+    font: inherit;
+    font-weight: 400;
+    font-size: 0.95rem;
+    min-height: 40px;
+    padding: 0.3rem 0.6rem;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    color: var(--text);
+  }
+  .cf-search {
+    flex: 1 1 100%;
+  }
+  .cf-search input {
+    width: 100%;
+    font-size: 1.05rem;
+    min-height: 46px;
+  }
+  .cf-filters .cf-check {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 40px;
+  }
+  .cf-check input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--blue);
+  }
+  .cf-count {
+    margin: 0.3rem 0 0.6rem;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+  }
+  .cf-table-wrap {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .cf-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.93rem;
+    margin: 0;
+  }
+  .cf-table thead th {
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    background: var(--bg-soft);
+    padding: 0.6rem 0.8rem;
+  }
+  .cf-table td,
+  .cf-table tbody th {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.7rem 0.8rem;
+    border-top: 1px solid var(--border);
+    font-weight: 400;
+  }
+  .cf-table tbody th {
+    width: 36%;
+  }
+  .cf-table tbody th > a:first-child {
+    font-weight: 700;
+  }
+  .cf-sub,
+  .cf-summary,
+  .cf-line,
+  .cf-status {
+    display: block;
+  }
+  .cf-sub {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+  .cf-summary {
+    font-size: 0.88rem;
+    margin-top: 0.25rem;
+  }
+  .cf-guide {
+    display: inline-block;
+    margin-top: 0.3rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  .cf-status {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  .cf-status--open {
+    color: var(--badge-open-text);
+  }
+  .cf-status--upcoming {
+    color: var(--badge-soon-text);
+  }
+  .cf-status--tba,
+  .cf-status--closed {
+    color: var(--text-muted);
+  }
+  .cf-apply {
+    display: block;
+    margin-top: 0.2rem;
+    color: var(--gold-text);
+  }
+  .cf-mode {
+    font-weight: 600;
+    display: block;
+  }
+  .cf-ext {
+    font-size: 0.85em;
+    opacity: 0.75;
+  }
+  .cf-empty {
+    color: var(--text-muted);
+    padding: 1rem 0;
+  }
+  .cf-refs {
+    margin-top: 2rem;
+  }
+  .cf-refs ol {
+    padding-left: 1.4rem;
+    font-size: 0.88rem;
+  }
+  .cf-refs li {
+    margin: 0.25rem 0;
+    overflow-wrap: anywhere;
+  }
+  .cf-note {
+    margin-top: 0.8rem;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+  }
+  @media (max-width: 760px) {
+    .cf-table thead {
+      display: none;
+    }
+    .cf-table,
+    .cf-table tbody,
+    .cf-table tr,
+    .cf-table td,
+    .cf-table tbody th {
+      display: block;
+      width: 100%;
+    }
+    .cf-table tr {
+      border-top: 1px solid var(--border);
+      padding: 0.6rem 0.2rem;
+    }
+    .cf-table tr[hidden] {
+      display: none;
+    }
+    .cf-table td,
+    .cf-table tbody th {
+      border: 0;
+      padding: 0.2rem 0.8rem;
+    }
+    .cf-table td::before {
+      content: attr(data-label);
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .cf-filters label {
+      flex: 1 1 45%;
+    }
+    .cf-filters .cf-search {
+      flex: 1 1 100%;
+    }
+  }
+</style>

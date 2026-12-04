@@ -1,0 +1,1906 @@
+[
+  {
+    "id": "diamond-challenge",
+    "title": "Diamond Challenge 2027",
+    "org": "University of Delaware (Horn Entrepreneurship)",
+    "type": "competition",
+    "areas": [
+      "business"
+    ],
+    "entry": "team",
+    "who": "High school students aged 14 to 18 on the deadline; teams of 2 to 4 with one adult advisor aged 21 or over",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "Online or local pitch events; final summit in Delaware, USA",
+    "cost": "free",
+    "cost_note": "No entry fee in the official rules; finalists must attend the Delaware summit in person",
+    "status": "open",
+    "deadline": "2027-01-15",
+    "deadline_label": "Submission due (5 pm EST on 14 Jan, which is 3:30 am IST on 15 Jan)",
+    "dates": [
+      "Pitching round invitees told 10 Feb 2027",
+      "Virtual pitch videos and decks due 16 Feb 2027 (US Eastern)",
+      "Virtual track finalists named 9 Mar 2027",
+      "Limitless World Summit 29 to 30 Apr 2027"
+    ],
+    "summary": "Teams build a business or social venture idea, send a 3 to 5 page concept narrative and a 60 second video, then pitch if they advance.",
+    "prize": "More than 100,000 US dollars in awards across the business and social tracks",
+    "url": "https://diamondchallenge.org/competition/",
+    "sources": [
+      {
+        "label": "Diamond Challenge 2026-27 deadlines",
+        "url": "https://horn.udel.edu/deadlines2627",
+        "publisher": "Horn Entrepreneurship, University of Delaware",
+        "year": "2026"
+      },
+      {
+        "label": "2026-27 Diamond Challenge Rules (PDF)",
+        "url": "https://horn.udel.edu/hubfs/2027%20Diamond%20Challenge/26-27%20Diamond%20Challenge%20Rules.pdf",
+        "publisher": "Horn Entrepreneurship, University of Delaware",
+        "year": "2026"
+      },
+      {
+        "label": "The Competition",
+        "url": "https://diamondchallenge.org/competition/",
+        "publisher": "Diamond Challenge",
+        "year": "2026"
+      },
+      {
+        "label": "Diamond Challenge",
+        "url": "https://www.udel.edu/research-innovation/horn/pre-college-programs/diamond-challenge/",
+        "publisher": "University of Delaware",
+        "year": "2026"
+      }
+    ],
+    "note": "Teams choose a business or social innovation track. Finalists must travel to the Delaware summit."
+  },
+  {
+    "id": "blue-ocean-competition",
+    "title": "Blue Ocean Student Entrepreneur Competition 2027",
+    "org": "Blue Ocean Student Entrepreneur Competition",
+    "type": "competition",
+    "areas": [
+      "business"
+    ],
+    "entry": "solo-or-team",
+    "who": "Students enrolled in high school or equivalent (IGCSE, A Level, IB); homeschoolers aged 14 to 18; teams of up to 5",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Free to enter",
+    "status": "open",
+    "deadline": "2027-02-21",
+    "deadline_label": "Pitch video due by midnight on 21 Feb in your own time zone (IST in India)",
+    "dates": [
+      "Top 500 and Top 100 announced 5 Apr 2027",
+      "Top 30 announced 22 Apr 2027",
+      "Top 10 announced 4 May 2027",
+      "Winners announced online 13 May 2027"
+    ],
+    "summary": "Students complete a short online mini-course, then pitch a new business idea in a five minute video. An idea is enough.",
+    "prize": "1st 1,000, 2nd 750, 3rd 500 US dollars; People's Choice 750; regional prizes of 500",
+    "url": "https://blueoceancompetition.org/compete/",
+    "sources": [
+      {
+        "label": "How to compete, timeline, rules and FAQ",
+        "url": "https://blueoceancompetition.org/compete/",
+        "publisher": "Blue Ocean Student Entrepreneur Competition",
+        "year": "2026"
+      },
+      {
+        "label": "Blue Ocean Competition home",
+        "url": "https://blueoceancompetition.org/",
+        "publisher": "Blue Ocean Student Entrepreneur Competition",
+        "year": "2026"
+      }
+    ],
+    "note": "Pitches must be in English and use the Blue Ocean tools. Each student may be on only one entry."
+  },
+  {
+    "id": "ieox-essay-challenge",
+    "title": "IEOx Essay Challenge 2026/27",
+    "org": "International Economics Olympiad (IEO)",
+    "type": "competition",
+    "areas": [
+      "essay",
+      "business",
+      "environment"
+    ],
+    "entry": "solo-or-team",
+    "who": "Middle or secondary school students aged under 20 on 30 Jun 2027; alone or in a team of up to 3; one essay each",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "No fee is mentioned on the official page or in the regulations",
+    "status": "open",
+    "deadline": "2026-12-16",
+    "deadline_label": "Registration and essay due (23:59 UTC on 15 Dec, which is 5:29 am IST on 16 Dec)",
+    "dates": [
+      "Top 40 papers announced 25 to 31 Dec 2026",
+      "Top 5 papers announced 31 Jan 2027",
+      "Online seminar 16 Feb 2027"
+    ],
+    "summary": "Write a 1,500 to 2,000 word essay in English on climate economics, with a 250 to 400 word abstract and APA citations.",
+    "prize": "Top 40 named preliminary winners; top 5 win the Kyoto Protocol 30th Anniversary Award",
+    "url": "https://ieo-official.org/essaychallenge",
+    "sources": [
+      {
+        "label": "IEOx Essay Challenge 2026/27",
+        "url": "https://ieo-official.org/essaychallenge",
+        "publisher": "International Economics Olympiad",
+        "year": "2026"
+      },
+      {
+        "label": "IEOx Essay Challenge 2026/27 Specific Regulations (PDF)",
+        "url": "https://files.ieo-official.org/2026/Essay_Challenge_26_27_Regulations.pdf",
+        "publisher": "International Economics Olympiad",
+        "year": "2026"
+      }
+    ],
+    "note": "Register first; the upload link comes by email after confirmation. The file must not show your name or school."
+  },
+  {
+    "id": "ippf",
+    "title": "International Public Policy Forum (IPPF) 2026-27",
+    "org": "Brewer Foundation with New York University",
+    "type": "competition",
+    "areas": [
+      "essay"
+    ],
+    "entry": "team",
+    "who": "Teams of 3 to 6 full-time high school students (US grades 9 to 12); homeschool teams allowed; any country",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "Written rounds by email and Zoom; finals in New York City, USA",
+    "cost": "paid",
+    "cost_note": "25 US dollars per team; free for teams that register in the Early Bird window",
+    "status": "closed",
+    "dates": [
+      "Qualifying essays were due 13 Oct 2026",
+      "Finals Weekend 16 to 17 Apr 2027, New York"
+    ],
+    "next_round": "2027-28 dates not announced; the contest starts each October with the qualifying essay",
+    "summary": "School teams write a 3,000 word essay on a policy resolution, then debate in writing round by round. The top 8 go to New York.",
+    "prize": "IPPF World Champion wins 10,000 US dollars; finalists get flights, hotel and a stipend",
+    "url": "https://www.ippfdebate.com/",
+    "sources": [
+      {
+        "label": "International Public Policy Forum",
+        "url": "https://www.ippfdebate.com/",
+        "publisher": "Brewer Foundation",
+        "year": "2026"
+      },
+      {
+        "label": "Schedule",
+        "url": "https://www.ippfdebate.com/schedule",
+        "publisher": "Brewer Foundation",
+        "year": "2026"
+      },
+      {
+        "label": "Rules",
+        "url": "https://www.ippfdebate.com/rules",
+        "publisher": "Brewer Foundation",
+        "year": "2026"
+      },
+      {
+        "label": "How to Participate",
+        "url": "https://www.ippfdebate.com/howtoparticipate",
+        "publisher": "Brewer Foundation",
+        "year": "2026"
+      }
+    ],
+    "note": "Essays must be in English with American spelling. Finalist travel covers up to 5 people per team."
+  },
+  {
+    "id": "earth-prize",
+    "title": "The Earth Prize 2027",
+    "org": "The Earth Foundation (Switzerland)",
+    "type": "competition",
+    "areas": [
+      "environment",
+      "business"
+    ],
+    "entry": "solo-or-team",
+    "who": "Ages 13 to 19 in school, homeschool or another education programme; alone or in a team of up to 5",
+    "gmin": 8,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online, open worldwide",
+    "cost": "free",
+    "cost_note": "Free to enter; no payment at any stage",
+    "status": "open",
+    "deadline": "2027-01-10",
+    "deadline_label": "Each student must register by 10 Jan 2027 (no time given)",
+    "dates": [
+      "Earth Prize Blueprint due 31 Jan 2027, 12:00 pm CET (4:30 pm IST)",
+      "Scholars announced 3 Mar 2027",
+      "Regional Winners announced 3 to 9 May 2027",
+      "Online awards ceremony 28 May 2027"
+    ],
+    "summary": "Students design a solution to an environmental problem, with mentoring, and submit it as The Earth Prize Blueprint.",
+    "prize": "Seven Regional Winners get 10,000 US dollars each; prize fund over 100,000 US dollars",
+    "url": "https://www.theearthprize.org/competition",
+    "sources": [
+      {
+        "label": "The Competition: rules, timeline and evaluation criteria",
+        "url": "https://www.theearthprize.org/competition",
+        "publisher": "The Earth Foundation",
+        "year": "2026"
+      },
+      {
+        "label": "The Earth Prize Official Rules",
+        "url": "https://www.theearthprize.org/rules",
+        "publisher": "The Earth Foundation",
+        "year": "2026"
+      }
+    ],
+    "note": "Minors need a parent's or guardian's consent before they can take part. An adult educator is strongly encouraged."
+  },
+  {
+    "id": "science-without-borders",
+    "title": "Science Without Borders Challenge 2027",
+    "org": "Khaled bin Sultan Living Oceans Foundation",
+    "type": "competition",
+    "areas": [
+      "arts",
+      "environment"
+    ],
+    "entry": "solo",
+    "who": "Ages 11 to 19 in primary or secondary school (or homeschool); individual entries only; a teacher sponsor is required",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online entry; semi-finalists post the original artwork to the USA",
+    "cost": "free",
+    "cost_note": "Free to enter",
+    "status": "open",
+    "deadline": "2027-03-02",
+    "deadline_label": "Artwork entry due (11:59 pm US Eastern on 1 Mar, which is 10:29 am IST on 2 Mar)",
+    "dates": [
+      "Judged in two age groups: 11 to 14 and 15 to 19"
+    ],
+    "summary": "Create a hand-made 2D artwork on the 2027 theme 'Navigate with Care' about safe, responsible navigation that protects ocean life.",
+    "prize": "Scholarships of 500, 350 and 200 US dollars per age group; People's Choice 50 US dollars",
+    "url": "https://www.livingoceansfoundation.org/science-without-borders-challenge/",
+    "sources": [
+      {
+        "label": "Science Without Borders Challenge",
+        "url": "https://www.livingoceansfoundation.org/science-without-borders-challenge/",
+        "publisher": "Khaled bin Sultan Living Oceans Foundation",
+        "year": "2026"
+      },
+      {
+        "label": "Contest Rules",
+        "url": "https://www.livingoceansfoundation.org/science-without-borders-challenge/contest-rules-information/",
+        "publisher": "Khaled bin Sultan Living Oceans Foundation",
+        "year": "2026"
+      },
+      {
+        "label": "Submission Form",
+        "url": "https://www.livingoceansfoundation.org/science-without-borders-challenge/submission-form/",
+        "publisher": "Khaled bin Sultan Living Oceans Foundation",
+        "year": "2026"
+      }
+    ],
+    "note": "Only hand-made 2D art (painting, drawing). Digital art, photos and AI work are not accepted."
+  },
+  {
+    "id": "bow-seat-blue-planet",
+    "title": "2027 Blue Planet Awareness Contest",
+    "org": "Bow Seat Creative Action for Conservation",
+    "type": "competition",
+    "areas": [
+      "arts",
+      "environment",
+      "essay"
+    ],
+    "entry": "solo-or-team",
+    "who": "Ages 11 to 18 in middle or high school (or homeschool), any country; alone or in a group of any size",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Free to enter",
+    "status": "open",
+    "deadline": "2027-06-08",
+    "deadline_label": "Entry due (11:59 pm US Eastern on 7 Jun, which is 9:29 am IST on 8 Jun)",
+    "dates": [
+      "Junior Division ages 11 to 14; Senior Division ages 15 to 18",
+      "Winners announced Nov 2027"
+    ],
+    "summary": "Respond to the 2027 theme 'Nature of Truth: Environmentalism in an Age of Disinformation' through art, writing, poetry, film, music or multimedia.",
+    "prize": "Cash awards of up to 1,000 US dollars",
+    "url": "https://bowseat.org/programs/blue-planet-awareness-contest/how-to-enter/",
+    "sources": [
+      {
+        "label": "Rules and Eligibility",
+        "url": "https://bowseat.org/programs/blue-planet-awareness-contest/rules-eligibility/",
+        "publisher": "Bow Seat Creative Action for Conservation",
+        "year": "2026"
+      },
+      {
+        "label": "How to Enter",
+        "url": "https://bowseat.org/programs/blue-planet-awareness-contest/how-to-enter/",
+        "publisher": "Bow Seat Creative Action for Conservation",
+        "year": "2026"
+      },
+      {
+        "label": "FAQs",
+        "url": "https://bowseat.org/programs/blue-planet-awareness-contest/faqs/",
+        "publisher": "Bow Seat Creative Action for Conservation",
+        "year": "2026"
+      },
+      {
+        "label": "Submission portal",
+        "url": "https://bowseat.secure-platform.com/a/page/home/submit-blue-planet-awareness",
+        "publisher": "Bow Seat Creative Action for Conservation",
+        "year": "2026"
+      }
+    ],
+    "note": "Needs an adult sponsor; under 13s need parent consent. AI-generated work is disqualified. One entry per category."
+  },
+  {
+    "id": "sjwp-india",
+    "title": "Stockholm Junior Water Prize India",
+    "org": "IIT Madras (AquaMAP) with Stockholm Water Foundation",
+    "type": "competition",
+    "areas": [
+      "science",
+      "environment",
+      "research"
+    ],
+    "entry": "qualifier",
+    "who": "Classes 9 to 12, aged 15 or over, not at university; alone or in a pair",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "Online application; finale at IIT Madras, Chennai; winner goes to Stockholm",
+    "cost": "free",
+    "cost_note": "No fee is mentioned on the official pages",
+    "status": "tba",
+    "dates": [
+      "Last round (2026) closed 31 Mar 2026",
+      "International final at World Water Week, Stockholm, each August"
+    ],
+    "next_round": "2027 dates not announced; recent India rounds closed between March and April",
+    "summary": "Students submit a water research project (up to 22 pages). The national champion represents India at the international final in Stockholm.",
+    "prize": "Top 25 exhibit at IIT Madras; national champion goes to Stockholm",
+    "url": "https://sjwpindia.in/",
+    "sources": [
+      {
+        "label": "Stockholm Junior Water Prize India",
+        "url": "https://sjwpindia.in/",
+        "publisher": "SJWP India (IIT Madras)",
+        "year": "2026"
+      },
+      {
+        "label": "SJWP India application portal",
+        "url": "https://czeroc.iitm.ac.in/stockholm/",
+        "publisher": "IIT Madras",
+        "year": "2026"
+      },
+      {
+        "label": "Stockholm Junior Water Prize",
+        "url": "https://stockholmwaterfoundation.org/stockholm-junior-water-prize/",
+        "publisher": "Stockholm Water Foundation",
+        "year": "2026"
+      },
+      {
+        "label": "IIT Madras invites applications for Global Water Challenge",
+        "url": "https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-invites-applications-global-water-challenge",
+        "publisher": "IIT Madras",
+        "year": "2024"
+      }
+    ],
+    "note": "The application portal is up, but 2027 dates are not posted yet. Check sjwpindia.in from February."
+  },
+  {
+    "id": "zayed-global-high-schools",
+    "title": "Zayed Sustainability Prize: Global High Schools",
+    "org": "Zayed Sustainability Prize (UAE)",
+    "type": "competition",
+    "areas": [
+      "environment"
+    ],
+    "entry": "school",
+    "who": "High or secondary schools serving students aged 11 to 19; students write the entry with school management support",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online entry; awards ceremony in Abu Dhabi, UAE",
+    "cost": "free",
+    "cost_note": "No entry fee mentioned",
+    "status": "closed",
+    "dates": [
+      "2027 cycle entries closed 22 Jun 2026",
+      "2027 finalists named 28 Sep 2026",
+      "Winners announced 12 Jan 2027, Abu Dhabi"
+    ],
+    "next_round": "Next cycle not announced; the last call ran from 26 Jan to 22 Jun 2026",
+    "summary": "A school proposes a student-led project on health, food, energy or water that can run within one to two years. One winner per world region.",
+    "prize": "Up to 150,000 US dollars per regional winning school (India is in South Asia)",
+    "url": "https://zayedsustainabilityprize.com/en/apply/categories/global-high-schools",
+    "sources": [
+      {
+        "label": "Global High Schools category",
+        "url": "https://zayedsustainabilityprize.com/en/apply/categories/global-high-schools",
+        "publisher": "Zayed Sustainability Prize",
+        "year": "n.d."
+      },
+      {
+        "label": "FAQ",
+        "url": "https://zayedsustainabilityprize.com/en/faq",
+        "publisher": "Zayed Sustainability Prize",
+        "year": "2026"
+      },
+      {
+        "label": "News",
+        "url": "https://zayedsustainabilityprize.com/news",
+        "publisher": "Zayed Sustainability Prize",
+        "year": "2026"
+      },
+      {
+        "label": "Corporate Brochure 2025-2026 (PDF)",
+        "url": "https://zayedsustainabilityprize.com/-/media/new-zsp/download/2025/zayed-sustainability-prize---corporate-brochure---english.pdf",
+        "publisher": "Zayed Sustainability Prize",
+        "year": "2025"
+      }
+    ],
+    "note": "The school applies, not an individual student. Projects must be student-led, not school admin or teaching reforms."
+  },
+  {
+    "id": "cern-beamline-for-schools-2027",
+    "title": "Beamline for Schools 2027",
+    "org": "CERN, with DESY and ELSA (University of Bonn)",
+    "type": "competition",
+    "areas": [
+      "science",
+      "research"
+    ],
+    "entry": "team",
+    "who": "School students worldwide, or in the gap before university; teams of 5 or more with an adult coach",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "Online proposal; winners run their experiment at CERN, DESY or ELSA",
+    "cost": "free",
+    "cost_note": "Free to enter. Winning teams' travel, stay and meals are covered",
+    "status": "open",
+    "deadline": "2027-03-13",
+    "deadline_label": "Proposal due (23:59 Geneva time on 12 Mar = 4:29 am IST on 13 Mar)",
+    "dates": [
+      "Submissions opened 1 Dec 2026",
+      "Winners announced Jun 2027",
+      "Winning teams' experiments late Sep 2027"
+    ],
+    "summary": "Teams propose a particle physics experiment in up to 1,000 words. The winners run it on a real beamline at CERN, DESY or ELSA.",
+    "prize": "A trip to run your own experiment on a particle accelerator beamline",
+    "url": "https://beamlineforschools.cern/how-to-take-part",
+    "sources": [
+      {
+        "label": "How to take part",
+        "url": "https://beamlineforschools.cern/how-to-take-part",
+        "publisher": "CERN",
+        "year": "2026"
+      },
+      {
+        "label": "BL4S FAQs",
+        "url": "https://beamlineforschools.cern/faqs/",
+        "publisher": "CERN",
+        "year": "2026"
+      },
+      {
+        "label": "BL4S home",
+        "url": "https://beamlineforschools.cern/",
+        "publisher": "CERN",
+        "year": "2026"
+      },
+      {
+        "label": "Students from Bangladesh, India, Türkiye, the UK and the USA win the 13th edition of BL4S",
+        "url": "https://home.cern/students-from-bangladesh-india-turkiye-the-uk-and-the-usa-win-the-13th-edition-of-beamline-for-schools/",
+        "publisher": "CERN",
+        "year": "2026"
+      }
+    ],
+    "note": "Under 16s can enter with parental consent, but only students aged 16 or over on arrival can travel if the team wins."
+  },
+  {
+    "id": "genius-olympiad-2027",
+    "title": "GENIUS Olympiad 2027",
+    "org": "Terra Science and Education",
+    "type": "competition",
+    "areas": [
+      "environment",
+      "science",
+      "coding",
+      "business",
+      "arts"
+    ],
+    "entry": "solo-or-team",
+    "who": "Grades 8 to 12 worldwide, aged 13+ at the event; 1 to 3 students per project depending on discipline",
+    "gmin": 8,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "Online application; finals at St. John Fisher University, Rochester, NY, USA",
+    "cost": "paid",
+    "cost_note": "75 US dollars per project to apply; 695 US dollars per finalist and per chaperone",
+    "status": "upcoming",
+    "deadline": "2027-03-01",
+    "deadline_label": "Application due (9:00 am US EST = 7:30 pm IST on 1 Mar)",
+    "dates": [
+      "Applications open 15 Dec 2026 (tentative)",
+      "Finalists announced 25 Mar 2027",
+      "Finalist registration by 5 May 2027",
+      "Finals 7 to 12 Jun 2027 in Rochester, New York"
+    ],
+    "summary": "An international olympiad for projects on environmental issues. Disciplines include science, AI, coding, robotics, business, art, music, short film and speech.",
+    "url": "https://geniusolympiad.org/",
+    "sources": [
+      {
+        "label": "GENIUS Olympiad home and key dates",
+        "url": "https://geniusolympiad.org/",
+        "publisher": "GENIUS Olympiad (Terra Science and Education)",
+        "year": "2026"
+      },
+      {
+        "label": "GENIUS Olympiad 2027 tentative schedule (PDF)",
+        "url": "https://geniuscountries.s3.us-east-2.amazonaws.com/GENIUS_Schedule.pdf",
+        "publisher": "GENIUS Olympiad (Terra Science and Education)",
+        "year": "2026"
+      },
+      {
+        "label": "Application rules (PDF)",
+        "url": "https://geniuscountries.s3.us-east-2.amazonaws.com/GENIUS_Rules.pdf",
+        "publisher": "GENIUS Olympiad (Terra Science and Education)",
+        "year": "n.d."
+      },
+      {
+        "label": "Disciplines",
+        "url": "https://geniusolympiad.org/disciplines.html",
+        "publisher": "GENIUS Olympiad (Terra Science and Education)",
+        "year": "2026"
+      },
+      {
+        "label": "Global partners",
+        "url": "https://geniusolympiad.org/global.html",
+        "publisher": "GENIUS Olympiad (Terra Science and Education)",
+        "year": "2026"
+      }
+    ],
+    "note": "Finalists must present in person. Students under 18 need an adult chaperone, who also registers and pays the fee."
+  },
+  {
+    "id": "biea-stem-youth-innovation-competition-2027",
+    "title": "2027 BIEA International STEM Youth Innovation Competition",
+    "org": "British International Education Association (BIEA)",
+    "type": "competition",
+    "areas": [
+      "science",
+      "environment"
+    ],
+    "entry": "team",
+    "who": "Ages 6 to 18 (undergraduates also welcome); teams of 3 to 5, no solo entries; every member needs a BIEA STEM Star",
+    "gmin": 1,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "Online report; finalist showcase in London, UK",
+    "cost": "paid",
+    "cost_note": "25 pounds per student for the required BIEA STEM Star Project (UK students exempt)",
+    "status": "open",
+    "deadline": "2027-01-31",
+    "deadline_label": "International teams: report due and STEM Star registration",
+    "dates": [
+      "Online finalist panels Mar to Apr 2027",
+      "International Final and Showcase, London, 6 Jul 2027",
+      "Youth Voice Forum, UCL, London, 7 Jul 2027"
+    ],
+    "summary": "Teams design a solution to overfishing, for one stage from sea to table, and write a report. The 2027 theme is 'Ocean Balance, Fish Forward'.",
+    "url": "https://bieacompetition.org.uk/2027-competition/",
+    "sources": [
+      {
+        "label": "2027 Competition",
+        "url": "https://bieacompetition.org.uk/2027-competition/",
+        "publisher": "British International Education Association",
+        "year": "2026"
+      },
+      {
+        "label": "BIEA Competition home",
+        "url": "https://bieacompetition.org.uk/",
+        "publisher": "British International Education Association",
+        "year": "2026"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://bieacompetition.org.uk/faq/",
+        "publisher": "British International Education Association",
+        "year": "n.d."
+      }
+    ],
+    "note": "Timeline is marked subject to change. The FAQ says no travel subsidy is offered for the London final."
+  },
+  {
+    "id": "regeneron-isef-2027-iris",
+    "title": "Regeneron ISEF 2027 (India route: IRIS National Fair 2026-27)",
+    "org": "Society for Science; IRIS National Fair (EXSTEMPLAR) in India",
+    "type": "competition",
+    "areas": [
+      "science",
+      "research"
+    ],
+    "entry": "qualifier",
+    "who": "Grades 9 to 12, under 20 on 1 May 2027. IRIS: Indian-origin students at schools in India; solo or pair",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "IRIS National Fair in India; ISEF at Los Angeles Convention Center, USA",
+    "cost": "paid",
+    "cost_note": "IRIS fee 5,000 rupees plus tax per project; EWS fee waiver available",
+    "status": "closed",
+    "dates": [
+      "IRIS submissions closed 13 Oct 2026",
+      "IRIS National Fair: site says Nov 2026 in one place, Jan to Feb 2027 in another",
+      "Regeneron ISEF 8 to 14 May 2027, Los Angeles"
+    ],
+    "next_round": "Next IRIS cycle (for ISEF 2028) likely opens around 1 Aug 2027",
+    "summary": "The world's largest school science and engineering fair. Students in India reach it by winning at the IRIS National Fair with an original research project.",
+    "url": "https://iris.exstemplar.com/",
+    "sources": [
+      {
+        "label": "IRIS National Fair",
+        "url": "https://iris.exstemplar.com/",
+        "publisher": "EXSTEMPLAR Education Linkers Foundation",
+        "year": "2026"
+      },
+      {
+        "label": "Regeneron ISEF",
+        "url": "https://www.societyforscience.org/isef/",
+        "publisher": "Society for Science",
+        "year": "2026"
+      },
+      {
+        "label": "ISEF FAQ",
+        "url": "https://www.societyforscience.org/isef/faq/",
+        "publisher": "Society for Science",
+        "year": "n.d."
+      },
+      {
+        "label": "Rules for All Projects",
+        "url": "https://www.societyforscience.org/isef/international-rules/rules-for-all-projects/",
+        "publisher": "Society for Science",
+        "year": "2026"
+      }
+    ],
+    "note": "IRIS is open to classes 5 to 12, but only students in classes 9 to 12 can go on to ISEF. Students must be of Indian origin."
+  },
+  {
+    "id": "conrad-challenge-2026-27",
+    "title": "Conrad Challenge 2026-2027",
+    "org": "Space Center Houston",
+    "type": "competition",
+    "areas": [
+      "business",
+      "science"
+    ],
+    "entry": "team",
+    "who": "Ages 13 to 18; teams of 2 to 5 with a coach aged 18+; international teams welcome",
+    "gmin": 8,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "Online stages; Innovation Summit at Space Center Houston, Texas, USA",
+    "cost": "paid",
+    "cost_note": "First stage free; Innovation Stage 499 USD a team; Summit 499 USD a guest; aid available",
+    "status": "closed",
+    "dates": [
+      "Activation and Lean Canvas stage ran 27 Aug to 29 Oct 2026",
+      "Innovation Stage due 7 Jan 2027, 11:59 pm CT (11:29 am IST on 8 Jan), for teams already in",
+      "Finalists announced Feb 2027",
+      "Innovation Summit 21 to 24 Apr 2027, Houston"
+    ],
+    "next_round": "Next season usually opens in late Aug (2026-27 opened 27 Aug 2026)",
+    "summary": "Teams invent a product that solves a real problem and write a business plan. Finalists pitch at the Innovation Summit in Houston.",
+    "url": "https://conrad.spacecenter.org/the-challenge/rules-and-regulations/",
+    "sources": [
+      {
+        "label": "Rules and Regulations",
+        "url": "https://conrad.spacecenter.org/the-challenge/rules-and-regulations/",
+        "publisher": "Space Center Houston",
+        "year": "2026"
+      },
+      {
+        "label": "2026-2027 Conrad Challenge Student Guide (PDF)",
+        "url": "https://conrad.spacecenter.org/wp-content/uploads/2026/08/2026-2027-Conrad-Challenge-Student-Guide-Official.pdf",
+        "publisher": "Space Center Houston",
+        "year": "2026"
+      }
+    ],
+    "note": "New teams cannot join this season. All submissions must be in English."
+  },
+  {
+    "id": "breakthrough-junior-challenge",
+    "title": "Breakthrough Junior Challenge",
+    "org": "Breakthrough Prize Foundation",
+    "type": "competition",
+    "areas": [
+      "science",
+      "maths"
+    ],
+    "entry": "solo",
+    "who": "Ages 13 to 18 (2026 rules); individuals only; parent's permission if under 18",
+    "gmin": 8,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Free to enter",
+    "status": "closed",
+    "dates": [
+      "2026 entries closed 15 Sep 2026",
+      "Popular Vote 24 Nov to 9 Dec 2026",
+      "Finalists announced 10 Dec 2026"
+    ],
+    "next_round": "2027 dates not announced; the 2026 round opened on 11 May",
+    "summary": "Students make a video of up to 2 minutes explaining a big idea in physics, life sciences or mathematics.",
+    "prize": "250,000 USD scholarship, 50,000 USD for a teacher, 100,000 USD science lab for the school",
+    "url": "https://breakthroughjuniorchallenge.org/",
+    "sources": [
+      {
+        "label": "Breakthrough Junior Challenge home",
+        "url": "https://breakthroughjuniorchallenge.org/",
+        "publisher": "Breakthrough Prize Foundation",
+        "year": "2026"
+      },
+      {
+        "label": "Official rules",
+        "url": "https://breakthroughjuniorchallenge.org/rules",
+        "publisher": "Breakthrough Prize Foundation",
+        "year": "2026"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://breakthroughjuniorchallenge.org/faq",
+        "publisher": "Breakthrough Prize Foundation",
+        "year": "2026"
+      }
+    ],
+    "note": "Chemistry and computing topics count only if they link clearly to physics, life sciences or maths."
+  },
+  {
+    "id": "nasa-space-apps-challenge",
+    "title": "NASA International Space Apps Challenge",
+    "org": "NASA",
+    "type": "competition",
+    "areas": [
+      "coding",
+      "science"
+    ],
+    "entry": "solo-or-team",
+    "who": "All ages; teams of 1 to 6. Under 18s must be registered and accompanied by a parent or guardian",
+    "gmin": 1,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "Online or at local events worldwide",
+    "cost": "free",
+    "cost_note": "Free. NASA says never pay anyone to take part",
+    "status": "closed",
+    "dates": [
+      "2026 hackathon held 14 to 15 Nov 2026",
+      "Global nominees and finalists announced Dec 2026",
+      "Global winners announced Jan 2027"
+    ],
+    "next_round": "2027 dates not announced; 2026 registration opened 26 Aug",
+    "summary": "A two-day global hackathon. Teams use NASA and partner agency data, including ISRO's, to solve challenges on Earth and in space.",
+    "url": "https://www.spaceappschallenge.org/",
+    "sources": [
+      {
+        "label": "NASA Welcomes All Ages, Experience Levels for Space Apps Challenge",
+        "url": "https://science.nasa.gov/universe/nasa-welcomes-all-ages-experience-levels-for-space-apps-challenge/",
+        "publisher": "NASA",
+        "year": "2026"
+      },
+      {
+        "label": "NASA Space Apps Challenge Breaks Global Hackathon Records",
+        "url": "https://science.nasa.gov/open-science/nasa-space-apps-challenge-breaks-global-hackathon-records/",
+        "publisher": "NASA",
+        "year": "2026"
+      },
+      {
+        "label": "Participant FAQs",
+        "url": "https://www.spaceappschallenge.org/resources/participant-faqs/",
+        "publisher": "NASA Space Apps",
+        "year": "2026"
+      }
+    ],
+    "note": "Local events may add their own rules for under 18s. Check with your Local Lead."
+  },
+  {
+    "id": "british-biology-olympiad-2027",
+    "title": "British Biology Olympiad 2027",
+    "org": "UK Biology Competitions (UKBC)",
+    "type": "competition",
+    "areas": [
+      "science"
+    ],
+    "entry": "school",
+    "who": "Final two school years (UK Y12/Y13 or equivalent); a recognised school registers and invigilates",
+    "gmin": 11,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online papers sat at your own school under a teacher's supervision",
+    "cost": "paid",
+    "cost_note": "Free for UK schools; 50 pounds per school for schools outside the UK",
+    "status": "open",
+    "deadline": "2027-01-25",
+    "deadline_label": "Both papers must be sat at school in the window 15 to 25 Jan 2027",
+    "dates": [
+      "Registration opened 1 Oct 2026",
+      "Competition window 15 to 25 Jan 2027"
+    ],
+    "summary": "A biology problem-solving olympiad. Students sit two 45 minute multiple choice papers online at school, supervised by a teacher.",
+    "prize": "Gold, Silver, Bronze, Highly Commended and Commended e-certificates",
+    "url": "https://ukbiologycompetitions.org/?p=199",
+    "sources": [
+      {
+        "label": "British Biology Olympiad",
+        "url": "https://ukbiologycompetitions.org/?p=199",
+        "publisher": "UK Biology Competitions",
+        "year": "2026"
+      }
+    ],
+    "note": "Only a teacher can register students. No registration deadline is published, so ask your school well before 15 Jan."
+  },
+  {
+    "id": "purple-comet-math-meet-2027",
+    "title": "Purple Comet! Math Meet 2027",
+    "org": "Purple Comet! Math Meet",
+    "type": "competition",
+    "areas": [
+      "maths"
+    ],
+    "entry": "team",
+    "who": "Middle and high school students worldwide, teams of 1 to 6 with an adult supervisor aged 21 or over",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online, from school or home",
+    "cost": "free",
+    "cost_note": "Free to enter",
+    "status": "upcoming",
+    "deadline": "2027-04-15",
+    "deadline_label": "Contest window closes 15 Apr 2027 (team picks its own slot from 6 Apr)",
+    "dates": [
+      "Team registration opens 1 Feb 2027",
+      "Contest window 6 to 15 Apr 2027"
+    ],
+    "summary": "A free online team maths contest. Middle school teams get 60 minutes for 20 problems; high school teams get 90 minutes for 30.",
+    "prize": "Award certificates for top teams; participation certificates for all",
+    "url": "https://purplecomet.org/",
+    "sources": [
+      {
+        "label": "Purple Comet! Math Meet home",
+        "url": "https://purplecomet.org/",
+        "publisher": "Purple Comet! Math Meet",
+        "year": "2026"
+      },
+      {
+        "label": "Contest Rules",
+        "url": "https://purplecomet.org/rules",
+        "publisher": "Purple Comet! Math Meet",
+        "year": "n.d."
+      }
+    ],
+    "note": "Generative AI tools are banned during the contest. Calculators are allowed."
+  },
+  {
+    "id": "iaac-2027",
+    "title": "International Astronomy and Astrophysics Competition (IAAC) 2027",
+    "org": "IAAC",
+    "type": "competition",
+    "areas": [
+      "science"
+    ],
+    "entry": "solo",
+    "who": "Current high school and university students, any country; junior group is grade 10 and below",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online; later rounds are supervised online exams",
+    "cost": "free",
+    "cost_note": "First round free; 13 euros to enter the Pre-Final Round if you qualify (aid available)",
+    "status": "open",
+    "deadline": "2027-03-15",
+    "deadline_label": "Qualification Round solutions due (5:29 am IST on 15 Mar)",
+    "dates": [
+      "Qualification results 29 Mar 2027",
+      "Pre-Final exam 25 to 27 Apr 2027",
+      "Final exam 25 May 2027",
+      "Final results 31 May 2027"
+    ],
+    "summary": "A three round online astronomy contest. Solve five problems at home and upload your solutions; top scorers move to supervised online exams.",
+    "prize": "Certificates for all; cash prizes and signed telescopes for top finalists",
+    "url": "https://iaac.space/en",
+    "sources": [
+      {
+        "label": "IAAC home and FAQ",
+        "url": "https://iaac.space/en",
+        "publisher": "IAAC",
+        "year": "2026"
+      },
+      {
+        "label": "Age Groups",
+        "url": "https://iaac.space/en/age-groups",
+        "publisher": "IAAC",
+        "year": "2026"
+      }
+    ],
+    "note": "Your age group is fixed by your grade or age on 14 Mar 2027."
+  },
+  {
+    "id": "ichc-2027",
+    "title": "International Chemistry Competition (IChC) 2027",
+    "org": "IChC",
+    "type": "competition",
+    "areas": [
+      "science"
+    ],
+    "entry": "solo",
+    "who": "Current high school and university students, any country; junior group is grade 10 and below",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online; later rounds are supervised online exams",
+    "cost": "free",
+    "cost_note": "First round free; 12 euros to enter the Semi-Final if you qualify (aid available)",
+    "status": "open",
+    "deadline": "2027-01-04",
+    "deadline_label": "Qualification Round solutions due (5:29 am IST on 4 Jan)",
+    "dates": [
+      "Qualification results 18 Jan 2027",
+      "Semi-Final exam 14 to 16 Feb 2027",
+      "Final exam 16 Mar 2027",
+      "Final results 22 Mar 2027"
+    ],
+    "summary": "A three round online chemistry contest. Solve five problems at home and upload your solutions; no registration is needed for round one.",
+    "prize": "Certificates for all; cash prizes and medals for top finalists",
+    "url": "https://intchc.org/",
+    "sources": [
+      {
+        "label": "IChC home and FAQ",
+        "url": "https://intchc.org/",
+        "publisher": "IChC",
+        "year": "2026"
+      },
+      {
+        "label": "Age Groups",
+        "url": "https://intchc.org/en/age-groups",
+        "publisher": "IChC",
+        "year": "2026"
+      }
+    ],
+    "note": "Deadline is very close. Your age group is fixed by your grade or age on 3 Jan 2027."
+  },
+  {
+    "id": "im2c-2027",
+    "title": "International Mathematical Modeling Challenge (IM²C) 2027",
+    "org": "COMAP (IM²C)",
+    "type": "competition",
+    "areas": [
+      "maths"
+    ],
+    "entry": "qualifier",
+    "who": "Secondary school teams of up to 4 students; each country or region selects up to 2 teams",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online; chosen teams may be invited to the International Summit",
+    "cost_note": "Set by the India organiser; not published",
+    "status": "upcoming",
+    "dates": [
+      "International contest window 1 Feb to 26 Apr 2027",
+      "Teams work over any 5 consecutive days in the window"
+    ],
+    "summary": "Teams build a mathematical model for an open real-world problem over five days and write a report. Entry is through your country's organiser.",
+    "url": "https://immchallenge.org/countries-regions/",
+    "sources": [
+      {
+        "label": "The Challenge",
+        "url": "https://immchallenge.org/immc-challenge/",
+        "publisher": "IM²C / COMAP",
+        "year": "2026"
+      },
+      {
+        "label": "Countries & Regions",
+        "url": "https://immchallenge.org/countries-regions/",
+        "publisher": "IM²C / COMAP",
+        "year": "2026"
+      },
+      {
+        "label": "IM²C contest page",
+        "url": "https://www.comap.com/contests/immc",
+        "publisher": "COMAP",
+        "year": "2026"
+      }
+    ],
+    "note": "India selects its teams through India STEM Society. Ask a teacher to contact them for the 2027 selection dates.",
+    "cost": "paid"
+  },
+  {
+    "id": "himcm-midmcm",
+    "title": "HiMCM and MidMCM (High School and Middle Mathematical Contests in Modeling)",
+    "org": "COMAP",
+    "type": "competition",
+    "areas": [
+      "maths"
+    ],
+    "entry": "team",
+    "who": "Teams of up to 4 from one school with a teacher advisor; MidMCM for ages 14 and a half or below",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online, from your school",
+    "cost": "paid",
+    "cost_note": "100 US dollars per team, by credit card, non-refundable",
+    "status": "closed",
+    "dates": [
+      "2026 contest held 4 to 17 Nov 2026",
+      "Results on or before 31 Jan 2027"
+    ],
+    "next_round": "Held each November; 2027 dates not yet announced",
+    "summary": "A 14 day team modelling contest. Teams pick one open real-world problem and submit a written solution paper for judging.",
+    "url": "https://www.comap.com/contests/himcm-midmcm",
+    "sources": [
+      {
+        "label": "HiMCM/MidMCM",
+        "url": "https://www.comap.com/contests/himcm-midmcm",
+        "publisher": "COMAP",
+        "year": "2026"
+      },
+      {
+        "label": "Contest Registration and Instructions",
+        "url": "https://contest.comap.com/highschool/contests/himcm/instructions.html",
+        "publisher": "COMAP",
+        "year": "2026"
+      }
+    ],
+    "note": "Registration for 2026 is closed. Only the advisor registers and pays."
+  },
+  {
+    "id": "iymc",
+    "title": "International Youth Math Challenge (IYMC)",
+    "org": "IYMC",
+    "type": "competition",
+    "areas": [
+      "maths"
+    ],
+    "entry": "solo",
+    "who": "Current high school and university students, any country; junior group is grade 10 and below",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online; later rounds are supervised online exams",
+    "cost": "free",
+    "cost_note": "First round free; 13 euros for the Pre-Final Round if you qualify",
+    "status": "closed",
+    "dates": [
+      "2026 first round closed 27 Sep 2026",
+      "2026 Final exam 8 Dec 2026"
+    ],
+    "next_round": "2027 dates not yet announced",
+    "summary": "A three round online maths contest. Solve five problems at home and upload your solutions; top scorers move to supervised online exams.",
+    "prize": "Certificates for all; cash prizes for top finalists",
+    "url": "https://iymc.info/en",
+    "sources": [
+      {
+        "label": "IYMC home and FAQ",
+        "url": "https://iymc.info/en",
+        "publisher": "IYMC",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "technovation-challenge-2027",
+    "title": "Technovation Challenge 2027",
+    "org": "Technovation",
+    "type": "competition",
+    "areas": [
+      "coding",
+      "business"
+    ],
+    "entry": "team",
+    "who": "Ages 8 to 18 on 1 Aug 2027; teams of 1 to 5; Girls track and a new Co-ed track",
+    "gmin": 3,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online; Girls-track finalists pitch at the World Summit",
+    "cost": "free",
+    "cost_note": "Free to enter; the curriculum is free online",
+    "status": "open",
+    "deadline": "2027-03-12",
+    "deadline_label": "Student and mentor registration closes (5:29 am IST on 12 Mar)",
+    "dates": [
+      "Suggested start by 10 Feb 2027",
+      "Project due 5:30 am IST on 6 May 2027",
+      "Round 1 judging 11 May to 7 Jun 2027",
+      "Semifinalists named 14 Jun 2027",
+      "World Summit date not announced"
+    ],
+    "summary": "Teams build an app or AI project that solves a community problem, then submit a pitch video, code and a written plan.",
+    "prize": "Scholarships; Girls-track finalists pitch at the World Summit",
+    "url": "https://technovationchallenge.org/submission-guidelines/",
+    "sources": [
+      {
+        "label": "Submission Guidelines",
+        "url": "https://technovationchallenge.org/submission-guidelines/",
+        "publisher": "Technovation",
+        "year": "2026"
+      },
+      {
+        "label": "Program Timeline",
+        "url": "https://technovationchallenge.org/program-timeline",
+        "publisher": "Technovation",
+        "year": "2026"
+      },
+      {
+        "label": "Program Overview",
+        "url": "https://technovationchallenge.org/program-overview/",
+        "publisher": "Technovation",
+        "year": "2026"
+      }
+    ],
+    "note": "Members under 16 on 1 Aug 2027 need parental approval on file. Only the Senior division submits a business canvas."
+  },
+  {
+    "id": "coolest-projects-2027-online",
+    "title": "Coolest Projects 2027 online showcase",
+    "org": "Raspberry Pi Foundation",
+    "type": "competition",
+    "areas": [
+      "coding"
+    ],
+    "entry": "solo-or-team",
+    "who": "Young people up to age 18, anywhere in the world; alone or in a team of up to 5",
+    "gmin": 1,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Free to enter",
+    "status": "upcoming",
+    "dates": [
+      "Entries open 13 Jan 2027",
+      "Closing date not announced (27 May in 2026)",
+      "Online livestream celebration 23 Jun 2027"
+    ],
+    "summary": "A showcase for young digital makers. Students register a project in one of seven categories, such as Scratch, web, hardware or AI, and get feedback.",
+    "url": "https://online.coolestprojects.org/take-part",
+    "sources": [
+      {
+        "label": "Take Part in Coolest Projects",
+        "url": "https://online.coolestprojects.org/take-part",
+        "publisher": "Raspberry Pi Foundation",
+        "year": "2026"
+      },
+      {
+        "label": "That's a wrap: Coolest Projects 2026",
+        "url": "https://www.raspberrypi.org/blog/thats-a-wrap-coolest-projects-2026/",
+        "publisher": "Raspberry Pi Foundation",
+        "year": "2026"
+      },
+      {
+        "label": "Coolest Projects India returns to Hyderabad",
+        "url": "https://www.raspberrypi.org/blog/from-musical-fruit-to-walking-robots-coolest-projects-india-returns-to-hyderabad/",
+        "publisher": "Raspberry Pi Foundation",
+        "year": "2026"
+      }
+    ],
+    "note": "An in-person Coolest Projects India event is planned for 2027; date not announced (2026 was 19 Sep in Hyderabad)."
+  },
+  {
+    "id": "picoctf-2027",
+    "title": "picoCTF annual competition 2027 (now CyLab Security Academy)",
+    "org": "Carnegie Mellon University (CyLab Security Academy)",
+    "type": "competition",
+    "areas": [
+      "coding"
+    ],
+    "entry": "solo-or-team",
+    "who": "In 2026: age 13 and over, with parent consent if under 18; teams of up to 5",
+    "gmin": 8,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Free; the practice library is open all year",
+    "status": "tba",
+    "dates": [
+      "2026 contest ran 9 to 19 Mar 2026",
+      "2026 registration was open 1 Feb to 16 Mar 2026"
+    ],
+    "next_round": "2027 dates not announced; the 2026 contest ran in March",
+    "summary": "A free online cybersecurity contest. Students solve hacking puzzles to capture digital flags, alone or in a small team.",
+    "url": "https://cylabacademy.org/competitors.html",
+    "sources": [
+      {
+        "label": "CyLab Security Academy: Competitors",
+        "url": "https://cylabacademy.org/competitors.html",
+        "publisher": "Carnegie Mellon University",
+        "year": "2026"
+      },
+      {
+        "label": "picoCTF 2026 Competition (archived)",
+        "url": "https://web.archive.org/web/2026/https://picoctf.org/competitions/2026-spring.html",
+        "publisher": "Carnegie Mellon University",
+        "year": "2026"
+      }
+    ],
+    "note": "Prizes are for set regions (US, Japan, Africa in 2026). Students in India can play on the global scoreboard."
+  },
+  {
+    "id": "bebras-india-2026",
+    "title": "Bebras India Computational Thinking Challenge 2026",
+    "org": "ACM India (CSpathshala)",
+    "type": "competition",
+    "areas": [
+      "coding",
+      "maths"
+    ],
+    "entry": "school",
+    "who": "School students in classes 3 to 12, in five age groups; the school registers, not the student",
+    "gmin": 3,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online, at school or at home",
+    "cost": "free",
+    "cost_note": "Free to enter",
+    "status": "closed",
+    "dates": [
+      "Challenge 16 Nov to 12 Dec 2026 (registered schools only)",
+      "Results date not announced"
+    ],
+    "next_round": "2027 dates not announced; the challenge runs each November",
+    "summary": "A short online challenge of logic and computational thinking puzzles. No coding knowledge is needed. Offered in English and several Indian languages.",
+    "url": "https://sites.google.com/view/bebrasindia/home",
+    "sources": [
+      {
+        "label": "Bebras India Computational Thinking Challenge 2026",
+        "url": "https://sites.google.com/view/bebrasindia/home",
+        "publisher": "ACM India (CSpathshala)",
+        "year": "2026"
+      },
+      {
+        "label": "Bebras India: Register",
+        "url": "https://sites.google.com/view/bebrasindia/register",
+        "publisher": "ACM India (CSpathshala)",
+        "year": "2026"
+      }
+    ],
+    "note": "Students cannot enter alone. Ask a teacher to register the school next year; already-registered schools can still add students."
+  },
+  {
+    "id": "first-tech-challenge-india-2026-27",
+    "title": "FIRST Tech Challenge India 2026-27 (BIOBUZZ)",
+    "org": "FIRST Program Delivery Organization India",
+    "type": "competition",
+    "areas": [
+      "coding",
+      "science"
+    ],
+    "entry": "team",
+    "who": "Ages 12 to 18 (classes 7 to 12); school or community teams with at least 2 adult coaches",
+    "gmin": 7,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "Six regional qualifiers in India; nationals in Pune",
+    "cost": "paid",
+    "cost_note": "Rs 50,622 per team for one regional qualifier, plus FIRST team registration and robot kit",
+    "status": "open",
+    "dates": [
+      "Hyderabad and Ahmedabad qualifiers 8 to 10 Jan 2027",
+      "Pune qualifier 16 to 17 Jan 2027",
+      "Delhi NCR qualifier 22 to 24 Jan 2027",
+      "Bengaluru 29 to 31 Jan; Mumbai 30 to 31 Jan 2027",
+      "National Championship Feb 2027, Pune",
+      "FIRST World Championship 28 Apr 2027"
+    ],
+    "summary": "Teams design, build and program a robot for the season's game, then compete in alliance matches at a regional qualifier.",
+    "url": "https://www.firstrobotics.co.in/first-tech-challenge/",
+    "sources": [
+      {
+        "label": "FIRST Tech Challenge India",
+        "url": "https://www.firstrobotics.co.in/first-tech-challenge/",
+        "publisher": "FIRST Program Delivery Organization India",
+        "year": "2026"
+      },
+      {
+        "label": "FTC Event Web: India region",
+        "url": "https://ftc-events.firstinspires.org/2026/region/IN",
+        "publisher": "FIRST",
+        "year": "2026"
+      },
+      {
+        "label": "Hyderabad Qualifier event information",
+        "url": "https://ftc-events.firstinspires.org/2026/INHYQ",
+        "publisher": "FIRST",
+        "year": "2026"
+      }
+    ],
+    "note": "Each qualifier takes 28 teams. A new team has very little time to build a robot this season; July 2027 is the realistic start."
+  },
+  {
+    "id": "wro-india-2027",
+    "title": "World Robot Olympiad India Season 2027",
+    "org": "India STEM Foundation (with NCSM)",
+    "type": "competition",
+    "areas": [
+      "coding",
+      "science"
+    ],
+    "entry": "team",
+    "who": "Ages 8 to 19 (Future Engineers 14 to 22); teams of 2 to 3 in the same age group, with an adult coach",
+    "gmin": 3,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "Virtual round, then regional and national events in India",
+    "cost": "paid",
+    "cost_note": "2026: Rs 20,000 a team (RoboMission, RoboSports); 1 free Future Innovators team per school",
+    "status": "upcoming",
+    "dates": [
+      "Season 2027 launches 15 Jan 2027",
+      "2026 nationals were 26 to 28 Aug 2026, Hyderabad"
+    ],
+    "summary": "Teams build and program robots in four categories: RoboMission, Future Innovators, RoboSports and Future Engineers. National winners go to the international final.",
+    "url": "https://wroindia.org/",
+    "sources": [
+      {
+        "label": "WRO India home (Season 2027 countdown)",
+        "url": "https://wroindia.org/",
+        "publisher": "India STEM Foundation",
+        "year": "2026"
+      },
+      {
+        "label": "WRO India Season 2026",
+        "url": "https://wroindia.org/season-2026/",
+        "publisher": "India STEM Foundation",
+        "year": "2026"
+      }
+    ],
+    "note": "2027 categories, fees and rules are released at the launch. The 2026 fees shown may change."
+  },
+  {
+    "id": "kenyon-young-writers-winter-online",
+    "title": "Kenyon Review Young Writers Winter Online Workshops 2027",
+    "org": "The Kenyon Review (Kenyon College, USA)",
+    "type": "programme",
+    "areas": [
+      "essay",
+      "arts"
+    ],
+    "entry": "solo",
+    "who": "High school sophomores, juniors or seniors, or ages 16 to 18 during the programme; international students welcome",
+    "gmin": 10,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online (live weekly sessions on Saturdays)",
+    "cost": "paid",
+    "cost_note": "695 US dollars tuition; no application fee; need-based aid available",
+    "status": "open",
+    "deadline": "2026-12-16",
+    "deadline_label": "Applications close (no time given)",
+    "dates": [
+      "Workshops 23 Jan to 27 Feb 2027, once a week for six weeks",
+      "Summer residential (Ohio): applications open Jan 2027, due 1 Mar 2027",
+      "Summer residential sessions 27 Jun to 10 Jul and 18 to 31 Jul 2027",
+      "Summer online 20 to 26 Jun 2027; applications open Mar 2027"
+    ],
+    "summary": "Six weekly online writing workshops on one genre or theme, with short reading and writing tasks between sessions.",
+    "url": "https://kenyonreview.org/workshops/young-writers-winter-online/",
+    "sources": [
+      {
+        "label": "Young Writers Winter Online Workshops",
+        "url": "https://kenyonreview.org/workshops/young-writers-winter-online/",
+        "publisher": "The Kenyon Review",
+        "year": "2026"
+      },
+      {
+        "label": "Young Writers Workshops overview",
+        "url": "https://kenyonreview.org/high-school-workshops/",
+        "publisher": "The Kenyon Review",
+        "year": "2026"
+      },
+      {
+        "label": "Young Writers Residential Workshops",
+        "url": "https://kenyonreview.org/workshops/young-writers-summer-residential/",
+        "publisher": "The Kenyon Review",
+        "year": "2026"
+      }
+    ],
+    "note": "Sessions are Saturdays 1:00 to 3:30 pm EST (11:30 pm IST) or 7:00 to 9:30 pm EST (5:30 am IST Sunday)."
+  },
+  {
+    "id": "rsi-mit",
+    "title": "Research Science Institute (RSI) 2027",
+    "org": "Center for Excellence in Education (CEE), with MIT and Stanford",
+    "type": "programme",
+    "areas": [
+      "science",
+      "maths",
+      "research"
+    ],
+    "entry": "solo",
+    "who": "Students one year before finishing school (class 11), age 16 by 1 Jul 2027; international students only from participating countries",
+    "gmin": 11,
+    "gmax": 11,
+    "format": "in-person",
+    "where": "MIT (Cambridge, MA) and Stanford University (California), USA",
+    "cost": "paid",
+    "cost_note": "Programme free incl. housing and meals; 75 US dollar application fee (waivers on need)",
+    "status": "open",
+    "deadline": "2026-12-12",
+    "deadline_label": "Applications close (11:59 pm ET on 11 Dec = 10:29 am IST on 12 Dec)",
+    "dates": [
+      "Six weeks in summer 2027: one week of STEM classes, then a five-week research internship"
+    ],
+    "summary": "Six weeks of summer research: a week of advanced STEM classes, then a five-week project with a working scientist, ending in a paper and talk.",
+    "url": "https://www.cee.org/programs/apply-rsi",
+    "sources": [
+      {
+        "label": "Apply to RSI",
+        "url": "https://www.cee.org/programs/apply-rsi",
+        "publisher": "Center for Excellence in Education",
+        "year": "2026"
+      },
+      {
+        "label": "RSI Application FAQs",
+        "url": "https://www.cee.org/programs/research-science-institute-rsi/rsi-application-faqs",
+        "publisher": "Center for Excellence in Education",
+        "year": "2026"
+      },
+      {
+        "label": "About RSI-India and CEE",
+        "url": "https://www.cee.org/RSI_India/About_RSI_India",
+        "publisher": "Center for Excellence in Education",
+        "year": "n.d."
+      }
+    ],
+    "note": "Students in India must first ask CEE whether India is taking part in 2027. Indian citizens can also apply to RSI-India at IISc by 14 Dec."
+  },
+  {
+    "id": "rsi-india-iisc",
+    "title": "Research Science Initiative India (RSI-India) 2027",
+    "org": "Center for Excellence in Education (CEE) and IISc Bengaluru",
+    "type": "programme",
+    "areas": [
+      "science",
+      "maths",
+      "research"
+    ],
+    "entry": "solo",
+    "who": "Indian citizens studying in India who are in Class XI now (must have finished Class XI by the programme)",
+    "gmin": 11,
+    "gmax": 11,
+    "format": "in-person",
+    "where": "Indian Institute of Science (IISc), Bengaluru",
+    "cost": "free",
+    "cost_note": "Free incl. room and board; no application fee; travel and medical insurance not covered",
+    "status": "open",
+    "deadline": "2026-12-14",
+    "deadline_label": "Applications close (no time given)",
+    "dates": [
+      "Decisions by end of Mar 2027",
+      "Programme 6 Jun to 17 Jul 2027"
+    ],
+    "summary": "Six-week research programme modelled on RSI: a week of courses, then a project with an IISc mentor, ending with a paper and talk. 32 places.",
+    "url": "https://www.cee.org/RSI_India",
+    "sources": [
+      {
+        "label": "Research Science Initiative (RSI) India",
+        "url": "https://www.cee.org/RSI_India",
+        "publisher": "Center for Excellence in Education",
+        "year": "2026"
+      },
+      {
+        "label": "FAQ for RSI-India",
+        "url": "https://www.cee.org/RSI_India/FAQ",
+        "publisher": "Center for Excellence in Education",
+        "year": "2026"
+      },
+      {
+        "label": "Ongoing Initiatives (RSI India)",
+        "url": "https://odaa.iisc.ac.in/ongoing-initiatives/",
+        "publisher": "IISc Office of Alumni and Development Affairs",
+        "year": "n.d."
+      }
+    ],
+    "note": "Students apply individually through SlideRoom, not via school. Test scores are optional; IGCSE, A Level and board results can be added."
+  },
+  {
+    "id": "asdrp-spring-2027",
+    "title": "ASDRP Research Program (Spring 2027 term)",
+    "org": "Aspiring Scholars Directed Research Program (ASDRP), Fremont, California",
+    "type": "programme",
+    "areas": [
+      "science",
+      "research"
+    ],
+    "entry": "solo",
+    "who": "High school students enrolled in or entering grades 9 to 12; international students may apply and work remotely",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "Labs in Fremont, California, USA; remote for students outside the Bay Area",
+    "cost": "paid",
+    "cost_note": "1,070 US dollars per semester; some partial and full scholarships",
+    "status": "open",
+    "deadline": "2026-12-15",
+    "deadline_label": "Spring term applications due (no time given)",
+    "dates": [
+      "Spring term 15 Jan to 30 May 2027; orientation 9 to 15 Jan",
+      "Summer term 1 Jun to 30 Aug 2027 has its own deadlines (1 Feb, 1 Mar, 15 Apr)"
+    ],
+    "summary": "Mentored research in a research group, with school-year work done in evenings and at weekends and results shown at ASDRP symposia.",
+    "url": "https://www.asdrp.org/apply",
+    "sources": [
+      {
+        "label": "Applying to ASDRP",
+        "url": "https://www.asdrp.org/apply",
+        "publisher": "ASDRP",
+        "year": "2026"
+      }
+    ],
+    "note": "Remote and international entry is stated for school-year research only. Spring work is in evenings and at weekends; labs are in California."
+  },
+  {
+    "id": "non-trivial-2027",
+    "title": "Non-Trivial 2027 programmes",
+    "org": "Non-Trivial (Leaf Inc., US non-profit)",
+    "type": "programme",
+    "areas": [
+      "research"
+    ],
+    "entry": "solo",
+    "who": "Ages 14 to 20 who have not started university; open worldwide",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Free to apply and take part",
+    "status": "open",
+    "deadline": "2026-12-15",
+    "deadline_label": "Priority deadline (end of day in your own time zone)",
+    "dates": [
+      "Final deadline 4 Jan 2027",
+      "Research Foundations: 25 Jan to 28 Feb or 1 Mar to 4 Apr 2027 (about 5 hours a week)",
+      "Research Fellowship 7 Jun to 13 Aug 2027 (10 to 15 hours a week)",
+      "Research Scholars mentorship from 18 Aug 2027"
+    ],
+    "summary": "Online research incubator in three stages: learn to pick a pressing problem, then start your own project with a mentor, then go deeper as a Scholar.",
+    "prize": "Fellows get 1,000 dollar project grants; about 20 Scholars share 75,000 dollars",
+    "url": "https://www.non-trivial.org/",
+    "sources": [
+      {
+        "label": "Non-Trivial home and FAQs",
+        "url": "https://www.non-trivial.org/",
+        "publisher": "Non-Trivial",
+        "year": "2026"
+      },
+      {
+        "label": "Programs overview and 2027 timeline",
+        "url": "https://www.non-trivial.org/programs/overview",
+        "publisher": "Non-Trivial",
+        "year": "2026"
+      },
+      {
+        "label": "Research Scholars",
+        "url": "https://www.non-trivial.org/programs/research-scholars",
+        "publisher": "Non-Trivial",
+        "year": "2026"
+      }
+    ],
+    "note": "About 200 Foundations students move on to the Fellowship, and up to 20 Fellows become Scholars."
+  },
+  {
+    "id": "rockefeller-ssrp-2027",
+    "title": "Summer Science Research Program (SSRP) 2027",
+    "org": "Rockefeller University (RockEDU), New York",
+    "type": "programme",
+    "areas": [
+      "science",
+      "research"
+    ],
+    "entry": "solo",
+    "who": "High school juniors or seniors, at least 16 on 21 Jun 2027; students outside the US may apply",
+    "gmin": 11,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "Rockefeller University, New York City, USA",
+    "cost": "free",
+    "cost_note": "Free to apply and attend; no help with housing, travel or visas",
+    "status": "open",
+    "deadline": "2027-01-05",
+    "deadline_label": "Application and reference letter due (5 pm ET on 4 Jan = 3:30 am IST on 5 Jan)",
+    "dates": [
+      "Programme 21 Jun to 5 Aug 2027, full time (about 35 hours a week)"
+    ],
+    "summary": "Seven weeks full time in a Rockefeller University lab on a mentored research project, ending with a poster at a symposium.",
+    "url": "https://www.rockefeller.edu/outreach/ssrp/",
+    "sources": [
+      {
+        "label": "Summer Science Research Program",
+        "url": "https://www.rockefeller.edu/outreach/ssrp/",
+        "publisher": "Rockefeller University",
+        "year": "2026"
+      },
+      {
+        "label": "SSRP FAQs",
+        "url": "https://www.rockefeller.edu/outreach/ssrp/faqs/",
+        "publisher": "Rockefeller University",
+        "year": "2026"
+      }
+    ],
+    "note": "You must find and pay for your own housing in New York and arrange your own visa. Full attendance for all seven weeks is required."
+  },
+  {
+    "id": "yale-young-global-scholars-2027",
+    "title": "Yale Young Global Scholars (YYGS) 2027",
+    "org": "Yale University",
+    "type": "programme",
+    "areas": [
+      "science",
+      "business",
+      "environment"
+    ],
+    "entry": "solo",
+    "who": "Current high school sophomores or juniors (or equivalent), ages 16 to 18 by 18 Jul 2027; all countries",
+    "gmin": 10,
+    "gmax": 11,
+    "format": "in-person",
+    "where": "Yale University, New Haven, USA",
+    "cost": "paid",
+    "cost_note": "7,500 US dollars per session; 100 dollar fee; need-based aid up to full tuition",
+    "status": "open",
+    "deadline": "2027-01-07",
+    "deadline_label": "Regular Decision deadline (11:59 pm ET on 6 Jan = 10:29 am IST on 7 Jan)",
+    "dates": [
+      "Decisions by 10 Mar 2027; accept and pay by 15 Mar 2027",
+      "Sessions: 20 Jun to 2 Jul, 4 to 16 Jul, 18 to 30 Jul 2027"
+    ],
+    "summary": "Two-week residential session at Yale in one of three tracks: science and technology, politics, law and economics, or global challenges.",
+    "url": "https://globalscholars.yale.edu/application-deadlines",
+    "post": "/opportunities/yale-young-global-scholars-2027/",
+    "sources": [
+      {
+        "label": "Application Dates & Deadlines",
+        "url": "https://globalscholars.yale.edu/application-deadlines",
+        "publisher": "Yale Young Global Scholars",
+        "year": "2026"
+      },
+      {
+        "label": "Eligibility",
+        "url": "https://globalscholars.yale.edu/eligibility",
+        "publisher": "Yale Young Global Scholars",
+        "year": "2026"
+      },
+      {
+        "label": "Tuition & Aid",
+        "url": "https://globalscholars.yale.edu/tuition",
+        "publisher": "Yale Young Global Scholars",
+        "year": "2026"
+      },
+      {
+        "label": "Session Offerings & Dates",
+        "url": "https://globalscholars.yale.edu/how-apply/session-offerings",
+        "publisher": "Yale Young Global Scholars",
+        "year": "2026"
+      }
+    ],
+    "note": "Need-based aid is open to students from all countries but does not cover travel. Fee waivers are possible."
+  },
+  {
+    "id": "stanford-sumac-2027",
+    "title": "Stanford University Mathematics Camp (SUMaC) 2027",
+    "org": "Stanford Pre-Collegiate Studies",
+    "type": "programme",
+    "areas": [
+      "maths"
+    ],
+    "entry": "solo",
+    "who": "Students in grades 10 or 11 when they apply, from around the world; those 18+ during the programme can do online only",
+    "gmin": 10,
+    "gmax": 11,
+    "format": "hybrid",
+    "where": "Online, or residential at Stanford University, California, USA",
+    "cost": "paid",
+    "cost_note": "3,865 (online) or 9,220 (residential) US dollars; 65 dollar fee; need-based aid",
+    "status": "open",
+    "deadline": "2027-01-08",
+    "deadline_label": "Applications close (11:59 pm PT on 7 Jan = 1:29 pm IST on 8 Jan)",
+    "dates": [
+      "Financial aid deadline usually one week after the admissions deadline",
+      "Online: 14 Jun to 2 Jul or 5 to 23 Jul 2027",
+      "Residential: 20 Jun to 16 Jul 2027"
+    ],
+    "summary": "Proof-based advanced maths camp with lectures, problem solving and guided research, online for three weeks or residential for four.",
+    "url": "https://sumac.spcs.stanford.edu/sumac-admissions",
+    "sources": [
+      {
+        "label": "SUMaC home",
+        "url": "https://sumac.spcs.stanford.edu/",
+        "publisher": "Stanford Pre-Collegiate Studies",
+        "year": "2026"
+      },
+      {
+        "label": "SUMaC Admissions",
+        "url": "https://sumac.spcs.stanford.edu/sumac-admissions",
+        "publisher": "Stanford Pre-Collegiate Studies",
+        "year": "2026"
+      },
+      {
+        "label": "SUMaC Tuition",
+        "url": "https://sumac.spcs.stanford.edu/sumac-tuition",
+        "publisher": "Stanford Pre-Collegiate Studies",
+        "year": "2026"
+      }
+    ],
+    "note": "Online sessions run 8 to 11 am or 5 to 8 pm Pacific time (8:30 to 11:30 pm or 5:30 to 8:30 am IST)."
+  },
+  {
+    "id": "fxb-climate-advocates-spring-2027",
+    "title": "FXB Climate Advocates Program, Spring 2027 cohort",
+    "org": "FXB International",
+    "type": "programme",
+    "areas": [
+      "environment"
+    ],
+    "entry": "solo",
+    "who": "Ages 13 to 25 when applying, any country; at least 2 hours a week and a reliable internet connection",
+    "gmin": 8,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online (Zoom)",
+    "cost": "free",
+    "cost_note": "Free",
+    "status": "open",
+    "deadline": "2027-01-16",
+    "deadline_label": "Applications close (11:59 pm ET on 15 Jan = 10:29 am IST on 16 Jan)",
+    "dates": [
+      "Cohort 30 Jan to 8 May 2027: 10 sessions on Saturdays, 10 am to 12 pm ET (8:30 pm IST, 7:30 pm IST from 14 Mar)"
+    ],
+    "summary": "Ten online sessions on climate science and advocacy with experts; each participant designs and runs a climate project in their community.",
+    "url": "https://fxb.org/en/climate-advocates/",
+    "sources": [
+      {
+        "label": "FXB Climate Advocates",
+        "url": "https://fxb.org/en/climate-advocates/",
+        "publisher": "FXB International",
+        "year": "2026"
+      },
+      {
+        "label": "Spring 2027 application form",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScclyTqTx4xywCNt5AAwSgoq6jYasAXOKy8w_ga-FcCa_PYtA/viewform",
+        "publisher": "FXB International",
+        "year": "2026"
+      }
+    ],
+    "note": "The programme does not fund projects. Applications with AI-written answers are rejected. Also in French and Spanish."
+  },
+  {
+    "id": "wolfram-summer-research-2027",
+    "title": "Wolfram High School Summer Research Program 2027",
+    "org": "Wolfram",
+    "type": "programme",
+    "areas": [
+      "coding",
+      "research",
+      "science"
+    ],
+    "entry": "solo",
+    "who": "Ages 14 to 17 (exceptional 13-year-olds sometimes); must be under 18 at the end; international students accepted",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "Bentley University, Waltham (near Boston), USA",
+    "cost": "paid",
+    "cost_note": "6,500 US dollars incl. room and board; need-based aid up to 90 percent",
+    "status": "open",
+    "deadline": "2027-01-18",
+    "deadline_label": "Early Decision deadline (no time given)",
+    "dates": [
+      "Early Decision results by 15 Feb 2027",
+      "Regular Decision deadline 15 Mar 2027",
+      "Programme 28 Jun to 17 Jul 2027"
+    ],
+    "summary": "Three weeks building an original computational research project in Wolfram Language with a mentor. No coding needed to apply.",
+    "url": "https://education.wolfram.com/summer-research-high-school/admission/",
+    "sources": [
+      {
+        "label": "Admissions: Wolfram Summer Research Program",
+        "url": "https://education.wolfram.com/summer-research-high-school/admission/",
+        "publisher": "Wolfram",
+        "year": "2026"
+      },
+      {
+        "label": "FAQ: Wolfram Summer Research Program",
+        "url": "https://education.wolfram.com/summer-research-high-school/faq/",
+        "publisher": "Wolfram",
+        "year": "2026"
+      }
+    ],
+    "note": "Scholarship requests must be made with the application. You must get your own US visa."
+  },
+  {
+    "id": "xlab-international-science-camp-2027",
+    "title": "XLAB International Science Camp 2027",
+    "org": "XLAB Göttingen (University of Göttingen campus)",
+    "type": "programme",
+    "areas": [
+      "science"
+    ],
+    "entry": "solo",
+    "who": "Age 17 or above with an interest in science and English at B2 level or better; open worldwide",
+    "gmin": 12,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "XLAB, University of Göttingen campus, Germany",
+    "cost": "paid",
+    "cost_note": "3,900 euros, almost all-inclusive except travel; XLAB gives no scholarships",
+    "status": "open",
+    "dates": [
+      "Camp 7 to 29 Aug 2027 (overseas students arrive 7 Aug; courses start 9 Aug)"
+    ],
+    "summary": "Three weeks of hands-on lab courses in physics, chemistry and biology, one course each week, plus a cultural programme.",
+    "url": "https://xlab-goettingen.de/en/courses-for/students-individuals",
+    "sources": [
+      {
+        "label": "XLAB International Science Camp 2027",
+        "url": "https://xlab-goettingen.de/en/courses-for/students-individuals",
+        "publisher": "XLAB Göttingen",
+        "year": "2026"
+      }
+    ],
+    "note": "No closing date is posted, so apply early. You need a motivation letter, CV, science teacher reference and last school report."
+  },
+  {
+    "id": "uwc-dilijan-astrophysics-academy-2027",
+    "title": "UWC Dilijan Summer Astrophysics Academy 2027",
+    "org": "UWC Dilijan, Armenia",
+    "type": "programme",
+    "areas": [
+      "science",
+      "research",
+      "coding"
+    ],
+    "entry": "solo",
+    "who": "Ages 15 to 17 (14 in rare cases) who have done algebra, trigonometry and mechanics; English at C1 level",
+    "gmin": 10,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "UWC Dilijan campus, Dilijan, Armenia",
+    "cost": "paid",
+    "cost_note": "9,000 US dollars; need-based financial aid",
+    "status": "open",
+    "deadline": "2027-01-25",
+    "deadline_label": "Applications close (no time given)",
+    "dates": [
+      "Academy 4 Jul to 1 Aug 2027 (24 to 36 students)"
+    ],
+    "summary": "Four-week residential research academy: teams of three use real telescope data and their own code to study an RR Lyrae variable star.",
+    "url": "https://www.uwcdilijan.org/astrophysics-summer-academy",
+    "sources": [
+      {
+        "label": "UWC Dilijan Summer Astrophysics Academy",
+        "url": "https://www.uwcdilijan.org/astrophysics-summer-academy",
+        "publisher": "UWC Dilijan",
+        "year": "2026"
+      }
+    ],
+    "note": "Teams study variable stars using real data and their own code."
+  }
+]

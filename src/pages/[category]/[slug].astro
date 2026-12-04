@@ -9,6 +9,7 @@ import DeadlineBadge from '../../components/DeadlineBadge.astro';
 import PostCard from '../../components/PostCard.astro';
 import GlanceCard from '../../components/GlanceCard.astro';
 import SummerSchoolFinder from '../../components/SummerSchoolFinder.astro';
+import CompetitionFinder from '../../components/CompetitionFinder.astro';
 import { site, categoryByKey } from '../../config/site';
 import {
   getVisiblePosts,
@@ -356,6 +357,7 @@ if (faq.length) {
         </div>
 
         {post.finder === 'summer-2027' && <SummerSchoolFinder />}
+        {post.finder === 'competitions-2027' && <CompetitionFinder />}
 
         {
           faq.length > 0 && (
