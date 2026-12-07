@@ -324,7 +324,17 @@ export function allDatedItems(posts: Post[]): DatedItem[] {
     }
     for (const k of p.keyDates) items.push({ ...k, post: p, kind: 'key-date' });
   }
-  return items.sort((a, b) => a.date.localeCompare(b.date) || a.post.title.localeCompare(b.post.title));
+  // Two posts may carry the same date (JEE Main sat on both the careers and the courses post). Show it once,
+  // from the first post in title order (7 Dec 2026). Different events on one day keep their own entries.
+  const seen = new Set<string>();
+  return items
+    .sort((a, b) => a.date.localeCompare(b.date) || a.post.title.localeCompare(b.post.title))
+    .filter((it) => {
+      const key = `${it.date}|${it.label.trim().toLowerCase()}|${it.url ?? ''}`;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
 }
 
 /** Related posts (PRD 6.3, 7.5): shared category first, then most shared tags. */

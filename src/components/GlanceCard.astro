@@ -45,7 +45,7 @@ const nextItem = next ? post.keyDates.find((k) => k.date === next) : undefined;
         {
           nextItem ? (
             <span class="glance-text">
-              <strong>{formatDateString(nextItem.date)}</strong>: {nextItem.label} <DeadlineBadge deadline={nextItem.date} rolling={false} />
+              <strong>{formatDateString(nextItem.date)}</strong>: {nextItem.label} <DeadlineBadge deadline={nextItem.date} rolling={false} kind="key-date" />
             </span>
           ) : (
             <span class="glance-text">No upcoming date announced yet. See the key dates and official links below.</span>

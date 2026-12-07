@@ -36,7 +36,7 @@ key_dates:
     url: "https://jeemain.nta.nic.in/"
   - date: 2027-01-20
     label: "JEE Main 2027 Session 1 exam (20 to 24 and 28 January)"
-    note: "Session 2 is in April 2027; NTA will announce its form separately"
+    note: "Session 2 exam is 2 to 7 April 2027; its form opens 5 January and closes 3 February 2027 (JEE Main 2027 bulletin)"
     url: "https://jeemain.nta.nic.in/"
   - date: 2027-05-23
     label: "JEE Advanced 2027 exam"
@@ -54,7 +54,7 @@ faq:
   - q: "Can Cambridge students apply for Tamil Nadu MBBS and BDS?"
     a: "Yes, but the 2026–27 prospectuses say students from boards other than the State Board, CBSE and ISC must upload an Eligibility Certificate from the Tamil Nadu Dr. M.G.R. Medical University with the online application. Without it, the application is rejected."
 author: "Madan Kumar PC"
-last_checked: 2026-11-15
+last_checked: 2026-12-08
 status: published
 published_date: 2026-11-15
 ---

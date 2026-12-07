@@ -30,7 +30,7 @@ key_dates:
     label: "SAT or ACT scores and CSS Profile due for Early Action"
     url: "https://sfs.mit.edu/undergraduate-students/apply-for-aid/"
   - date: 2026-12-31
-    label: "SAT or ACT scores due for Regular Action"
+    label: "Last chance to sit the SAT or ACT for Regular Action (tests must be taken before 31 Dec)"
     url: "https://mitadmissions.org/apply/firstyear/tests-scores"
   - date: 2027-01-04
     label: "Regular Action deadline"
@@ -52,7 +52,7 @@ glance:
   watch: "One application a year: an Early Action rejection means no Regular Action try. SAT or ACT is required."
 author: "Madan Kumar PC"
 reviewed_by: "Madan Kumar PC"
-last_checked: 2026-10-11
+last_checked: 2026-12-08
 status: published
 published_date: 2026-06-21
 ---

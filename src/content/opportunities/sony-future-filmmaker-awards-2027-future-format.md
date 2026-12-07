@@ -24,13 +24,13 @@ official_links:
 key_dates: []
 opportunity_type: competition
 deadline: 2026-12-15
-deadline_note: "Closes 7:00 AM CST on 15 Dec 2026 (the organiser's time zone). Submit by 14 Dec in India to be safe."
+deadline_note: "Closes 7:00 AM US Central time on 15 Dec 2026 (rule 3.1 says CST), which is 6:30 PM IST the same day. Submit by 14 Dec to be safe."
 rolling: false
 mode: online
 cost: free
 apply_link: "https://www.sonyfuturefilmmakerawards.com/competition/enter"
 author: "Madan Kumar PC"
-last_checked: 2026-11-15
+last_checked: 2026-12-08
 status: published
 published_date: 2026-11-15
 ---

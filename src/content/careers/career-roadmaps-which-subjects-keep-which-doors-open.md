@@ -54,6 +54,14 @@ key_dates:
     label: "JEE Main 2027 Session 1 exam (20 to 24 and 28 January)"
     note: "Dates from the JEE Main 2027 information bulletin; confirm on the NTA site"
     url: "https://jeemain.nta.nic.in/"
+  - date: 2027-02-03
+    label: "JEE Main 2027 Session 2: applications close"
+    note: "11:50 PM. The form opens on 5 January 2027 (JEE Main 2027 information bulletin)"
+    url: "https://jeemain.nta.nic.in/"
+  - date: 2027-04-02
+    label: "JEE Main 2027 Session 2 exam (2 to 7 April)"
+    note: "Dates from the JEE Main 2027 information bulletin; confirm on the NTA site"
+    url: "https://jeemain.nta.nic.in/"
   - date: 2027-03-01
     label: "CMI entrance 2027: applications expected to open"
     note: "Approximate date from CMI's admissions page"
@@ -75,7 +83,7 @@ faq:
     a: "Most Indian entrance exams and universities accept A Level. Some ask for a UGC equivalence certificate (formerly issued by the AIU) or a minimum mark in specific subjects, so check this early, not in Grade 12."
 author: "Madan Kumar PC"
 reviewed_by: "Madan Kumar PC"
-last_checked: 2026-10-18
+last_checked: 2026-12-08
 fold: true
 status: published
 published_date: 2026-10-18
@@ -104,7 +112,7 @@ The roles cover seven families: software engineering, data and AI, cloud and sec
 
 ## Entrance exam dates confirmed so far for 2027
 
-The Key dates box above lists the dates confirmed on official sites: UCEED, NID DAT, CA Foundation, CMI, and JEE Main 2027 Session 1 (applications close on 22 November 2026; the exam is in January 2027). Not yet announced when last checked: CUET-UG, IPMAT, BITSAT, ISI and TNEA 2027. I will add them to this post and to the [Upcoming Deadlines](/deadlines/) page as they come out.
+The Key dates box above lists the dates confirmed on official sites: UCEED, NID DAT, CA Foundation, CMI, and JEE Main 2027 (Session 1 exam 20 to 24 and 28 January 2027; the Session 2 form runs 5 January to 3 February, exam 2 to 7 April 2027). Not yet announced when last checked: CUET-UG, IPMAT, BITSAT, ISI and TNEA 2027. I will add them to this post and to the [Upcoming Deadlines](/deadlines/) page as they come out.
 
 ## Do Indian entrance exams accept Cambridge A Levels?
 

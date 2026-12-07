@@ -104,7 +104,7 @@ const kicker = (it: DatedItem) =>
                   </h4>
                   <p class="deadline-what">{it.url ? <a href={it.url} target="_blank" rel="noopener">{it.label}</a> : it.label}</p>
                   <div class="deadline-meta">
-                    <DeadlineBadge deadline={it.date} rolling={false} showDate />
+                    <DeadlineBadge deadline={it.date} rolling={false} showDate kind={it.kind} />
                     {it.kind === 'deadline' && (
                       <a class="btn btn--outline btn--small" href={`${it.post.path}deadline.ics`} download>
                         <Icon name="calendar" size={16} /> Add to calendar
@@ -169,7 +169,7 @@ const kicker = (it: DatedItem) =>
                       <a href={it.post.path}>{it.post.title}</a>
                     </h4>
                     <p class="deadline-what">{it.url ? <a href={it.url} target="_blank" rel="noopener">{it.label}</a> : it.label}</p>
-                    <DeadlineBadge deadline={it.date} rolling={false} showDate />
+                    <DeadlineBadge deadline={it.date} rolling={false} showDate kind={it.kind} />
                     {it.note && <p class="deadline-note">{it.note}</p>}
                   </div>
                 </li>

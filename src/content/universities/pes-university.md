@@ -22,10 +22,6 @@ official_links:
   - label: "PES University Admissions Portal (Official)"
     url: "https://admissions.pes.edu/"
 key_dates:
-  - date: 2027-02-01
-    label: "PES B.Tech 2027: EAC merit list on JEE Main session 1 (February 2027, tentative)"
-    note: "PES gives the month only; the seat fee for an EAC seat is due by March 2027 (as on 18 Oct 2026)"
-    url: "https://pes.edu/important-dates/"
   - date: 2027-06-01
     label: "PES B.Tech 2027: last month to register (June 2027, tentative)"
     note: "PES gives the month only; JEE Main first-round counselling is also in June"
@@ -46,7 +42,7 @@ glance:
   fee_band: 3-6l
   watch: "KCET seats are for Karnataka candidates, so most others need JEE Main. A weaker JEE rank means a much higher fee, and there are no entry scholarships."
 author: "Madan Kumar PC"
-last_checked: 2026-11-15
+last_checked: 2026-12-08
 status: published
 published_date: 2026-11-15
 ---

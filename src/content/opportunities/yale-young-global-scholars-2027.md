@@ -1,6 +1,6 @@
 ---
 title: "Yale Young Global Scholars 2027: A Two-Week Summer Programme at Yale"
-summary: "Two-week summer sessions at Yale for students aged 16–18, open to every country. Need-based aid available. Regular Decision closes 6 Jan 2027."
+summary: "Two-week summer sessions at Yale for students aged 16–18, open to every country. Need-based aid available. Regular Decision closes 7 Jan 2027 (IST)."
 main_category: opportunities
 extra_categories: [countries]
 grade_band: ["9-10", "11-12"]
@@ -11,7 +11,7 @@ tags_skill: [leadership]
 tags_level: [school]
 tags_audience: [students, parents]
 countries: [united-states]
-parent_summary: "Yale Young Global Scholars is a two-week summer programme on Yale University's campus in the US for school students from all countries. A student must be aged 16 to 18 by 18 July 2027 and be in Grade 10 or 11 now. Full tuition is about USD 7,500 for one session, but need-based aid can cover up to the whole tuition. The last date to apply is 6 January 2027 (US time), and travel and visa costs are the family's own."
+parent_summary: "Yale Young Global Scholars is a two-week summer programme on Yale University's campus in the US for school students from all countries. A student must be aged 16 to 18 by 18 July 2027 and be in Grade 10 or 11 now. Full tuition is about USD 7,500 for one session, but need-based aid can cover up to the whole tuition. The last date to apply is 6 January 2027 at 11:59 PM US Eastern time, which is 10:29 AM on 7 January in India, and travel and visa costs are the family's own."
 official_links:
   - label: "Yale Young Global Scholars (Official)"
     url: "https://globalscholars.yale.edu/"
@@ -33,7 +33,7 @@ key_dates:
     note: "By 11:59 PM US Eastern time"
     url: "https://globalscholars.yale.edu/application-deadlines"
 opportunity_type: summer-programme
-deadline: 2027-01-06
+deadline: 2027-01-07
 deadline_note: "Regular Decision closes 11:59 PM US Eastern time on 6 Jan 2027, which is 10:29 AM IST on 7 Jan"
 rolling: false
 event_dates: "Three sessions in 2027: 20 Jun to 2 Jul, 4 to 16 Jul, 18 to 30 Jul"
@@ -41,7 +41,7 @@ mode: in-person
 cost: paid
 apply_link: "https://globalscholars.yale.edu/how-to-apply"
 author: "Madan Kumar PC"
-last_checked: 2026-11-15
+last_checked: 2026-12-08
 status: published
 published_date: 2026-11-15
 ---
@@ -78,7 +78,7 @@ Need-based aid can cover up to the full tuition, but not travel. If your child i
 ## How to apply
 
 1. Read the eligibility and "required components" pages on the YYGS website.
-2. Fill in the online application before 6 January 2027. Ask for financial aid at the same time if you need it.
+2. Fill in the online application before 11:59 PM US Eastern time on 6 January 2027, which is 10:29 AM IST on 7 January. Ask for financial aid at the same time if you need it.
 3. Give contact details for a parent or guardian and a teacher or school official, as the application asks.
 4. Wait for results by 10 March 2027, then enrol and pay by 15 March 2027 if you accept.
 

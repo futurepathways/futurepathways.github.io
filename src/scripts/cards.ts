@@ -1,6 +1,6 @@
 // Builds a post card in the browser from the JSON index (decision 43, 18 Oct 2026).
 // The markup mirrors src/components/PostCard.astro; its styles live in global.css so both match.
-import { deadlineStatus, statusLabel, formatDateString } from '../lib/deadlines';
+import { deadlineStatus, badgeLabel, formatDateString } from '../lib/deadlines';
 
 export interface CardJson {
   slug: string;
@@ -75,7 +75,7 @@ export function renderCard(c: CardJson, context = '', headingLevel: 'h2' | 'h3' 
   for (const [k, v] of Object.entries(attrs)) if (v !== null && v !== undefined) li.setAttribute(k, v);
 
   const badge = status
-    ? `<span class="post-card-deadline"><span class="deadline" data-deadline="${c.opportunityType ? c.deadline ?? '' : nextDate ?? ''}"${c.rolling ? ' data-rolling="true"' : ''}><span class="badge badge--${status}" data-deadline-badge>${statusLabel[status]}</span></span>${!c.opportunityType && nextDate ? `<span class="post-card-nextdate">${formatDateString(nextDate)}</span>` : ''}</span>`
+    ? `<span class="post-card-deadline"><span class="deadline" data-deadline="${c.opportunityType ? c.deadline ?? '' : nextDate ?? ''}"${c.rolling ? ' data-rolling="true"' : ''}${c.opportunityType ? '' : ' data-kind="key-date"'}><span class="badge badge--${status}" data-deadline-badge>${badgeLabel(status, c.opportunityType ? 'deadline' : 'key-date')}</span></span>${!c.opportunityType && nextDate ? `<span class="post-card-nextdate">${formatDateString(nextDate)}</span>` : ''}</span>`
     : '';
   const tags = c.tags
     .slice(0, 5)

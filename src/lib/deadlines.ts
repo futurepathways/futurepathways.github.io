@@ -11,6 +11,20 @@ export const statusLabel: Record<DeadlineStatus, string> = {
   rolling: 'Rolling',
 };
 
+/** A key date (an exam day, a result day, a closing date on a guide) is not something you apply to, so its badge
+ * says when it is, not whether it is open (7 Dec 2026). */
+export type DatedKind = 'deadline' | 'key-date';
+export const keyDateLabel: Record<DeadlineStatus, string> = {
+  open: 'Coming up',
+  soon: 'Soon',
+  lastday: 'Today',
+  closed: 'Past',
+  rolling: 'Rolling',
+};
+export function badgeLabel(status: DeadlineStatus, kind: DatedKind = 'deadline'): string {
+  return (kind === 'key-date' ? keyDateLabel : statusLabel)[status];
+}
+
 /** Today's date in IST as "YYYY-MM-DD". Works in Node and in the browser. */
 export function istTodayString(now = new Date()): string {
   const ist = new Date(now.getTime() + 5.5 * 60 * 60 * 1000);

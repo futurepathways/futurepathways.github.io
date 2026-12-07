@@ -1,22 +1,23 @@
 ---
 // Deadline badge (PRD 9). The build renders a sensible badge for the build date;
 // src/scripts/deadlines.ts recomputes it in the browser using today's IST date.
-import { deadlineStatus, statusLabel, formatDeadline } from '../lib/deadlines';
+import { deadlineStatus, badgeLabel, formatDeadline, type DatedKind } from '../lib/deadlines';
 
 interface Props {
   deadline: string | null; // YYYY-MM-DD
   rolling: boolean;
   showDate?: boolean; // "31 Dec 2026 (12 days left)" next to the badge
+  kind?: DatedKind; // key dates get "Coming up" rather than "Open"
 }
-const { deadline, rolling, showDate = false } = Astro.props;
+const { deadline, rolling, showDate = false, kind = 'deadline' } = Astro.props;
 const status = deadlineStatus(deadline, rolling);
 ---
 
 {
   status && (
-    <span class="deadline" data-deadline={deadline ?? ''} data-rolling={rolling ? 'true' : undefined}>
+    <span class="deadline" data-deadline={deadline ?? ''} data-rolling={rolling ? 'true' : undefined} data-kind={kind === 'key-date' ? 'key-date' : undefined}>
       <span class={`badge badge--${status}`} data-deadline-badge>
-        {statusLabel[status]}
+        {badgeLabel(status, kind)}
       </span>
       {showDate && deadline && (
         <span class="deadline-text" data-deadline-text>

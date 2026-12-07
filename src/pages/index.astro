@@ -184,10 +184,10 @@ const homeSchema = [
             <li class={`cat-${it.post.category}`}>
               <span class="timeline-date">{formatDateString(it.date)}</span>
               <span class="timeline-body">
-                <a href={it.post.path}>{it.post.title}</a>
-                <span class="timeline-label">{it.label}</span>
+                <a href={it.post.path}>{it.kind === 'key-date' ? it.label : it.post.title}</a>
+                <span class="timeline-label">{it.kind === 'key-date' ? it.post.title : it.label}</span>
               </span>
-              <DeadlineBadge deadline={it.date} rolling={false} />
+              <DeadlineBadge deadline={it.date} rolling={false} kind={it.kind} />
             </li>
           ))}
         </ol>

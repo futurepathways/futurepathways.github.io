@@ -296,7 +296,7 @@ if (faq.length) {
                       <span class="keydates-label">{k.url ? <a href={k.url} target="_blank" rel="noopener">{k.label}</a> : k.label}</span>
                       {k.note && <span class="keydates-note">{k.note}</span>}
                     </span>
-                    <DeadlineBadge deadline={k.date} rolling={false} />
+                    <DeadlineBadge deadline={k.date} rolling={false} kind="key-date" />
                   </li>
                 ))}
               </ul>

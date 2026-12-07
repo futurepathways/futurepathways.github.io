@@ -57,7 +57,7 @@ const status = post.opportunity ? deadlineStatus(post.opportunity.deadline, post
       ) : (
         nextDate && (
           <span class="post-card-deadline" title={post.keyDates.find((k) => k.date === nextDate)?.label}>
-            <DeadlineBadge deadline={nextDate} rolling={false} />
+            <DeadlineBadge deadline={nextDate} rolling={false} kind="key-date" />
             <span class="post-card-nextdate">{formatDateString(nextDate)}</span>
           </span>
         )

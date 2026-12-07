@@ -27,7 +27,7 @@ key_dates:
     note: "Other materials by 6 November; test scores by 30 November"
     url: "https://www.admissions.caltech.edu/apply/first-year-applicants/deadlines"
   - date: 2026-12-31
-    label: "SAT or ACT scores due for Regular Decision"
+    label: "Last chance to sit the SAT or ACT for Regular Decision (testing must be completed before 31 Dec)"
     url: "https://www.admissions.caltech.edu/apply/first-year-applicants/deadlines"
   - date: 2027-01-04
     label: "Regular Decision deadline"
@@ -46,7 +46,7 @@ glance:
   watch: "Aid is need-aware for international students and must be asked for at the first application. Skip it, or miss it in year one, and you can never apply for aid later."
 author: "Madan Kumar PC"
 reviewed_by: "Madan Kumar PC"
-last_checked: 2026-10-11
+last_checked: 2026-12-08
 status: published
 published_date: 2026-07-07
 ---

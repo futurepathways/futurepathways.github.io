@@ -30,10 +30,6 @@ key_dates:
     label: "JGU law early phase: last day to take the LNAT"
     note: "Per the JGLS announcement reported in the press (as on 18 Oct 2026); at least half the law seats are filled in this phase. Confirm on the JGLS portal"
     url: "https://www.barandbench.com/amp/story/Law-School/jindal-global-law-school-announces-early-admissions-for-2027-lnat-uk-test-mandatory"
-  - date: 2027-02-28
-    label: "JGU law late phase: last day to take the LNAT"
-    note: "Late phase runs 1 Dec 2026 to 28 Feb 2027, per press reports of the JGLS announcement (as on 18 Oct 2026). Confirm on the JGLS portal"
-    url: "https://www.livelaw.in/lawschool/law-school-admission/jindal-global-law-school-jgls-announces-early-admissions-2027-lnat-uk-test-mandatory-entrance-exam-540755"
 glance:
   kind: private
   where: "Sonipat, Haryana, near the Delhi border"
@@ -46,7 +42,7 @@ glance:
   fee_band: 6-15l
   watch: "CLAT does not get you into the five-year law degrees; only LNAT-UK counts. Fees rise 10 percent every year and scholarships cover tuition only."
 author: "Madan Kumar PC"
-last_checked: 2026-11-15
+last_checked: 2026-12-08
 status: published
 published_date: 2026-11-15
 ---

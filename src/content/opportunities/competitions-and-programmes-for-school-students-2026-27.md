@@ -38,6 +38,10 @@ key_dates:
     label: "International Chemistry Competition (IChC) 2027: entries close"
     note: "Qualification Round solutions due (5:29 am IST on 4 Jan)"
     url: "https://intchc.org/"
+  - date: 2027-01-04
+    label: "Non-Trivial 2027 programmes: final deadline"
+    note: "Final deadline (end of day in your own time zone); the priority deadline was 15 Dec 2026"
+    url: "https://www.non-trivial.org/"
   - date: 2027-01-05
     label: "Summer Science Research Program (SSRP) 2027: applications close"
     note: "Application and reference letter due (5 pm ET on 4 Jan = 3:30 am IST on 5 Jan)"
@@ -74,6 +78,10 @@ key_dates:
     label: "2027 BIEA International STEM Youth Innovation Competition: international teams submit"
     note: "International teams: report due and STEM Star registration"
     url: "https://bieacompetition.org.uk/2027-competition/"
+  - date: 2027-01-31
+    label: "The Earth Prize 2027: Blueprint submissions close"
+    note: "Submissions close 31 Jan 2027 (12:00 pm CET, which is 4:30 pm IST)"
+    url: "https://www.theearthprize.org/competition"
   - date: 2027-02-21
     label: "Blue Ocean Student Entrepreneur Competition 2027: entries close"
     note: "Pitch video due by midnight on 21 Feb in your own time zone (IST in India)"
@@ -98,6 +106,10 @@ key_dates:
     label: "International Astronomy and Astrophysics Competition (IAAC) 2027: entries close"
     note: "Qualification Round solutions due (5:29 am IST on 15 Mar)"
     url: "https://iaac.space/en"
+  - date: 2027-03-15
+    label: "Wolfram High School Summer Research Program 2027: regular decision deadline"
+    note: "Regular Decision deadline (no time given); results by 23 Apr 2027"
+    url: "https://education.wolfram.com/summer-research-high-school/admission/"
   - date: 2027-04-15
     label: "Purple Comet! Math Meet 2027: contest window closes"
     note: "Contest window closes 15 Apr 2027 (team picks its own slot from 6 Apr)"
@@ -119,14 +131,14 @@ faq:
   - q: "Do these competitions help with university admission?"
     a: "They help when they show real work and real interest: a project, a paper, a ranking in a hard contest. A long list of participation certificates does not. Pick one or two that match a subject you may study and do them properly."
 author: "Madan Kumar PC"
-last_checked: 2026-12-04
+last_checked: 2026-12-08
 status: published
 published_date: 2026-12-04
 ---
 ## At a glance
 
 - **What this is:** 29 competitions and 12 selective programmes that students in India can enter in 2026-27, from maths and science contests to business pitches, essays, art and robotics.
-- **How I checked:** every entry was checked on the organiser's own website on 4 December 2026. Where the organiser has not published a date yet, the table says so.
+- **How I checked:** every entry was checked on the organiser's own website on 4 December 2026, and every date falling before the end of February 2027 was checked again on 7 and 8 December 2026. Where the organiser has not published a date yet, the table says so.
 - **Closing soon:** six close in December 2026. RSI at MIT closes on **12 December** (India time) and RSI-India at IISc on **14 December**.
 - **Cost:** most competitions are free to enter. Programmes usually charge tuition, though RSI, RSI-India, Rockefeller's SSRP, Non-Trivial and FXB Climate Advocates charge none (RSI has a 75 US dollar application fee).
 

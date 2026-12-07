@@ -1,6 +1,6 @@
 // Recomputes every deadline badge on the page using today's IST date (PRD 9),
 // so badges stay right between the daily rebuilds.
-import { deadlineStatus, statusLabel, formatDeadline, istTodayString } from '../lib/deadlines';
+import { deadlineStatus, badgeLabel, formatDeadline, istTodayString } from '../lib/deadlines';
 
 export function refreshDeadlines(root: ParentNode = document) {
   const today = istTodayString();
@@ -11,7 +11,7 @@ export function refreshDeadlines(root: ParentNode = document) {
     const badge = el.querySelector<HTMLElement>('[data-deadline-badge]');
     if (badge && status) {
       badge.className = `badge badge--${status}`;
-      badge.textContent = statusLabel[status];
+      badge.textContent = badgeLabel(status, el.dataset.kind === 'key-date' ? 'key-date' : 'deadline');
     }
     const text = el.querySelector<HTMLElement>('[data-deadline-text]');
     if (text && deadline) text.textContent = formatDeadline(deadline, today);

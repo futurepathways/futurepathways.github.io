@@ -28,7 +28,7 @@ key_dates:
     url: "https://www.imperial.ac.uk/study/apply/undergraduate/process/deadlines/"
   - date: 2026-12-21
     label: "Booking closes for the January ESAT and TMUA sitting"
-    note: "6 pm UK time; the tests run 4 to 8 January 2027"
+    note: "6 pm GMT, which is 11:30 pm IST; the tests run 4 to 8 January 2027"
     url: "https://esat-tmua.ac.uk/"
   - date: 2027-01-13
     label: "UCAS deadline for all other courses"
@@ -47,7 +47,7 @@ glance:
   watch: "Tests come first: if your course needs ESAT, TMUA or UCAT and you skip it, Imperial cannot consider your application. Book early."
 author: "Madan Kumar PC"
 reviewed_by: "Madan Kumar PC"
-last_checked: 2026-10-11
+last_checked: 2026-12-08
 status: published
 published_date: 2026-06-22
 ---
