@@ -175,7 +175,7 @@ Left out, with the reason:
 | 2027-03-01 | careers roadmap | CMI entrance 2027: applications expected to open | Removed | CMI says applications "will open around 1 March 2027"; an estimate stays in the body text |
 | 2027-03-01 | table: GENIUS Olympiad | application due | Confirmed | 1 Mar, 9:00 AM US EST; finals 7 to 12 Jun 2027, Rochester, New York; applications open December 2026 |
 | 2027-03-02 | table: Science Without Borders | entries close | Confirmed, with a warning | 1 Mar 2027, 11:59 pm Eastern; the same page also says the 2027 contest is closed, so the row carries a note |
-| 2027-03-04 | scholarships post | Exeter Excellence Scholarship round 1 | Changed: 4 Mar to 5 Mar 2027 | Round 1 closes Thursday 4 Mar 2027, 11:59 GMT (5:29 am IST on 5 Mar); decisions by 6 Apr; round 2 opens 8 Mar |
+| 2027-03-04 | scholarships post | Exeter Excellence Scholarship round 1 | Confirmed (note added) | Round 1 closes Thursday 4 Mar 2027, "11:59 GMT" with no am or pm stated, so the date stays 4 Mar; decisions by 6 Apr; round 2 opens 8 Mar |
 | 2027-03-05 | scholarships post | SUTD applications and scholarships close | Confirmed | Application period 4 Jan to 5 Mar 2027 |
 | 2027-03-10, 03-15 | Yale Young Global Scholars | decisions; enrol and pay | Confirmed | By 10 Mar 2027, 11:59pm ET; accept and pay by 15 Mar 2027, 11:59pm ET |
 | 2027-03-12 | table: Technovation | registration closes | Confirmed; submission date added | Registration 11 Mar 2027, 23:59 UTC; submissions 5 May 2027, 5pm PDT (5:30 am IST on 6 May) |

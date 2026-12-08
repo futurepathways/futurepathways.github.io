@@ -2328,7 +2328,7 @@
       }
     ],
     "dates": [],
-    "summary": "A 2.5-hour, ten-question maths contest written at your own school; Waterloo uses the score in admissions and scholarships.",
+    "summary": "A maths contest written at your own school on CEMC's contest day; the school orders the papers and runs the sitting.",
     "url": "https://www.cemc.uwaterloo.ca/contests/euclid.html",
     "checked": "2026-12-08",
     "sources": [
@@ -2370,7 +2370,7 @@
     "dates": [
       "Registration opened 1 Dec 2026"
     ],
-    "summary": "Program a bot to play a real-time strategy game against other teams' bots through January; a high school bracket runs alongside the main event.",
+    "summary": "Program a bot to play MIT's strategy game against other teams' bots through January; a high school tournament runs alongside the main event.",
     "url": "https://battlecode.org/",
     "checked": "2026-12-08",
     "sources": [
@@ -2407,7 +2407,7 @@
     "status": "tba",
     "next_round": "2026-27 contest dates not published on 8 Dec 2026; the 2025-26 contests ran in January, February and March",
     "dates": [],
-    "summary": "Four online algorithmic programming contests a season, each in a 4-hour window you choose, with promotion through Bronze, Silver, Gold and Platinum.",
+    "summary": "Free online programming contests each season, with promotion through Bronze, Silver, Gold and Platinum.",
     "url": "https://usaco.org/",
     "checked": "2026-12-08",
     "sources": [
@@ -2445,7 +2445,7 @@
     "status": "tba",
     "next_round": "2027 dates not out on 8 Dec 2026. In 2026: register by 31 Mar, essays by 31 May, 23:59 GMT",
     "dates": [],
-    "summary": "A 2,000-word essay in philosophy, politics, economics, history, psychology, theology or law, judged by Oxford academics.",
+    "summary": "An essay of up to 2,000 words in philosophy, politics, economics, history, psychology, theology or law.",
     "prize": "USD 5,000, 2,000 and 1,000 scholarships per subject; USD 10,000 for the best essay overall",
     "url": "https://www.johnlockeinstitute.com/essay-competition",
     "checked": "2026-12-08",
@@ -2551,7 +2551,7 @@
       "INJSO 2027 for selected students; date not published on 8 Dec"
     ],
     "next_round": "Next NSEJS enrolment expected August 2027",
-    "summary": "India's junior science Olympiad route: the NSEJS school exam, then INJSO, then a training camp that picks the team for IJSO.",
+    "summary": "India's junior science Olympiad route: the NSEJS exam, then INJSO, then the orientation-cum-selection camp that picks the IJSO team.",
     "url": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
     "checked": "2026-12-08",
     "sources": [
@@ -2596,7 +2596,7 @@
       "INBO 31 Jan 2027, 13:30 to 15:30, for students selected from NSEB"
     ],
     "next_round": "Next NSEB enrolment expected August to September 2027",
-    "summary": "India's biology Olympiad route: the NSEB school exam, then INBO, then the orientation camp that picks the IBO team.",
+    "summary": "India's biology Olympiad route: the NSEB exam, then INBO, then the orientation-cum-selection camp that picks the IBO team.",
     "url": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
     "checked": "2026-12-08",
     "sources": [
@@ -2641,7 +2641,7 @@
       "INChO 30 Jan 2027, 13:30 to 16:30, for students selected from NSEC"
     ],
     "next_round": "Next NSEC enrolment expected August to September 2027",
-    "summary": "India's chemistry Olympiad route: the NSEC school exam, then INChO, then the orientation camp that picks the IChO team.",
+    "summary": "India's chemistry Olympiad route: the NSEC exam, then INChO, then the orientation-cum-selection camp that picks the IChO team.",
     "url": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
     "checked": "2026-12-08",
     "sources": [
@@ -2687,7 +2687,7 @@
       "INMO 17 Jan 2027, 12:00 to 16:30, for students selected from RMO"
     ],
     "next_round": "Next IOQM registration expected June 2027",
-    "summary": "India's maths Olympiad route: IOQM, then RMO, then INMO, then the training camp that picks the six-member IMO team.",
+    "summary": "India's maths Olympiad route: IOQM, then RMO, then INMO, then the orientation-cum-selection camp that picks the IMO team.",
     "url": "https://olympiads.hbcse.tifr.res.in/mathematical-olympiad-2026-2027/",
     "checked": "2026-12-08",
     "sources": [
@@ -2728,7 +2728,7 @@
       "Global Finale 29 and 30 Apr 2027 at Wharton"
     ],
     "next_round": "Next registration expected August 2027 (it opened on 10 Aug in 2026)",
-    "summary": "Teams manage a virtual USD 100,000 portfolio for a case-study client over ten weeks and write an investment strategy; the top teams present at Wharton.",
+    "summary": "Teams act as analysts for a case-study client and write an investment strategy; the top teams present at Wharton's Global Finale.",
     "url": "https://globalyouth.wharton.upenn.edu/competitions/investment-competition/",
     "checked": "2026-12-08",
     "sources": [
@@ -2764,7 +2764,7 @@
       "2026 edition: the FAQ gives 30 Jun 2026 as the last day of the competition; entries are closed"
     ],
     "next_round": "A 2027 edition was not announced on 8 Dec 2026; the 2026 edition opened in May",
-    "summary": "Pitch a technology idea that solves a problem in health, education, sport or sustainability; shortlisted teams get training and grants to build it.",
+    "summary": "Pitch an original technology idea that solves a problem in one of four themes: AI living, health and education, sport and tech, or sustainability.",
     "url": "https://www.samsung.com/in/solvefortomorrow/",
     "checked": "2026-12-08",
     "sources": [
@@ -2786,8 +2786,8 @@
     ],
     "entry": "qualifier",
     "india_route": {
-      "name": "Bombay Scottish School (India's IYPT member organisation)",
-      "url": "https://www.events-at-scottishmahim.com/iypt"
+      "name": "Bombay Scottish School, Mahim (listed on IYPT's contact page)",
+      "url": "https://iypt.org/contact/"
     },
     "who": "National teams of five school students; only a country's IYPT member organisation can register a team",
     "gmin": 9,
@@ -2801,7 +2801,7 @@
     "dates": [
       "Team managers pre-register by 15 Dec 2026 (midnight CET)"
     ],
-    "summary": "Teams defend and oppose solutions to 17 open physics problems in 'physics fights' judged by scientists; India's team is chosen by its member school.",
+    "summary": "Teams present and defend solutions to open physics problems before a jury; India's team is chosen by its member organisation.",
     "url": "https://iypt.org/",
     "sources": [
       {
@@ -2850,7 +2850,7 @@
         "label": "competition window, 3 to 5 Aug 2027"
       }
     ],
-    "summary": "A 75-minute multiple-choice maths competition sat at school by more than a dozen countries; no Indian partner is named, so the school registers directly with AMT.",
+    "summary": "A maths competition sat at school, online or on paper; no Indian partner is named, so the school registers directly with AMT.",
     "url": "https://amt.edu.au/amc",
     "sources": [
       {
@@ -2928,7 +2928,7 @@
     "cost_note": "In-person fee was USD 30 a student in 2026; the SMT Online fee is not stated",
     "status": "tba",
     "next_round": "2027 dates not announced. SMT 2026 was 17 to 18 Apr 2026, applications by 18 Feb 2026, 11:59 PM PT",
-    "summary": "Stanford's student-run maths tournament with team, power and individual rounds; international students take part through SMT Online.",
+    "summary": "Stanford's student-run maths tournament; international students take part through SMT Online.",
     "url": "https://www.stanfordmathtournament.org/",
     "sources": [
       {
@@ -2969,7 +2969,7 @@
     "status": "open",
     "deadline": "2027-02-01",
     "deadline_label": "Global Qualifier proposal due 1 Feb 2027 (no time given)",
-    "summary": "Teams answer a request for proposal for a space settlement, as a real aerospace company would; qualifiers go on to the international final.",
+    "summary": "Teams submit a space settlement design proposal in the Global Qualifier; qualifiers go on to the later rounds.",
     "url": "https://www.aerospaceeducationcompetitions.org/",
     "sources": [
       {
@@ -3013,7 +3013,7 @@
       "Programme 11 Jan to 12 Feb 2027",
       "Final event 19 Feb 2027"
     ],
-    "summary": "Teams program a satellite in simulation over five weeks; finalists' code is run on the International Space Station's robots.",
+    "summary": "Teams program a simulated satellite over five weeks; the final event is held at MIT and streamed, and attending is optional.",
     "url": "https://zerorobotics.mit.edu/",
     "sources": [
       {
@@ -3057,7 +3057,7 @@
         "label": "January campaign begins (4 to 28 Jan 2027); register a few days before"
       }
     ],
-    "summary": "Teams search real telescope images for asteroids; discoveries are credited to the students. Indian groups such as Hands-On Universe India run campaigns.",
+    "summary": "Teams search real telescope images for asteroids in month-long online campaigns; Indian groups such as Hands-On Universe India run campaigns.",
     "url": "https://iasc.cosmosearch.org/",
     "sources": [
       {
@@ -3238,7 +3238,7 @@
     "cost_note": "Fee not stated",
     "status": "tba",
     "next_round": "2027 dates not out on 8 Dec 2026; the 2026 competition is closed (judging ended Oct 2026)",
-    "summary": "The world's oldest schools' writing competition, up to 1,000 words; regional winners from five regions and an overall winner invited to London.",
+    "summary": "A writing competition of up to 1,000 words for Commonwealth students; regional winners from five regions, one overall winner, and a London week.",
     "url": "https://www.royalcwsociety.org/writing-competition",
     "sources": [
       {
@@ -3472,7 +3472,7 @@
     "cost_note": "Fee not stated",
     "status": "tba",
     "next_round": "2027 information due in February 2027; the 2026 deadline was 12 noon UK time on 31 Jul 2026",
-    "summary": "An essay of up to 3,000 words on a language, literature or culture question set by Trinity's modern languages fellows.",
+    "summary": "An essay of up to 3,000 words on a language, literature or culture question set by Trinity College.",
     "prize": "GBP 600 and 400, split between student and school",
     "url": "https://www.trin.cam.ac.uk/undergraduate/essay-prizes/languagesandcultures/",
     "sources": [
@@ -3582,7 +3582,7 @@
       "Round 1 results 15 Jan 2027; APLO Mar to Apr 2027; camp May to Jun 2027"
     ],
     "next_round": "Next PLO registration expected September 2027",
-    "summary": "Puzzles that decode unknown languages from clues: the Panini Linguistics Olympiad picks India's team for the International Linguistics Olympiad.",
+    "summary": "Linguistics puzzles: the Panini Linguistics Olympiad's rounds pick India's team for the International Linguistics Olympiad.",
     "url": "https://ioling.org/",
     "sources": [
       {
@@ -3678,7 +3678,7 @@
       "Tournament 13 Feb 2027"
     ],
     "next_round": "Season 31 registration expected around September 2027",
-    "summary": "One of the hardest high school maths tournaments, held twice a year in person; an unofficial online tournament exists with no prizes.",
+    "summary": "A high school maths tournament held in person at MIT and Harvard twice a year; an unofficial online tournament exists with no prizes.",
     "url": "https://www.hmmt.org/",
     "sources": [
       {
@@ -3756,7 +3756,7 @@
     "cost_note": "1,000 yen an entry",
     "status": "tba",
     "next_round": "2027 dates not announced; the 2026 award took entries 1 May to 31 Jul 2026, 23:59 JST",
-    "summary": "A B1 poster on the year's theme, judged by Japan's leading graphic designers; about 200 works are selected and exhibited.",
+    "summary": "A B1 poster on the year's theme; about 200 works are selected and exhibited in Japan.",
     "url": "https://www.jagda.or.jp/awards/student/",
     "sources": [
       {
@@ -3915,7 +3915,7 @@
       "Results usually by the end of March",
       "Winners invited to ISDC 2027, Los Angeles, 27 to 30 May 2027"
     ],
-    "summary": "Design a space settlement and write it up in a report of up to 50 pages; one of the longest-running student space contests.",
+    "summary": "Design a space settlement and write it up in a report of up to 50 pages, alone or in a group.",
     "url": "https://nss.org/nss-space-settlement-contest/",
     "sources": [
       {
@@ -3958,7 +3958,7 @@
       "Wild Card invitations 10 Feb 2027",
       "Registration 15 Jan to 7 Apr 2027 for invited teams"
     ],
-    "summary": "Build an underwater robot from a kit and compete in pool missions; teams outside the US can apply for a Wild Card place at the final.",
+    "summary": "An underwater robotics challenge; teams outside the US can apply for a Wild Card place at the final in Maryland.",
     "url": "https://seaperch.org/competition/",
     "sources": [
       {
@@ -4023,7 +4023,7 @@
     "entry": "qualifier",
     "india_route": {
       "name": "FPS Open Affiliate (for countries without an affiliate)",
-      "url": "https://fpspi.org/open-affiliate/"
+      "url": "https://futureproblemsolving.org/open-affiliate/"
     },
     "who": "School students and teams; India enters through the Open Affiliate programme",
     "gmin": 6,
@@ -4037,7 +4037,7 @@
       "Registration open for 2026-27",
       "World Finals 9 to 13 Jun 2027"
     ],
-    "summary": "Teams and individuals analyse a future scene and write solutions using a six-step process; Open Affiliate winners qualify for the World Finals.",
+    "summary": "Teams and individuals analyse a future scene and write solutions; Open Affiliate winners qualify for the World Finals.",
     "url": "https://fpspi.org/",
     "sources": [
       {
@@ -4079,7 +4079,7 @@
     "cost_note": "Fee not stated",
     "status": "tba",
     "next_round": "Indian qualification dates not published on 8 Dec 2026; contact Odyssey of the Mind India",
-    "summary": "A creative problem-solving competition in which teams build and perform their solutions; India is listed among the international associations.",
+    "summary": "A creative problem-solving competition for school teams; India is listed among the international associations.",
     "url": "https://odysseyofthemind.com/",
     "sources": [
       {

@@ -28,7 +28,6 @@ Report for Madan Kumar PC, covering `PRD-FuturePathways-Competitions.md` (PRD 1)
 |---|---|---|---|
 | Yale Young Global Scholars deadline | 6 Jan 2027 | 7 Jan 2027 | 11:59 PM US Eastern on 6 Jan is 10:29 AM IST on 7 Jan |
 | Animayo poster contest deadline | 31 Dec 2026 | 1 Jan 2027 | 23:59 Canary time on 31 Dec is 5:29 AM IST on 1 Jan |
-| Exeter Excellence Scholarship round 1 | 4 Mar 2027 | 5 Mar 2027 | 11:59 GMT on 4 Mar is 5:29 AM IST on 5 Mar |
 | Caltech and MIT test dates | "scores due" | "last chance to sit the SAT or ACT" | The pages say the test must be taken before 31 Dec |
 | Non-Trivial row | priority deadline 15 Dec | final deadline 4 Jan 2027 (priority kept as a key date) | So the row stays open until the final date |
 
@@ -56,7 +55,7 @@ PRD 1 and PRD 2 named 107 competitions to add. 54 are on the site. The rest fall
 
 ## US-only competitions
 
-None of the 20 (PRD 1) or 15 (PRD 2) US-only competitions was found to have opened to India. None was added.
+The 20 (PRD 1) and 15 (PRD 2) US-only competitions were not rechecked; none was added. PRD 2 row 41, the European DNA Day Essay Contest (ESHG), was not checked either.
 
 ## Things for you to decide
 
@@ -64,10 +63,11 @@ None of the 20 (PRD 1) or 15 (PRD 2) US-only competitions was found to have open
 2. **Blocked sites.** The eleven sites above need a human reader each month.
 3. **One Teen Story, Marshall Society and Cambridge Re:think** may be temporary outages; they can be retried next month.
 4. **Zero Robotics** closes 16 Dec 2026 and **Patricia Grodd** on 16 Dec 2026 (IST). Both are on the site now; worth a mention to any student who fits.
-5. **Monthly audit.** Agreed on 8 Dec: on or about the 1st of each month, recheck every date in the next three months. The rule is in CLAUDE.md. The first run is due 1 January 2027.
+5. **Monthly audit.** Agreed on 8 Dec: on or about the 1st of each month, recheck every date in the next three months. The rule is in CLAUDE.md, but nothing runs it on its own: it happens when you ask Claude to run it. The first run is due 1 January 2027.
 
 ## Still to do from the PRDs
 
 - The verification pass used 7 and 8 Dec 2026 as the checked date for every row; the table shows it.
 - The Summer Schools in India post still carries its five dates by hand (its table has no deadline field). That can move to the derived model later.
 - The PRD 2 count target of 148 rows is not met because 53 rows failed the check; the live count is 95.
+- Decisions 48 to 51 are recorded in CLAUDE.md; the two PRDs themselves are unchanged.

@@ -32,9 +32,9 @@ key_dates:
   - date: 2027-02-11
     label: "PolyU (Hong Kong) main round closes; A Level entry scholarship is automatic"
     url: "https://www.polyu.edu.hk/study/ug/fees-and-scholarships/scholarships/non-local-gceal-ial"
-  - date: 2027-03-05
+  - date: 2027-03-04
     label: "University of Exeter Excellence Scholarship (AAB+, £15,000 a year): round 1 closes"
-    note: "Closes 11:59 GMT on 4 Mar 2027, which is 5:29 am IST on 5 Mar; decisions by 6 Apr. Round 2 runs 8 Mar to 29 Apr 2027"
+    note: "Exeter says 11:59 GMT on 4 Mar 2027 without saying am or pm, so treat 4 Mar as the last day; decisions by 6 Apr. Round 2 runs 8 Mar to 29 Apr 2027"
     url: "https://www.exeter.ac.uk/v8media/universityofexeter/funding/documents/Important-information-TsCs-Exeter-Excellence-UG-2027_28.pdf"
   - date: 2027-03-05
     label: "SUTD (Singapore) A Level applications and scholarships close"
@@ -137,7 +137,7 @@ Taylor's University is not on this list: its 2027 grade awards are only for inte
 | University | A Level grades | What it pays | How you get it |
 |---|---|---|---|
 | [Glasgow](https://www.gla.ac.uk/scholarships/worldchangersglobalexcellencescholarship/) | AAB for most courses; AAA Psychology; A*AA Computing Science, MEng and Law | £10,000 a year (science, engineering, medical and life sciences) or £7,000 a year (arts and social sciences) | Automatic and **guaranteed** at these grades, predicted or achieved. Not for Medicine, Dentistry or Veterinary Medicine. |
-| [Exeter](https://www.exeter.ac.uk/v8media/universityofexeter/funding/documents/Important-information-TsCs-Exeter-Excellence-UG-2027_28.pdf) | AAB or above | £15,000 a year, 150 awards | Application with a statement. Round 1 closes 4 Mar 2027 (11:59 GMT, early on 5 Mar in India), round 2 on 29 Apr 2027. Exeter must not be your insurance choice. |
+| [Exeter](https://www.exeter.ac.uk/v8media/universityofexeter/funding/documents/Important-information-TsCs-Exeter-Excellence-UG-2027_28.pdf) | AAB or above | £15,000 a year, 150 awards | Application with a statement. Round 1 closes 4 Mar 2027 (Exeter says 11:59 GMT, am or pm not stated), round 2 on 29 Apr 2027. Exeter must not be your insurance choice. |
 | [Nottingham](https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/international-undergraduate-excellence-scholarship.aspx) | AAA | £5,000 off the first year | Automatic. |
 | [Lancaster](https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate-international-excellence-scholarship/) | A*AA, with Lancaster as firm choice | £3,000 a year | Automatic. Can be added to Lancaster's India Scholarship (below). |
 | [Surrey](https://www.surrey.ac.uk/fees-and-funding/scholarships-and-bursaries/international-excellence-award-undergraduate) | No fixed grade; judged on results and statement | £5,000 off the first year | Application after your offer; first come, first served; closes 24 Aug 2027. |
