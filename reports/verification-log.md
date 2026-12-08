@@ -6,8 +6,8 @@ Checked 7 and 8 Dec 2026 by Claude for Madan's review (PRD Competitions v1.0, F7
 |---|---|
 | Added | 3 |
 | Changed | 3 |
-| Confirmed | 58 |
-| Could | 9 |
+| Confirmed | 59 |
+| Could | 8 |
 | Removed | 3 |
 
 ## Dates to end of February 2027 (plus the HKU closing date)
@@ -38,7 +38,7 @@ Checked 7 and 8 Dec 2026 by Claude for Madan's review (PRD Competitions v1.0, F7
 | 2027-01-01 | harvard-university | Regular Decision deadline | Confirmed | [link](https://college.harvard.edu/admissions/apply/first-year-applicants) | Due 1 Jan at 11:59pm your local time |
 | 2027-01-01 | princeton-university | Regular Decision deadline | Confirmed | [link](https://admission.princeton.edu/apply/first-year-application-dates-deadlines) | Jan 1, application due |
 | 2027-01-02 | yale-university | Regular Decision deadline | Confirmed | [link](https://admissions.yale.edu/apply) | Regular Decision deadline January 2 |
-| 2027-01-03 | career-roadmaps-which-subjects-keep-which-doors-open | CA Foundation exams (3, 5, 7 and 9 January 2027) | Could not verify | [link](https://www.icai.org/post/exam-jan-2027) | ICAI's January 2027 page and its Important Dates and Requirements PDFs give form dates only; the exam-day notification was not found as text. Left as it was |
+| 2027-01-03 | career-roadmaps-which-subjects-keep-which-doors-open | CA Foundation exams (3, 5, 7 and 9 January 2027) | Confirmed | [link](https://resource.cdn.icai.org/94359exam-aps6372-stu-iff-jan2027.pdf) | ICAI schedule notice of 23 Sep 2026: Foundation on 3rd, 5th, 7th and 9th January 2027, 2 PM IST (papers 3 and 4 end at 4 PM) |
 | 2027-01-03 | flame-university | FLAME Cycle I: apply by this date | Confirmed | [link](https://www.flame.edu.in/admissions/ug/admission-schedule) | Online Cycle I deadline 3 Jan 2027 |
 | 2027-01-04 | competitions-and-programmes-for-school-students-2026-27 | IChC 2027: entries close | Confirmed | [link](https://intchc.org/) | Sunday 3 Jan 2027, 23:59 UTC+0 (5:29 am IST on 4 Jan) |
 | 2027-01-04 | competitions-and-programmes-for-school-students-2026-27 | Non-Trivial 2027: final deadline | Added | [link](https://www.non-trivial.org/) | Final deadline 4 Jan 2027; the table row now stays open until then |
