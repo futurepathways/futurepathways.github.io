@@ -95,7 +95,13 @@ Checked 7 and 8 Dec 2026 by Claude for Madan's review (PRD Competitions v1.0, F7
 
 TNEA 2026 registration (Kumaraguru and PSG posts), JEE Main 2027 Session 1 applications close and exam (careers roadmap and Cambridge A Levels posts), JEE Advanced 2027 exam (IISc and Cambridge A Levels posts). Each pair is one event with one official link. 163 dated items, 158 shown: 106 upcoming, 52 past.
 
-## Checked but not yet published (PRD 1 Phase 2 and the add-on's urgent rows), 8 Dec 2026
+## Rows added on 8 Dec 2026 (PRD 1 Phase 2 and the add-on's urgent rows)
+
+Published as table rows: NFTE World Series of Innovation, HIEEC, Sony Youth, Wharton Data Science, Slingshot, Vermont Pitch, Swift Student Challenge, Euclid, Battlecode, USACO (not announced), John Locke (not announced), ASHG DNA Day (not announced), Berkeley Economic Review (not announced), the four Olympiad routes (IJSO, IBO, IChO, IMO), Wharton Investment Competition (closed) and Samsung Solve for Tomorrow India (closed). Added to the new Summer Programmes Abroad post: Harvard Secondary School Program, Notre Dame Leadership Seminars, LaunchX, Wharton Global Youth, Summer Science Program (deadline not announced), Penn ESAP, Mathcamp (not announced) and UniPrep 101.
+
+Left out: iGEM (site returns no readable text), Harvard Crimson Global Essay Competition (no official page found), Harvard International Review Academic Writing Contest (page needs JavaScript; eligibility unclear), World of 8 Billion (page blocks automated readers), Oxford Essay Prize by OCAR and YRIS Essay Prize (no organiser page found; dropped as agreed on 8 Dec).
+
+The findings each row was built from:
 
 Read on the organiser's own page:
 

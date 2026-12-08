@@ -90,4 +90,4 @@ Residential programmes (staying on campus) give the closest taste of college lif
 | March to April 2027 | Watch for programmes that have not announced 2027 dates yet (YUVIKA, IISER Bhopal, Doon, UCL and others). |
 | May to July 2027 | Programmes run. FLAME takes applications until 9 May and 20 June. |
 
-All these dates are also on the [Upcoming Deadlines](/deadlines/) page. For one programme in detail, read my guide to the [Ashoka Young Scholars Programme 2027](/opportunities/ashoka-young-scholars-programme-2027/).
+All these dates are also on the [Upcoming Deadlines](/deadlines/) page. For one programme in detail, read my guide to the [Ashoka Young Scholars Programme 2027](/opportunities/ashoka-young-scholars-programme-2027/). Looking beyond India? See [Summer Programmes Abroad 2027](/opportunities/summer-programmes-abroad-2027/).

@@ -1,0 +1,361 @@
+[
+  {
+    "id": "harvard-secondary-school-program-2027",
+    "name": "Harvard Summer School Secondary School Program 2027",
+    "host": "Harvard Summer School (Harvard Division of Continuing Education)",
+    "country": "USA",
+    "who": "Age 16 by 13 Jun 2027 and not 19 before 31 Jul 2027; leaving school in 2027, 2028 or 2029 (mostly Classes 11 and 12); any country",
+    "gmin": 11,
+    "gmax": 12,
+    "dates": [
+      "4-week sessions 14 Jun to 8 Jul and 12 Jul to 5 Aug 2027; 7-week session 21 Jun to 6 Aug 2027",
+      "On campus in Cambridge, Massachusetts, online, or commuting"
+    ],
+    "cost": "USD 75 application fee. 4-week residential USD 9,260; 7-week residential USD 15,980; online 4 credits USD 4,180 (2027)",
+    "aid": "Financial aid only for US citizens and permanent residents, so none for students from India",
+    "deadline": "2027-02-11",
+    "deadline_label": "Regular and international deadline (11:59 pm ET on 10 Feb = 10:29 am IST on 11 Feb)",
+    "key_dates": [
+      {
+        "date": "2027-01-14",
+        "label": "early application and priority aid deadline",
+        "note": "11:59 pm ET on 13 Jan = 10:29 am IST on 14 Jan"
+      }
+    ],
+    "status": "open",
+    "how": "Online application with transcript, essay and a recommendation. Residential students from India need a Harvard I-20 and an F-1 visa, so apply by the regular deadline",
+    "summary": "College-credit courses alongside Harvard undergraduates, for 4 or 7 weeks. Residential, commuting or online; international students on an I-20 cannot take the online option.",
+    "url": "https://summer.harvard.edu/high-school-programs/secondary-school-program/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Secondary School Program",
+        "url": "https://summer.harvard.edu/high-school-programs/secondary-school-program/",
+        "publisher": "Harvard Summer School",
+        "year": "2026"
+      },
+      {
+        "label": "High School Programs: Admissions",
+        "url": "https://summer.harvard.edu/high-school/admissions/",
+        "publisher": "Harvard Summer School",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "notre-dame-leadership-seminars-2027",
+    "name": "Notre Dame Leadership Seminars 2027",
+    "host": "University of Notre Dame",
+    "country": "USA",
+    "who": "Class 11 students entering their final school year in 2027, age 16 by 1 Aug 2027. The pages do not say whether students outside the US may apply",
+    "gmin": 11,
+    "gmax": 11,
+    "dates": [
+      "Session I 19 to 30 Jun 2027; Session II 10 to 21 Jul 2027",
+      "University of Notre Dame, Indiana, USA"
+    ],
+    "cost": "USD 75 application fee and USD 150 enrolment fee. Tuition, housing and meals are paid by the university (2027)",
+    "aid": "Fully funded for the roughly 150 students admitted; travel to Indiana is the family's own cost",
+    "deadline": "2027-01-21",
+    "deadline_label": "Applications close (11:59 PM EST on 20 Jan = 10:29 AM IST on 21 Jan)",
+    "key_dates": [
+      {
+        "date": "2027-01-31",
+        "label": "last day for test scores to arrive"
+      }
+    ],
+    "status": "open",
+    "how": "Online application opened 19 Oct 2026; English test (TOEFL, IELTS, DET or PTE) if your school does not teach in English. Ask Notre Dame to confirm that applicants from India are eligible",
+    "summary": "Ten days of seminars on a global issue with Notre Dame faculty, one college credit, and the university pays tuition, room and board for every admitted student.",
+    "url": "https://precollege.nd.edu/leadership-seminars/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Leadership Seminars",
+        "url": "https://precollege.nd.edu/leadership-seminars/",
+        "publisher": "University of Notre Dame Pre-College Programs",
+        "year": "2026"
+      },
+      {
+        "label": "Leadership Seminars: Dates and Deadlines",
+        "url": "https://precollege.nd.edu/leadership-seminars/dates-deadlines/",
+        "publisher": "University of Notre Dame Pre-College Programs",
+        "year": "2026"
+      },
+      {
+        "label": "Leadership Seminars: Fees and Financial Aid",
+        "url": "https://precollege.nd.edu/leadership-seminars/ls-fees-financial-aid/",
+        "publisher": "University of Notre Dame Pre-College Programs",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "launchx-2027",
+    "name": "LaunchX Summer 2027",
+    "host": "LaunchX (a company based in Michigan, not a university)",
+    "country": "USA",
+    "who": "Ages 14 to 18, any country",
+    "gmin": 9,
+    "gmax": 12,
+    "dates": [
+      "In-person Entrepreneurship 27 Jun to 24 Jul 2027, Ann Arbor, Michigan, USA",
+      "Online Entrepreneurship 5 Jul to 6 Aug 2027"
+    ],
+    "cost": "Application fee USD 75 by 21 Jan 2027, USD 100 after. In-person USD 13,495 plus a USD 250 international fee; online USD 7,495; online bootcamp USD 2,495 (2027)",
+    "aid": "Fee waivers and tuition awards are open to applicants from every country; the financial award deadline is 4 Mar 2027",
+    "deadline": "2027-03-31",
+    "deadline_label": "Final deadline (no time given)",
+    "key_dates": [
+      {
+        "date": "2027-01-21",
+        "label": "early deadline (lower application fee)"
+      },
+      {
+        "date": "2027-03-04",
+        "label": "financial award deadline"
+      }
+    ],
+    "status": "open",
+    "how": "Online application and interview; LaunchX puts you in a start-up team and you build a real product over the summer",
+    "summary": "Build a start-up in a team of students from many countries, with mentors from industry. Four weeks on a US campus or five weeks online.",
+    "url": "https://launchx.com/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "How to Apply",
+        "url": "https://launchx.com/admissions/how-to-apply",
+        "publisher": "LaunchX",
+        "year": "2026"
+      },
+      {
+        "label": "Cost",
+        "url": "https://launchx.com/admissions/cost",
+        "publisher": "LaunchX",
+        "year": "2026"
+      },
+      {
+        "label": "Financial Awards",
+        "url": "https://launchx.com/admissions/financial-awards",
+        "publisher": "LaunchX",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "wharton-global-youth-summer-2027",
+    "name": "Wharton Global Youth Program, on-campus summer 2027",
+    "host": "The Wharton School, University of Pennsylvania",
+    "country": "USA",
+    "who": "High school students leaving school in 2028 to 2030 (depends on the programme), GPA 3.3 or above; international applicants need TOEFL iBT 100, IELTS 7 or Duolingo 130",
+    "gmin": 9,
+    "gmax": 12,
+    "dates": [
+      "Two- and three-week programmes between 6 Jun and 7 Aug 2027: Essentials of Finance and of Entrepreneurship, AI Leadership, Data Science Academy, Moneyball Academy, Product Design, M&TSI, Leadership in the Business World",
+      "Wharton School, Philadelphia, USA"
+    ],
+    "cost": "USD 8,599 to 12,299 depending on the programme, plus a USD 100 application fee (2027). Travel, visa fees and off-campus meals extra",
+    "aid": "Financial aid is generally not available to international students, and fee waivers are not offered to them",
+    "deadline": "2027-01-28",
+    "deadline_label": "Priority deadline (5:00 pm ET on 27 Jan = 3:30 am IST on 28 Jan); Wharton urges international applicants to meet it for visa time",
+    "key_dates": [
+      {
+        "date": "2027-03-20",
+        "label": "final deadline for most programmes",
+        "note": "5:00 pm ET on 19 Mar = 3:30 am IST on 20 Mar; Leadership in the Business World and M&TSI close at the priority deadline"
+      }
+    ],
+    "status": "open",
+    "how": "Online application with transcript, essay and English test score",
+    "summary": "Business, finance, data science and entrepreneurship programmes taught on Wharton's campus. Not the same as Wharton's free investment and data science competitions.",
+    "url": "https://globalyouth.wharton.upenn.edu/in-person-programs/application-information/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "In-Person Programs: Application Information",
+        "url": "https://globalyouth.wharton.upenn.edu/in-person-programs/application-information/",
+        "publisher": "Wharton Global Youth Program",
+        "year": "2026"
+      },
+      {
+        "label": "In-Person Programs: Costs and Aid",
+        "url": "https://globalyouth.wharton.upenn.edu/in-person-programs/costs-and-aid/",
+        "publisher": "Wharton Global Youth Program",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "summer-science-program-2027",
+    "name": "Summer Science Program (SSP) 2027",
+    "host": "Summer Science Program International",
+    "country": "USA",
+    "who": "Students finishing Class 11 in 2027 (leaving school in 2028); any country",
+    "gmin": 11,
+    "gmax": 11,
+    "dates": [
+      "Five weeks from mid-June 2027 at partner university campuses in the USA (2027 hosts to be announced)"
+    ],
+    "cost": "USD 12,200 for 2027, covering tuition, room, board, supplies and local trips. Free to apply",
+    "aid": "Need-based aid decided after admission; international applicants can request it. Admission is need-blind",
+    "status": "upcoming",
+    "next_round": "Applications open 4 Jan 2027 at 10 am ET. The deadline was to be announced in early December 2026 and was not on the page on 8 Dec 2026",
+    "how": "Online application from 4 Jan 2027",
+    "summary": "Research in astrophysics, biochemistry, genomics or synthetic chemistry in small teams, run by a non-profit with university partners since 1959.",
+    "url": "https://ssp.org/application/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Application",
+        "url": "https://ssp.org/application/",
+        "publisher": "Summer Science Program",
+        "year": "2026"
+      },
+      {
+        "label": "Fees and Financial Aid",
+        "url": "https://ssp.org/fees-financial-aid/",
+        "publisher": "Summer Science Program",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "penn-esap-2027",
+    "name": "Engineering Summer Academy at Penn (ESAP) 2027",
+    "host": "University of Pennsylvania, School of Engineering",
+    "country": "USA",
+    "who": "Finished Class 9; age 15 by 11 Jul 2027 and not 19; GPA 3.0 or above; non-native English speakers need TOEFL iBT 100, IELTS 7 or DET 130 unless schooled in English",
+    "gmin": 10,
+    "gmax": 12,
+    "dates": [
+      "11 to 30 Jul 2027, University of Pennsylvania, Philadelphia, USA"
+    ],
+    "cost": "USD 95 application fee; USD 9,500 programme fee; about USD 710 more in international registration, visa and SEVIS fees (2027)",
+    "aid": "Limited need-based aid for US citizens and permanent residents only",
+    "deadline": "2027-02-18",
+    "deadline_label": "Applications close (11:59 PM EST on 17 Feb = 10:29 AM IST on 18 Feb)",
+    "status": "open",
+    "how": "Online application; decisions from 5 Mar 2027; students from India need an F-1 visa",
+    "summary": "Three weeks of college-level engineering courses, from biotechnology and robotics to computer science, with Penn faculty. ESAP says it is not a summer camp.",
+    "url": "https://esap.engineering.upenn.edu/apply/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Apply",
+        "url": "https://esap.engineering.upenn.edu/apply/",
+        "publisher": "Engineering Summer Academy at Penn",
+        "year": "2026"
+      },
+      {
+        "label": "International Students",
+        "url": "https://esap.engineering.upenn.edu/apply/international-students/",
+        "publisher": "Engineering Summer Academy at Penn",
+        "year": "2026"
+      },
+      {
+        "label": "Fast Facts",
+        "url": "https://esap.engineering.upenn.edu/about/fast-facts/",
+        "publisher": "Engineering Summer Academy at Penn",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "mathcamp-2027",
+    "name": "Canada/USA Mathcamp 2027",
+    "host": "Mathcamp (Mathematics Foundation of America)",
+    "country": "USA or Canada",
+    "who": "Ages 13 to 18 from any country; entry by a qualifying quiz",
+    "gmin": 8,
+    "gmax": 12,
+    "dates": [
+      "Five weeks, late June to early August 2027; the 2027 campus and dates were still to be announced on 8 Dec 2026 (2026 ran 28 Jun to 2 Aug at Champlain College, Vermont)"
+    ],
+    "cost": "No application fee. 2026 cost USD 7,500 before aid; the 2027 figure was not yet published",
+    "aid": "Need-based aid for international students too, including full scholarships and travel grants",
+    "status": "tba",
+    "next_round": "The 2027 application and qualifying quiz are expected in January 2027. The 2026 deadline was 23 Feb, 11:59 pm ET",
+    "how": "Solve the qualifying quiz, then apply online",
+    "summary": "Five weeks of university-level mathematics with a flexible timetable, for students who love maths for its own sake.",
+    "url": "https://mathcamp.org/admission",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Admission",
+        "url": "https://mathcamp.org/admission",
+        "publisher": "Canada/USA Mathcamp",
+        "year": "2026"
+      },
+      {
+        "label": "Deadlines",
+        "url": "https://mathcamp.org/admission/deadlines",
+        "publisher": "Canada/USA Mathcamp",
+        "year": "2026"
+      },
+      {
+        "label": "Tuition and Financial Aid",
+        "url": "https://mathcamp.org/admission/tuition",
+        "publisher": "Canada/USA Mathcamp",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "uniprep-101-summer-school-2027",
+    "name": "UniPrep 101 Summer School 2027",
+    "host": "UniPrep 101, with SUTD and SMU Academy",
+    "country": "Singapore",
+    "who": "Grades 9 to 12 with working English; 25 students per camp; places go in order of applying after a video call",
+    "gmin": 9,
+    "gmax": 12,
+    "dates": [
+      "StemPrep101 at SUTD 5 to 11 Jul 2027; BizPrep101 at SMU 6 to 11 Jul 2027; Design prep 5 to 11 Jul 2027 (details to come)",
+      "Singapore; programme starts and ends at Changi Airport"
+    ],
+    "cost": "Fee not published on the website; ask the organiser. Covers tuition, hotel on a twin-sharing basis, transfers, local transport, most meals and a chaperone. Flights, visa and insurance extra",
+    "aid": "One full scholarship is offered; the criteria and deadline are not published",
+    "deadline": "2027-04-15",
+    "deadline_label": "Final deadline; registration and full payment due (no time given)",
+    "key_dates": [
+      {
+        "date": "2027-01-15",
+        "label": "early bird deadline"
+      }
+    ],
+    "status": "open",
+    "how": "Online form (about five minutes), then a video call with the UniPrep 101 team, then an admission decision",
+    "summary": "A week inside a Singapore university: design and robotics at SUTD, or a live business case at SMU, taught by university faculty, with a certificate from the host university.",
+    "url": "https://uniprep101.com/",
+    "post": "/opportunities/uniprep-101-summer-school-2027-singapore/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "UniPrep 101: Summer School 2027",
+        "url": "https://uniprep101.com/",
+        "publisher": "UniPrep 101",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "ref": "yale-young-global-scholars-2027"
+  },
+  {
+    "ref": "stanford-sumac-2027"
+  },
+  {
+    "ref": "rsi-mit"
+  },
+  {
+    "ref": "rockefeller-ssrp-2027"
+  },
+  {
+    "ref": "wolfram-summer-research-2027"
+  },
+  {
+    "ref": "uwc-dilijan-astrophysics-academy-2027"
+  },
+  {
+    "ref": "xlab-international-science-camp-2027"
+  }
+]

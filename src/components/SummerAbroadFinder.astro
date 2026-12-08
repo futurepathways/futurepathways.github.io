@@ -1,0 +1,476 @@
+---
+// Summer Programmes Abroad finder (8 Dec 2026): a comparable table of summer programmes outside India that
+// students in India can apply to, from src/data/summer-abroad-2027.json. Programmes that already sit in the
+// competitions table appear here by reference, so each fact and date is stored once (add-on PRD, G2).
+import { formatDateString } from '../lib/deadlines';
+import { summerAbroadEntries } from '../lib/summerAbroad';
+import { statusLabel } from '../lib/competitions';
+
+const COMP = '/opportunities/competitions-and-programmes-for-school-students-2026-27/';
+const classes = [8, 9, 10, 11, 12];
+
+// One shape for the table, whichever kind of row it came from.
+const rows = summerAbroadEntries.map((e) => {
+  if (e.kind === 'own') {
+    const r = e.row;
+    return {
+      id: r.id,
+      name: r.name,
+      host: r.host,
+      country: r.country,
+      who: r.who,
+      gmin: r.gmin,
+      gmax: r.gmax,
+      dates: r.dates,
+      cost: r.cost,
+      aid: r.aid,
+      deadline: r.deadline,
+      deadlineLabel: r.deadline_label,
+      keyDates: r.key_dates,
+      status: r.status,
+      nextRound: r.next_round,
+      how: r.how,
+      summary: r.summary,
+      url: r.url,
+      post: r.post,
+      note: r.note,
+      checked: r.checked,
+      more: null as string | null,
+    };
+  }
+  const r = e.row;
+  const country = r.where.split(',').pop()?.trim() ?? r.where;
+  return {
+    id: r.id,
+    name: r.title,
+    host: r.org,
+    country,
+    who: r.who,
+    gmin: r.gmin,
+    gmax: r.gmax,
+    dates: [r.where, ...r.dates],
+    cost: r.cost_note,
+    aid: 'See the cost line and the official page',
+    deadline: r.deadline,
+    deadlineLabel: r.deadline_label,
+    keyDates: r.key_dates,
+    status: r.status,
+    nextRound: r.next_round,
+    how: 'Apply on the official page',
+    summary: r.summary,
+    url: r.url,
+    post: r.post,
+    note: r.note,
+    checked: r.checked,
+    more: `${COMP}#cf-${r.id}`,
+  };
+});
+const rank = { open: 0, upcoming: 1, tba: 2, closed: 3 } as const;
+rows.sort((a, b) => rank[a.status] - rank[b.status] || (a.deadline ?? '9999').localeCompare(b.deadline ?? '9999') || a.name.localeCompare(b.name));
+const countries = Array.from(new Set(rows.map((r) => r.country))).sort((a, b) => a.localeCompare(b));
+const refs = summerAbroadEntries
+  .filter((e) => e.kind === 'own')
+  .flatMap((e) => (e.kind === 'own' ? e.row.sources.map((s) => ({ ...s, title: e.row.name })) : []))
+  .sort((a, b) => a.title.localeCompare(b.title));
+---
+
+<section class="sa" data-sa aria-labelledby="sa-heading">
+  <h2 id="sa-heading">Compare the programmes</h2>
+  <p class="sa-lead">
+    <strong>{rows.length} programmes</strong>, soonest deadline first. Every link opens the official page. Programmes
+    marked "Details in the competitions table" are described in full there; this table shows the same stored facts.
+  </p>
+
+  <form class="sa-filters js-only" data-sa-form aria-label="Filter summer programmes abroad">
+    <label class="sa-search">
+      <span>Search</span>
+      <input type="search" name="q" placeholder="Name, university, country or subject" autocomplete="off" />
+    </label>
+    <label>
+      <span>My class now</span>
+      <select name="cls">
+        <option value="">Any class</option>
+        {classes.map((c) => <option value={String(c)}>Class {c}</option>)}
+      </select>
+    </label>
+    <label>
+      <span>Country</span>
+      <select name="country">
+        <option value="">Anywhere</option>
+        {countries.map((c) => <option value={c}>{c}</option>)}
+      </select>
+    </label>
+    <label class="sa-check">
+      <input type="checkbox" name="open" value="1" />
+      <span>Open or opening soon</span>
+    </label>
+    <button type="button" class="btn btn--outline btn--small" data-sa-clear>Clear</button>
+  </form>
+  <p class="sa-count" data-sa-count aria-live="polite"></p>
+
+  <div class="sa-table-wrap">
+    <table class="sa-table">
+      <thead>
+        <tr>
+          <th scope="col">Programme and host</th>
+          <th scope="col">Who can apply</th>
+          <th scope="col">Dates and place</th>
+          <th scope="col">Cost and financial aid</th>
+          <th scope="col">Deadline (India time) and how to apply</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          rows.map((r) => (
+            <tr
+              data-row
+              id={`sa-${r.id}`}
+              data-text={`${r.name} ${r.host} ${r.country} ${r.summary} ${r.dates.join(' ')}`.toLowerCase()}
+              data-gmin={String(r.gmin)}
+              data-gmax={String(r.gmax)}
+              data-country={r.country}
+              data-status={r.status}
+              data-deadline={r.deadline ?? ''}
+            >
+              <th scope="row" data-label="Programme and host">
+                <a href={r.url} target="_blank" rel="noopener">
+                  {r.name} <span class="sa-ext" aria-label="(official site, opens in a new tab)">↗</span>
+                </a>
+                <span class="sa-sub">{r.host}</span>
+                <span class="sa-summary">{r.summary}</span>
+                {r.post && (
+                  <a class="sa-guide" href={r.post}>
+                    Read my full guide
+                  </a>
+                )}
+                {r.more && (
+                  <a class="sa-guide" href={r.more}>
+                    Details in the competitions table
+                  </a>
+                )}
+              </th>
+              <td data-label="Who can apply">{r.who}</td>
+              <td data-label="Dates and place">
+                {r.dates.map((d) => (
+                  <span class="sa-line">{d}</span>
+                ))}
+              </td>
+              <td data-label="Cost and financial aid">
+                <span class="sa-line">{r.cost}</span>
+                <span class="sa-sub">{r.aid}</span>
+              </td>
+              <td data-label="Deadline and how to apply">
+                <span class={`sa-status sa-status--${r.status}`} data-sa-status>
+                  {statusLabel[r.status]}
+                </span>
+                {r.deadline && (
+                  <span class="sa-apply">
+                    <strong>{formatDateString(r.deadline)}</strong>
+                    {r.deadlineLabel && <span class="sa-sub">{r.deadlineLabel}</span>}
+                  </span>
+                )}
+                {r.keyDates.map((k) => (
+                  <span class="sa-line">
+                    <strong>{formatDateString(k.date)}</strong> {k.label}
+                    {k.note && <span class="sa-sub">{k.note}</span>}
+                  </span>
+                ))}
+                {r.nextRound && <span class="sa-sub">{r.nextRound}</span>}
+                <span class="sa-line">{r.how}</span>
+                {r.note && <span class="sa-sub">{r.note}</span>}
+                <span class="sa-checked">Checked {formatDateString(r.checked)}</span>
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+  <p class="sa-empty" data-sa-empty hidden>Nothing matches. Try clearing a filter.</p>
+  <p class="sa-note">
+    Every row shows the day it was checked on the organiser's official page. Fees are the published figures for the
+    year shown and do not include flights, visa or insurance. Always confirm on the official page before you pay.
+  </p>
+
+  <section class="sa-refs" aria-labelledby="sa-refs-heading">
+    <h2 id="sa-refs-heading">References</h2>
+    <p class="sa-note">
+      Official pages read for the programmes described on this page. Sources for the programmes shared with the
+      competitions table are listed on that page.
+    </p>
+    <ol>
+      {
+        refs.map((s) => (
+          <li>
+            {s.publisher}. ({s.year}). {s.label} [{s.title}].{' '}
+            <a href={s.url} target="_blank" rel="noopener">
+              {s.url}
+            </a>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+</section>
+
+<script>
+  function istToday(): string {
+    return new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
+  }
+  document.querySelectorAll<HTMLElement>('[data-sa]').forEach((root) => {
+    const form = root.querySelector<HTMLFormElement>('[data-sa-form]')!;
+    const rows = Array.from(root.querySelectorAll<HTMLTableRowElement>('[data-row]'));
+    const count = root.querySelector<HTMLElement>('[data-sa-count]')!;
+    const empty = root.querySelector<HTMLElement>('[data-sa-empty]')!;
+    const today = istToday();
+    for (const r of rows) {
+      const d = r.dataset;
+      if ((d.status === 'open' || d.status === 'upcoming') && d.deadline && d.deadline < today) {
+        d.status = 'closed';
+        const s = r.querySelector<HTMLElement>('[data-sa-status]');
+        if (s) {
+          s.textContent = 'Deadline passed';
+          s.className = 'sa-status sa-status--closed';
+        }
+      }
+    }
+    const params = new URLSearchParams(location.search);
+    for (const el of Array.from(form.elements) as HTMLInputElement[]) {
+      const v = params.get(el.name);
+      if (v === null) continue;
+      if (el.type === 'checkbox') el.checked = v === el.value;
+      else el.value = v;
+    }
+    function apply() {
+      const f = new FormData(form);
+      const q = String(f.get('q') || '').trim().toLowerCase();
+      const cls = Number(f.get('cls') || 0);
+      const country = String(f.get('country') || '');
+      const open = f.get('open') === '1';
+      let shown = 0;
+      for (const r of rows) {
+        const d = r.dataset;
+        const ok =
+          (!q || q.split(/\s+/).every((w) => (d.text || '').includes(w))) &&
+          (!cls || (cls >= Number(d.gmin) && cls <= Number(d.gmax))) &&
+          (!country || d.country === country) &&
+          (!open || d.status === 'open' || d.status === 'upcoming');
+        r.hidden = !ok;
+        if (ok) shown++;
+      }
+      count.textContent = shown === rows.length ? `Showing all ${rows.length}` : `${shown} of ${rows.length} match`;
+      empty.hidden = shown > 0;
+      const out = new URLSearchParams();
+      f.forEach((v, k) => v && out.set(k, String(v)));
+      const qs = out.toString();
+      history.replaceState(null, '', qs ? `?${qs}` : location.pathname + location.hash);
+    }
+    form.addEventListener('input', apply);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    root.querySelector('[data-sa-clear]')!.addEventListener('click', () => {
+      form.reset();
+      apply();
+    });
+    apply();
+  });
+</script>
+
+<style>
+  .sa {
+    margin: 2rem 0 2.4rem;
+  }
+  .sa h2 {
+    margin: 0 0 0.3rem;
+  }
+  .sa-lead {
+    margin: 0 0 1rem;
+    color: var(--text-muted);
+  }
+  .sa-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 0.8rem;
+    align-items: flex-end;
+    margin-bottom: 0.5rem;
+  }
+  .sa-filters label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    font-weight: 600;
+    font-size: 0.85rem;
+  }
+  .sa-filters label > span {
+    color: var(--text-muted);
+  }
+  .sa-filters select,
+  .sa-filters input[type='search'] {
+    font: inherit;
+    font-weight: 400;
+    font-size: 0.95rem;
+    min-height: 40px;
+    padding: 0.3rem 0.6rem;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    color: var(--text);
+  }
+  .sa-search {
+    flex: 1 1 100%;
+  }
+  .sa-search input {
+    width: 100%;
+    font-size: 1.05rem;
+    min-height: 46px;
+  }
+  .sa-filters .sa-check {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 40px;
+  }
+  .sa-check input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--blue);
+  }
+  .sa-count {
+    margin: 0.3rem 0 0.6rem;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+  }
+  .sa-table-wrap {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .sa-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .sa-table thead th {
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    background: var(--bg-soft);
+    padding: 0.6rem 0.7rem;
+  }
+  .sa-table td,
+  .sa-table tbody th {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.7rem 0.7rem;
+    border-top: 1px solid var(--border);
+    font-weight: 400;
+  }
+  .sa-table tbody th {
+    width: 26%;
+  }
+  .sa-table tbody th > a:first-child {
+    font-weight: 700;
+  }
+  .sa-sub,
+  .sa-summary,
+  .sa-line,
+  .sa-apply,
+  .sa-guide,
+  .sa-checked {
+    display: block;
+  }
+  .sa-sub {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    margin-top: 0.2rem;
+  }
+  .sa-summary {
+    margin-top: 0.35rem;
+  }
+  .sa-line {
+    margin-top: 0.3rem;
+  }
+  .sa-guide {
+    margin-top: 0.4rem;
+    font-weight: 600;
+  }
+  .sa-apply {
+    margin-top: 0.3rem;
+  }
+  .sa-checked {
+    margin-top: 0.35rem;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+  .sa-ext {
+    font-size: 0.8em;
+  }
+  .sa-status {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    padding: 0.1rem 0.5rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+  }
+  .sa-status--open {
+    color: var(--green, #1a7f37);
+    border-color: currentColor;
+  }
+  .sa-status--upcoming {
+    color: var(--blue);
+    border-color: currentColor;
+  }
+  .sa-empty,
+  .sa-note {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin: 0.8rem 0 0;
+  }
+  .sa-refs {
+    margin-top: 2rem;
+  }
+  .sa-refs ol {
+    font-size: 0.88rem;
+    padding-left: 1.2rem;
+  }
+  .sa-refs li {
+    margin: 0.35rem 0;
+    overflow-wrap: anywhere;
+  }
+  @media (max-width: 800px) {
+    .sa-table thead {
+      display: none;
+    }
+    .sa-table tr {
+      display: block;
+      border-top: 1px solid var(--border);
+      padding: 0.4rem 0;
+    }
+    .sa-table tr:first-child {
+      border-top: 0;
+    }
+    .sa-table td,
+    .sa-table tbody th {
+      display: block;
+      width: auto;
+      border-top: 0;
+      padding: 0.45rem 0.8rem;
+    }
+    .sa-table td::before {
+      content: attr(data-label);
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.15rem;
+    }
+  }
+</style>

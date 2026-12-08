@@ -1,67 +1,10 @@
 ---
-// Competition Finder (4 Dec 2026): a filterable table of competitions and selective programmes open to
-// school students in India, from src/data/competitions-2027.json. Every fact was checked on the
-// organiser's official page on the date in the note below. Without JavaScript every row shows; with it,
-// filters narrow the list, and rows whose deadline has passed are marked closed on the reader's own date.
-import { z } from 'astro/zod';
+// Competition Finder (4 Dec 2026, data moved to src/lib/competitions.ts on 8 Dec 2026): a filterable table of
+// competitions and selective programmes open to school students in India. Every fact was checked on the
+// organiser's official page on the date shown in the row. Without JavaScript every row shows; with it, filters
+// narrow the list, and rows whose deadline has passed are marked closed on the reader's own date.
 import { formatDateString } from '../lib/deadlines';
-import raw from '../data/competitions-2027.json';
-
-const areaLabel: Record<string, string> = {
-  science: 'Science',
-  maths: 'Maths',
-  coding: 'Coding, tech and robotics',
-  environment: 'Environment and climate',
-  business: 'Business and entrepreneurship',
-  essay: 'Essays, debate and policy',
-  arts: 'Art, writing and film',
-  research: 'Research projects',
-};
-const entryLabel: Record<string, string> = {
-  solo: 'On your own',
-  team: 'As a team',
-  'solo-or-team': 'On your own or in a team',
-  school: 'Through your school',
-  qualifier: 'Through a national round',
-};
-const statusLabel: Record<string, string> = {
-  open: 'Open now',
-  upcoming: 'Opens later this cycle',
-  closed: 'Closed for 2026-27',
-  tba: '2027 dates not out yet',
-};
-
-const schema = z.array(
-  z.object({
-    id: z.string(),
-    title: z.string().min(3),
-    org: z.string().min(2),
-    type: z.enum(['competition', 'programme']),
-    areas: z.array(z.enum(Object.keys(areaLabel) as [string, ...string[]])).min(1),
-    entry: z.enum(['solo', 'team', 'solo-or-team', 'school', 'qualifier']),
-    who: z.string().min(5).max(160),
-    gmin: z.number().int().min(1).max(12),
-    gmax: z.number().int().min(1).max(12),
-    format: z.enum(['online', 'in-person', 'hybrid']),
-    where: z.string().min(3).max(100),
-    cost: z.enum(['free', 'paid']),
-    cost_note: z.string().min(3).max(110),
-    status: z.enum(['open', 'upcoming', 'closed', 'tba']),
-    deadline: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
-    deadline_label: z.string().max(110).optional(),
-    dates: z.array(z.string().min(3)).default([]),
-    next_round: z.string().optional(),
-    summary: z.string().min(30).max(200),
-    prize: z.string().max(110).optional(),
-    url: z.string().url(),
-    post: z.string().optional(),
-    note: z.string().max(170).optional(),
-    sources: z
-      .array(z.object({ label: z.string().min(3), url: z.string().url(), publisher: z.string().min(2), year: z.string() }))
-      .min(1),
-  }),
-);
-const all = schema.parse(raw);
+import { competitionRows as all, areaLabel, entryLabel, statusLabel } from '../lib/competitions';
 const rank = { open: 0, upcoming: 1, tba: 2, closed: 3 } as const;
 // Soonest deadline first among open and upcoming; then dates not out; then closed. A to Z within ties.
 const rows = [...all].sort(
@@ -189,6 +132,12 @@ const references = refs.filter((s) => !seen.has(s.url) && seen.add(s.url));
                     {r.deadline_label && <span class="cf-sub">{r.deadline_label}</span>}
                   </span>
                 )}
+                {r.key_dates.map((k) => (
+                  <span class="cf-line">
+                    <strong>{formatDateString(k.date)}</strong> {k.label}
+                    {k.note && <span class="cf-sub">{k.note}</span>}
+                  </span>
+                ))}
                 {r.dates.map((d) => (
                   <span class="cf-line">{d}</span>
                 ))}
@@ -197,8 +146,14 @@ const references = refs.filter((s) => !seen.has(s.url) && seen.add(s.url));
               </td>
               <td data-label="Entry and cost">
                 <span class="cf-mode">{entryLabel[r.entry]}</span>
+                {r.india_route && (
+                  <span class="cf-line">
+                    In India: <a href={r.india_route.url} target="_blank" rel="noopener">{r.india_route.name}</a>
+                  </span>
+                )}
                 <span class="cf-sub">{r.where}</span>
                 <span class="cf-line">{r.cost_note}</span>
+                <span class="cf-checked">Checked {formatDateString(r.checked)}</span>
               </td>
             </tr>
           ))
@@ -208,14 +163,14 @@ const references = refs.filter((s) => !seen.has(s.url) && seen.add(s.url));
   </div>
   <p class="cf-empty" data-cf-empty hidden>Nothing matches. Try clearing a filter.</p>
   <p class="cf-note">
-    Checked on each organiser's official page on 4 December 2026. Dates and fees change every year, and some organisers
-    publish late; always confirm on the official page before you register or pay. Times are in India Standard Time
-    where the organiser gives one.
+    Every row shows the day it was checked on the organiser's official page. Dates and fees change every year, and
+    some organisers publish late; always confirm on the official page before you register or pay. Times are in India
+    Standard Time where the organiser gives one.
   </p>
 
   <section class="cf-refs" aria-labelledby="cf-refs-heading">
     <h2 id="cf-refs-heading">References</h2>
-    <p class="cf-note">Official pages each entry was checked against, retrieved on 4 December 2026.</p>
+    <p class="cf-note">Official pages each entry was checked against, retrieved on the date shown in its row.</p>
     <ol>
       {
         references.map((s) => (
@@ -402,6 +357,12 @@ const references = refs.filter((s) => !seen.has(s.url) && seen.add(s.url));
   .cf-sub,
   .cf-summary,
   .cf-line,
+  .cf-checked {
+    display: block;
+    margin-top: 0.35rem;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
   .cf-status {
     display: block;
   }

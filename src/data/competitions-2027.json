@@ -53,7 +53,9 @@
         "year": "2026"
       }
     ],
-    "note": "Teams choose a business or social innovation track. Finalists must travel to the Delaware summit."
+    "note": "Teams choose a business or social innovation track. Finalists must travel to the Delaware summit.",
+    "checked": "2026-12-08",
+    "key_dates": []
   },
   {
     "id": "blue-ocean-competition",
@@ -97,7 +99,9 @@
         "year": "2026"
       }
     ],
-    "note": "Pitches must be in English and use the Blue Ocean tools. Each student may be on only one entry."
+    "note": "Pitches must be in English and use the Blue Ocean tools. Each student may be on only one entry.",
+    "checked": "2026-12-08",
+    "key_dates": []
   },
   {
     "id": "ieox-essay-challenge",
@@ -142,7 +146,9 @@
         "year": "2026"
       }
     ],
-    "note": "Register first; the upload link comes by email after confirmation. The file must not show your name or school."
+    "note": "Register first; the upload link comes by email after confirmation. The file must not show your name or school.",
+    "checked": "2026-12-08",
+    "key_dates": []
   },
   {
     "id": "ippf",
@@ -195,7 +201,9 @@
         "year": "2026"
       }
     ],
-    "note": "Essays must be in English with American spelling. Finalist travel covers up to 5 people per team."
+    "note": "Essays must be in English with American spelling. Finalist travel covers up to 5 people per team.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "earth-prize",
@@ -216,9 +224,8 @@
     "cost_note": "Free to enter; no payment at any stage",
     "status": "open",
     "deadline": "2027-01-10",
-    "deadline_label": "Each student must register by 10 Jan 2027 (no time given)",
+    "deadline_label": "Registration closes (each student registers; no time given)",
     "dates": [
-      "Earth Prize Blueprint due 31 Jan 2027, 12:00 pm CET (4:30 pm IST)",
       "Scholars announced 3 Mar 2027",
       "Regional Winners announced 3 to 9 May 2027",
       "Online awards ceremony 28 May 2027"
@@ -240,7 +247,15 @@
         "year": "2026"
       }
     ],
-    "note": "Minors need a parent's or guardian's consent before they can take part. An adult educator is strongly encouraged."
+    "note": "Minors need a parent's or guardian's consent before they can take part. An adult educator is strongly encouraged.",
+    "checked": "2026-12-08",
+    "key_dates": [
+      {
+        "date": "2027-01-31",
+        "label": "Blueprint submissions close",
+        "note": "12:00 pm CET on 31 Jan, which is 4:30 pm IST"
+      }
+    ]
   },
   {
     "id": "science-without-borders",
@@ -288,7 +303,9 @@
         "year": "2026"
       }
     ],
-    "note": "Only hand-made 2D art (painting, drawing). Digital art, photos and AI work are not accepted."
+    "note": "Only hand-made 2D art (painting, drawing). Digital art, photos and AI work are not accepted.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "bow-seat-blue-planet",
@@ -344,7 +361,9 @@
         "year": "2026"
       }
     ],
-    "note": "Needs an adult sponsor; under 13s need parent consent. AI-generated work is disqualified. One entry per category."
+    "note": "Needs an adult sponsor; under 13s need parent consent. AI-generated work is disqualified. One entry per category.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "sjwp-india",
@@ -399,7 +418,13 @@
         "year": "2024"
       }
     ],
-    "note": "The application portal is up, but 2027 dates are not posted yet. Check sjwpindia.in from February."
+    "note": "The application portal is up, but 2027 dates are not posted yet. Check sjwpindia.in from February.",
+    "checked": "2026-12-04",
+    "key_dates": [],
+    "india_route": {
+      "name": "Stockholm Junior Water Prize India (IIT Madras)",
+      "url": "https://sjwpindia.in/"
+    }
   },
   {
     "id": "zayed-global-high-schools",
@@ -453,7 +478,9 @@
         "year": "2025"
       }
     ],
-    "note": "The school applies, not an individual student. Projects must be student-led, not school admin or teaching reforms."
+    "note": "The school applies, not an individual student. Projects must be student-led, not school admin or teaching reforms.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "cern-beamline-for-schools-2027",
@@ -509,7 +536,9 @@
         "year": "2026"
       }
     ],
-    "note": "Under 16s can enter with parental consent, but only students aged 16 or over on arrival can travel if the team wins."
+    "note": "Under 16s can enter with parental consent, but only students aged 16 or over on arrival can travel if the team wins.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "genius-olympiad-2027",
@@ -574,7 +603,9 @@
         "year": "2026"
       }
     ],
-    "note": "Finalists must present in person. Students under 18 need an adult chaperone, who also registers and pays the fee."
+    "note": "Finalists must present in person. Students under 18 need an adult chaperone, who also registers and pays the fee.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "biea-stem-youth-innovation-competition-2027",
@@ -623,7 +654,9 @@
         "year": "n.d."
       }
     ],
-    "note": "Timeline is marked subject to change. The FAQ says no travel subsidy is offered for the London final."
+    "note": "Timeline is marked subject to change. The FAQ says no travel subsidy is offered for the London final.",
+    "checked": "2026-12-08",
+    "key_dates": []
   },
   {
     "id": "regeneron-isef-2027-iris",
@@ -677,7 +710,13 @@
         "year": "2026"
       }
     ],
-    "note": "IRIS is open to classes 5 to 12, but only students in classes 9 to 12 can go on to ISEF. Students must be of Indian origin."
+    "note": "IRIS is open to classes 5 to 12, but only students in classes 9 to 12 can go on to ISEF. Students must be of Indian origin.",
+    "checked": "2026-12-04",
+    "key_dates": [],
+    "india_route": {
+      "name": "IRIS National Fair",
+      "url": "https://iris.exstemplar.com/"
+    }
   },
   {
     "id": "conrad-challenge-2026-27",
@@ -720,7 +759,9 @@
         "year": "2026"
       }
     ],
-    "note": "New teams cannot join this season. All submissions must be in English."
+    "note": "New teams cannot join this season. All submissions must be in English.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "breakthrough-junior-challenge",
@@ -769,7 +810,9 @@
         "year": "2026"
       }
     ],
-    "note": "Chemistry and computing topics count only if they link clearly to physics, life sciences or maths."
+    "note": "Chemistry and computing topics count only if they link clearly to physics, life sciences or maths.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "nasa-space-apps-challenge",
@@ -817,7 +860,9 @@
         "year": "2026"
       }
     ],
-    "note": "Local events may add their own rules for under 18s. Check with your Local Lead."
+    "note": "Local events may add their own rules for under 18s. Check with your Local Lead.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "british-biology-olympiad-2027",
@@ -837,7 +882,7 @@
     "cost_note": "Free for UK schools; 50 pounds per school for schools outside the UK",
     "status": "open",
     "deadline": "2027-01-25",
-    "deadline_label": "Both papers must be sat at school in the window 15 to 25 Jan 2027",
+    "deadline_label": "Last day to sit the papers at school (window 15 to 25 Jan 2027)",
     "dates": [
       "Registration opened 1 Oct 2026",
       "Competition window 15 to 25 Jan 2027"
@@ -853,7 +898,9 @@
         "year": "2026"
       }
     ],
-    "note": "Only a teacher can register students. No registration deadline is published, so ask your school well before 15 Jan."
+    "note": "Only a teacher can register students. No registration deadline is published, so ask your school well before 15 Jan.",
+    "checked": "2026-12-08",
+    "key_dates": []
   },
   {
     "id": "purple-comet-math-meet-2027",
@@ -895,7 +942,9 @@
         "year": "n.d."
       }
     ],
-    "note": "Generative AI tools are banned during the contest. Calculators are allowed."
+    "note": "Generative AI tools are banned during the contest. Calculators are allowed.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "iaac-2027",
@@ -939,7 +988,9 @@
         "year": "2026"
       }
     ],
-    "note": "Your age group is fixed by your grade or age on 14 Mar 2027."
+    "note": "Your age group is fixed by your grade or age on 14 Mar 2027.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "ichc-2027",
@@ -983,7 +1034,9 @@
         "year": "2026"
       }
     ],
-    "note": "Deadline is very close. Your age group is fixed by your grade or age on 3 Jan 2027."
+    "note": "Deadline is very close. Your age group is fixed by your grade or age on 3 Jan 2027.",
+    "checked": "2026-12-08",
+    "key_dates": []
   },
   {
     "id": "im2c-2027",
@@ -1028,7 +1081,13 @@
       }
     ],
     "note": "India selects its teams through India STEM Society. Ask a teacher to contact them for the 2027 selection dates.",
-    "cost": "paid"
+    "cost": "paid",
+    "checked": "2026-12-04",
+    "key_dates": [],
+    "india_route": {
+      "name": "India STEM Society (see the IM2C country list)",
+      "url": "https://immchallenge.org/countries-regions/"
+    }
   },
   {
     "id": "himcm-midmcm",
@@ -1068,7 +1127,9 @@
         "year": "2026"
       }
     ],
-    "note": "Registration for 2026 is closed. Only the advisor registers and pays."
+    "note": "Registration for 2026 is closed. Only the advisor registers and pays.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "iymc",
@@ -1102,7 +1163,9 @@
         "publisher": "IYMC",
         "year": "2026"
       }
-    ]
+    ],
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "technovation-challenge-2027",
@@ -1154,7 +1217,9 @@
         "year": "2026"
       }
     ],
-    "note": "Members under 16 on 1 Aug 2027 need parental approval on file. Only the Senior division submits a business canvas."
+    "note": "Members under 16 on 1 Aug 2027 need parental approval on file. Only the Senior division submits a business canvas.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "coolest-projects-2027-online",
@@ -1200,7 +1265,9 @@
         "year": "2026"
       }
     ],
-    "note": "An in-person Coolest Projects India event is planned for 2027; date not announced (2026 was 19 Sep in Hyderabad)."
+    "note": "An in-person Coolest Projects India event is planned for 2027; date not announced (2026 was 19 Sep in Hyderabad).",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "picoctf-2027",
@@ -1240,7 +1307,9 @@
         "year": "2026"
       }
     ],
-    "note": "Prizes are for set regions (US, Japan, Africa in 2026). Students in India can play on the global scoreboard."
+    "note": "Prizes are for set regions (US, Japan, Africa in 2026). Students in India can play on the global scoreboard.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "bebras-india-2026",
@@ -1281,7 +1350,9 @@
         "year": "2026"
       }
     ],
-    "note": "Students cannot enter alone. Ask a teacher to register the school next year; already-registered schools can still add students."
+    "note": "Students cannot enter alone. Ask a teacher to register the school next year; already-registered schools can still add students.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "first-tech-challenge-india-2026-27",
@@ -1331,7 +1402,9 @@
         "year": "2026"
       }
     ],
-    "note": "Each qualifier takes 28 teams. A new team has very little time to build a robot this season; July 2027 is the realistic start."
+    "note": "Each qualifier takes 28 teams. A new team has very little time to build a robot this season; July 2027 is the realistic start.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "wro-india-2027",
@@ -1371,7 +1444,9 @@
         "year": "2026"
       }
     ],
-    "note": "2027 categories, fees and rules are released at the launch. The 2026 fees shown may change."
+    "note": "2027 categories, fees and rules are released at the launch. The 2026 fees shown may change.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "kenyon-young-writers-winter-online",
@@ -1421,7 +1496,9 @@
         "year": "2026"
       }
     ],
-    "note": "Sessions are Saturdays 1:00 to 3:30 pm EST (11:30 pm IST) or 7:00 to 9:30 pm EST (5:30 am IST Sunday)."
+    "note": "Sessions are Saturdays 1:00 to 3:30 pm EST (11:30 pm IST) or 7:00 to 9:30 pm EST (5:30 am IST Sunday).",
+    "checked": "2026-12-08",
+    "key_dates": []
   },
   {
     "id": "rsi-mit",
@@ -1469,7 +1546,9 @@
         "year": "n.d."
       }
     ],
-    "note": "Students in India must first ask CEE whether India is taking part in 2027. Indian citizens can also apply to RSI-India at IISc by 14 Dec."
+    "note": "Students in India must first ask CEE whether India is taking part in 2027. Indian citizens can also apply to RSI-India at IISc by 14 Dec.",
+    "checked": "2026-12-08",
+    "key_dates": []
   },
   {
     "id": "rsi-india-iisc",
@@ -1518,7 +1597,10 @@
         "year": "n.d."
       }
     ],
-    "note": "Students apply individually through SlideRoom, not via school. Test scores are optional; IGCSE, A Level and board results can be added."
+    "note": "Students apply individually through SlideRoom, not via school. Test scores are optional; IGCSE, A Level and board results can be added.",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates_elsewhere": true
   },
   {
     "id": "asdrp-spring-2027",
@@ -1554,7 +1636,9 @@
         "year": "2026"
       }
     ],
-    "note": "Remote and international entry is stated for school-year research only. Spring work is in evenings and at weekends; labs are in California."
+    "note": "Remote and international entry is stated for school-year research only. Spring work is in evenings and at weekends; labs are in California.",
+    "checked": "2026-12-08",
+    "key_dates": []
   },
   {
     "id": "non-trivial-2027",
@@ -1603,7 +1687,15 @@
         "year": "2026"
       }
     ],
-    "note": "About 200 Foundations students move on to the Fellowship, and up to 20 Fellows become Scholars."
+    "note": "About 200 Foundations students move on to the Fellowship, and up to 20 Fellows become Scholars.",
+    "checked": "2026-12-08",
+    "key_dates": [
+      {
+        "date": "2026-12-15",
+        "label": "priority deadline",
+        "note": "End of day in your own time zone"
+      }
+    ]
   },
   {
     "id": "rockefeller-ssrp-2027",
@@ -1644,7 +1736,9 @@
         "year": "2026"
       }
     ],
-    "note": "You must find and pay for your own housing in New York and arrange your own visa. Full attendance for all seven weeks is required."
+    "note": "You must find and pay for your own housing in New York and arrange your own visa. Full attendance for all seven weeks is required.",
+    "checked": "2026-12-08",
+    "key_dates": []
   },
   {
     "id": "yale-young-global-scholars-2027",
@@ -1700,7 +1794,9 @@
         "year": "2026"
       }
     ],
-    "note": "Need-based aid is open to students from all countries but does not cover travel. Fee waivers are possible."
+    "note": "Need-based aid is open to students from all countries but does not cover travel. Fee waivers are possible.",
+    "checked": "2026-12-08",
+    "key_dates": []
   },
   {
     "id": "stanford-sumac-2027",
@@ -1748,7 +1844,9 @@
         "year": "2026"
       }
     ],
-    "note": "Online sessions run 8 to 11 am or 5 to 8 pm Pacific time (8:30 to 11:30 pm or 5:30 to 8:30 am IST)."
+    "note": "Online sessions run 8 to 11 am or 5 to 8 pm Pacific time (8:30 to 11:30 pm or 5:30 to 8:30 am IST).",
+    "checked": "2026-12-08",
+    "key_dates": []
   },
   {
     "id": "fxb-climate-advocates-spring-2027",
@@ -1788,7 +1886,9 @@
         "year": "2026"
       }
     ],
-    "note": "The programme does not fund projects. Applications with AI-written answers are rejected. Also in French and Spanish."
+    "note": "The programme does not fund projects. Applications with AI-written answers are rejected. Also in French and Spanish.",
+    "checked": "2026-12-08",
+    "key_dates": []
   },
   {
     "id": "wolfram-summer-research-2027",
@@ -1813,7 +1913,6 @@
     "deadline_label": "Early Decision deadline (no time given)",
     "dates": [
       "Early Decision results by 15 Feb 2027",
-      "Regular Decision deadline 15 Mar 2027",
       "Programme 28 Jun to 17 Jul 2027"
     ],
     "summary": "Three weeks building an original computational research project in Wolfram Language with a mentor. No coding needed to apply.",
@@ -1832,7 +1931,15 @@
         "year": "2026"
       }
     ],
-    "note": "Scholarship requests must be made with the application. You must get your own US visa."
+    "note": "Scholarship requests must be made with the application. You must get your own US visa.",
+    "checked": "2026-12-08",
+    "key_dates": [
+      {
+        "date": "2027-03-15",
+        "label": "regular decision deadline",
+        "note": "No time given; results by 23 Apr 2027"
+      }
+    ]
   },
   {
     "id": "xlab-international-science-camp-2027",
@@ -1864,7 +1971,9 @@
         "year": "2026"
       }
     ],
-    "note": "No closing date is posted, so apply early. You need a motivation letter, CV, science teacher reference and last school report."
+    "note": "No closing date is posted, so apply early. You need a motivation letter, CV, science teacher reference and last school report.",
+    "checked": "2026-12-04",
+    "key_dates": []
   },
   {
     "id": "uwc-dilijan-astrophysics-academy-2027",
@@ -1900,6 +2009,765 @@
         "year": "2026"
       }
     ],
-    "note": "Teams study variable stars using real data and their own code."
+    "note": "Teams study variable stars using real data and their own code.",
+    "checked": "2026-12-04",
+    "key_dates": []
+  },
+  {
+    "id": "nfte-world-series-of-innovation-2026-27",
+    "title": "NFTE World Series of Innovation 2026-27 (Impact League)",
+    "org": "Network for Teaching Entrepreneurship (NFTE)",
+    "type": "competition",
+    "areas": [
+      "business"
+    ],
+    "entry": "solo-or-team",
+    "who": "Ages 13 to 24, anywhere in the world; alone or in a team",
+    "gmin": 8,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online; winners announced live online on 21 Apr 2027",
+    "cost": "free",
+    "cost_note": "No entry fee is mentioned on the challenge pages",
+    "status": "open",
+    "deadline": "2026-12-14",
+    "deadline_label": "Ideas due (11:59 PM EST on 13 Dec = 10:29 AM IST on 14 Dec)",
+    "dates": [
+      "Finalists announced 8 Feb 2027",
+      "Finalist pitch videos due 2 Mar 2027",
+      "Top three in each challenge announced 21 Apr 2027"
+    ],
+    "summary": "Pitch an idea that solves a real-world problem set by a sponsor, in a short written entry; finalists then make a pitch video.",
+    "prize": "USD 1,500, 600 and 300 per challenge, plus a USD 500 People's Choice award",
+    "url": "https://innovation.nfte.com/impact-challenges",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Impact Challenges",
+        "url": "https://innovation.nfte.com/impact-challenges",
+        "publisher": "NFTE World Series of Innovation",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "hieec-2027",
+    "title": "Harvard International Economics Essay Contest (HIEEC) 2026-27",
+    "org": "Harvard Undergraduate Economics Association (a student society, not Harvard University)",
+    "type": "competition",
+    "areas": [
+      "essay",
+      "business"
+    ],
+    "entry": "solo",
+    "who": "School students anywhere in the world; two divisions, Classes 9 to 10 and 11 to 12 (gap-year students included)",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "paid",
+    "cost_note": "USD 35 for schools outside the US (USD 25 inside); optional written feedback USD 20",
+    "status": "open",
+    "deadline": "2027-01-06",
+    "deadline_label": "Essay due (11:59 pm ET on 5 Jan = 10:29 am IST on 6 Jan)",
+    "dates": [
+      "Finalists and winners announced early to mid March 2027"
+    ],
+    "summary": "Write up to 1,500 words on one of the set economics prompts; each division names three winners, 15 finalists and 15 highly commended essays.",
+    "prize": "Winning essays published; certificates for every winner, finalist and highly commended entry",
+    "url": "http://www.thehuea.org/competitions/hieec",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Harvard International Economics Essay Contest",
+        "url": "http://www.thehuea.org/competitions/hieec",
+        "publisher": "Harvard Undergraduate Economics Association",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "sony-world-photography-awards-youth-2027",
+    "title": "Sony World Photography Awards 2027: Youth competition",
+    "org": "World Photography Organisation with Sony",
+    "type": "competition",
+    "areas": [
+      "arts"
+    ],
+    "entry": "solo",
+    "who": "Age 19 or under on the closing date, any country; under-16s need a parent's consent",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online; the winner is flown to the awards ceremony in London",
+    "cost": "free",
+    "cost_note": "Free to enter; up to three photographs",
+    "status": "open",
+    "deadline": "2027-01-05",
+    "deadline_label": "Entries close (16:00 GMT on 5 Jan = 9:30 pm IST)",
+    "dates": [
+      "Shortlist announced before April 2027; Youth Photographer of the Year in April 2027"
+    ],
+    "summary": "Enter up to three photographs taken in 2026 on the year's set theme; a shortlist of up to nine and one Youth Photographer of the Year.",
+    "prize": "Sony digital imaging kit, flights and stay for the London ceremony",
+    "url": "https://www.worldphoto.org/sony-world-photography-awards/youth",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Youth competition",
+        "url": "https://www.worldphoto.org/sony-world-photography-awards/youth",
+        "publisher": "World Photography Organisation",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "wharton-data-science-competition-2027",
+    "title": "Wharton High School Data Science Competition 2027",
+    "org": "Wharton School, University of Pennsylvania (Wharton Global Youth Program)",
+    "type": "competition",
+    "areas": [
+      "maths",
+      "coding",
+      "business"
+    ],
+    "entry": "school",
+    "who": "Teams of 3 to 5 from one school, registered by a teacher as advisor; team leader aged 16 or over; any country",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online; finals online on 14 Apr 2027",
+    "cost": "free",
+    "cost_note": "No registration fee",
+    "status": "open",
+    "deadline": "2027-01-26",
+    "deadline_label": "Registration closes (9:00 AM ET on 26 Jan = 7:30 PM IST)",
+    "dates": [
+      "Data released 1 Feb 2027",
+      "Phase 1 predictions due 1 Mar 2027, 9:00 AM ET",
+      "Semifinal slides due 22 Mar 2027",
+      "Finals 14 Apr 2027, online"
+    ],
+    "summary": "Teams analyse a real sports data set, build a prediction model and present their findings; the top five teams present live in April.",
+    "url": "https://wsb.wharton.upenn.edu/wharton-data-competition/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Timeline and Dates",
+        "url": "https://wsb.wharton.upenn.edu/wharton-data-competition/timeline-and-dates",
+        "publisher": "Wharton Sports Analytics and Business Initiative",
+        "year": "2026"
+      },
+      {
+        "label": "Registration",
+        "url": "https://wsb.wharton.upenn.edu/wharton-data-competition/registration",
+        "publisher": "Wharton Sports Analytics and Business Initiative",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "slingshot-challenge-2027",
+    "title": "National Geographic Slingshot Challenge 2027",
+    "org": "National Geographic Society",
+    "type": "competition",
+    "areas": [
+      "environment",
+      "arts"
+    ],
+    "entry": "solo-or-team",
+    "who": "Ages 13 to 18, any country; under-18s need a guardian's consent",
+    "gmin": 8,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "No entry fee is mentioned on the challenge page",
+    "status": "open",
+    "deadline": "2027-02-05",
+    "deadline_label": "Submissions due 5 Feb 2027 (no closing time given; submit on 5 Feb India time to be safe)",
+    "dates": [],
+    "summary": "Make a one-minute video about an idea for solving an environmental problem; selected entrants get funding to carry it out.",
+    "prize": "Up to USD 10,000 to bring the idea to life",
+    "url": "https://nationalgeographic.org/explore/programs/slingshot",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Slingshot Challenge",
+        "url": "https://nationalgeographic.org/explore/programs/slingshot",
+        "publisher": "National Geographic Society",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "vermont-pitch-challenge-2027",
+    "title": "Vermont Pitch Challenge 2027",
+    "org": "University of Vermont",
+    "type": "competition",
+    "areas": [
+      "business"
+    ],
+    "entry": "solo-or-team",
+    "who": "Classes 10 to 12 anywhere in the world; alone or in teams of two or three",
+    "gmin": 10,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "Online entry; finalists pitch in person at UVM, Burlington, Vermont, USA",
+    "cost": "free",
+    "cost_note": "No entry fee; finalists pay their own travel to Vermont",
+    "status": "open",
+    "deadline": "2027-02-15",
+    "deadline_label": "Pitch submission form due 15 Feb 2027 (no closing time given)",
+    "dates": [
+      "Five finalist teams announced March 2027",
+      "Finals in person at UVM 13 Apr 2027"
+    ],
+    "summary": "Pitch a business idea in a short written plan and video; five finalist teams pitch in person for UVM scholarships.",
+    "prize": "Full-tuition scholarship to UVM for the winning team's members, if they are admitted to UVM",
+    "url": "https://www.uvm.edu/admissions/vermont-pitch-challenge",
+    "checked": "2026-12-08",
+    "note": "In person, USA: the final means travel to Vermont at your own cost",
+    "sources": [
+      {
+        "label": "Vermont Pitch Challenge",
+        "url": "https://www.uvm.edu/admissions/vermont-pitch-challenge",
+        "publisher": "University of Vermont",
+        "year": "2026"
+      },
+      {
+        "label": "How to Compete",
+        "url": "https://www.uvm.edu/admissions/vermont-pitch-challenge/how-compete",
+        "publisher": "University of Vermont",
+        "year": "2026"
+      },
+      {
+        "label": "Rules, Regulations, Terms and Conditions",
+        "url": "https://uvm.edu/admissions/vermont-pitch-challenge/rules-regulations-terms-and-conditions",
+        "publisher": "University of Vermont",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "apple-swift-student-challenge-2027",
+    "title": "Apple Swift Student Challenge 2027",
+    "org": "Apple",
+    "type": "competition",
+    "areas": [
+      "coding"
+    ],
+    "entry": "solo",
+    "who": "Students aged 13 or over in India, registered free as an Apple developer and enrolled at a school or STEM organisation; individual work only",
+    "gmin": 8,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Free; needs a Mac with Xcode 27 or an iPad with Swift Playground 4.7 or later",
+    "status": "upcoming",
+    "deadline": "2027-02-28",
+    "deadline_label": "Submissions close (window 8 to 28 Feb 2027; closing time not stated, so submit on 28 Feb India time)",
+    "dates": [],
+    "summary": "Build an app playground in Swift that runs in under three minutes, for any Apple platform; winners get a year of the Apple Developer Program.",
+    "prize": "One-year Apple Developer Program membership and a gift; Distinguished Winners visit Apple in Cupertino",
+    "url": "https://developer.apple.com/swift-student-challenge/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Swift Student Challenge",
+        "url": "https://developer.apple.com/swift-student-challenge/",
+        "publisher": "Apple",
+        "year": "2026"
+      },
+      {
+        "label": "Eligibility",
+        "url": "https://developer.apple.com/swift-student-challenge/eligibility/",
+        "publisher": "Apple",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "euclid-mathematics-contest-2027",
+    "title": "Euclid Mathematics Contest 2027",
+    "org": "Centre for Education in Mathematics and Computing (CEMC), University of Waterloo",
+    "type": "competition",
+    "areas": [
+      "maths"
+    ],
+    "entry": "school",
+    "who": "Final-year school students, younger ones welcome; born on or after 1 Jan 2008 to be ranked officially outside Canada; written at your school",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "At your own school",
+    "cost": "paid",
+    "cost_note": "18 dollars (Canadian) a student plus order and shipping fees, paid by the school",
+    "status": "open",
+    "deadline": "2027-03-11",
+    "deadline_label": "School must order papers by 11 Mar 2027",
+    "key_dates": [
+      {
+        "date": "2027-04-07",
+        "label": "contest day outside the Americas"
+      }
+    ],
+    "dates": [],
+    "summary": "A 2.5-hour, ten-question maths contest written at your own school; Waterloo uses the score in admissions and scholarships.",
+    "url": "https://www.cemc.uwaterloo.ca/contests/euclid.html",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Euclid Mathematics Contest",
+        "url": "https://www.cemc.uwaterloo.ca/contests/euclid.html",
+        "publisher": "CEMC, University of Waterloo",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "mit-battlecode-2027",
+    "title": "MIT Battlecode 2027 (high school tournament)",
+    "org": "MIT",
+    "type": "competition",
+    "areas": [
+      "coding"
+    ],
+    "entry": "team",
+    "who": "Teams, any country; the high school tournament is for teams made only of school students",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online; the final is streamed from MIT",
+    "cost": "free",
+    "cost_note": "No fee is mentioned",
+    "status": "open",
+    "key_dates": [
+      {
+        "date": "2027-01-04",
+        "label": "competition begins (register before this to play the whole month)"
+      },
+      {
+        "date": "2027-01-31",
+        "label": "final tournament"
+      }
+    ],
+    "dates": [
+      "Registration opened 1 Dec 2026"
+    ],
+    "summary": "Program a bot to play a real-time strategy game against other teams' bots through January; a high school bracket runs alongside the main event.",
+    "url": "https://battlecode.org/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Battlecode",
+        "url": "https://battlecode.org/",
+        "publisher": "MIT Battlecode",
+        "year": "2026"
+      },
+      {
+        "label": "About",
+        "url": "https://battlecode.org/about.html",
+        "publisher": "MIT Battlecode",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "usaco-2026-27",
+    "title": "USA Computing Olympiad (USACO) online contests 2026-27",
+    "org": "USA Computing Olympiad",
+    "type": "competition",
+    "areas": [
+      "coding"
+    ],
+    "entry": "solo",
+    "who": "Anyone, any country; students outside the US can rise from Bronze to Platinum but cannot become US finalists",
+    "gmin": 8,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Free",
+    "status": "tba",
+    "next_round": "2026-27 contest dates not published on 8 Dec 2026; the 2025-26 contests ran in January, February and March",
+    "dates": [],
+    "summary": "Four online algorithmic programming contests a season, each in a 4-hour window you choose, with promotion through Bronze, Silver, Gold and Platinum.",
+    "url": "https://usaco.org/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "USACO",
+        "url": "https://usaco.org/",
+        "publisher": "USA Computing Olympiad",
+        "year": "2026"
+      },
+      {
+        "label": "Contest details",
+        "url": "https://usaco.org/index.php?page=details",
+        "publisher": "USA Computing Olympiad",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "john-locke-essay-prize-2027",
+    "title": "John Locke Institute Global Essay Prize 2027",
+    "org": "John Locke Institute",
+    "type": "competition",
+    "areas": [
+      "essay"
+    ],
+    "entry": "solo",
+    "who": "Under 19 on the regular deadline, any country; a junior prize for under-15s",
+    "gmin": 8,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Free; late entry costs extra (GBP 25 or 75 in 2026)",
+    "status": "tba",
+    "next_round": "2027 dates not out on 8 Dec 2026. In 2026: register by 31 Mar, essays by 31 May, 23:59 GMT",
+    "dates": [],
+    "summary": "A 2,000-word essay in philosophy, politics, economics, history, psychology, theology or law, judged by Oxford academics.",
+    "prize": "USD 5,000, 2,000 and 1,000 scholarships per subject; USD 10,000 for the best essay overall",
+    "url": "https://www.johnlockeinstitute.com/essay-competition",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Essay Competition",
+        "url": "https://www.johnlockeinstitute.com/essay-competition",
+        "publisher": "John Locke Institute",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "ashg-dna-day-essay-contest-2027",
+    "title": "ASHG DNA Day Essay Contest 2027",
+    "org": "American Society of Human Genetics",
+    "type": "competition",
+    "areas": [
+      "science",
+      "essay"
+    ],
+    "entry": "school",
+    "who": "Classes 9 to 12 anywhere in the world; a teacher submits the essay (a parent, for home-schooled students)",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "No fee is mentioned",
+    "status": "tba",
+    "next_round": "2027 dates not out on 8 Dec 2026; the 2026 contest ran 9 Jan to 4 Mar",
+    "dates": [],
+    "summary": "A 750-word essay on a set question in human genetics, with at least one reference; the winner's teacher gets a classroom equipment grant.",
+    "url": "https://www.ashg.org/discover-genetics/k-12-education/dna-day/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Annual DNA Day Essay Contest",
+        "url": "https://www.ashg.org/discover-genetics/k-12-education/dna-day/",
+        "publisher": "American Society of Human Genetics",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "berkeley-economic-review-essay-contest",
+    "title": "Berkeley Economic Review High School Essay Contest",
+    "org": "Berkeley Economic Review (a UC Berkeley student journal)",
+    "type": "competition",
+    "areas": [
+      "essay",
+      "business"
+    ],
+    "entry": "solo",
+    "who": "School students anywhere in the world who have not started university",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "No fee is mentioned",
+    "status": "tba",
+    "next_round": "2027 contest not announced on 8 Dec 2026; the Spring 2026 essay was due 14 Mar 2026, 11:59 PM PST",
+    "dates": [],
+    "summary": "A 1,000-word essay on one of the journal's economics prompts; winners are published in the journal's magazine and on its website.",
+    "url": "https://econreview.studentorg.berkeley.edu/high-school-essay",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "High School Essay Contest",
+        "url": "https://econreview.studentorg.berkeley.edu/high-school-essay",
+        "publisher": "Berkeley Economic Review",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "ijso-india-route",
+    "title": "International Junior Science Olympiad (IJSO): India route, NSEJS and INJSO",
+    "org": "IAPT and HBCSE run the Indian rounds",
+    "type": "competition",
+    "areas": [
+      "science"
+    ],
+    "entry": "qualifier",
+    "india_route": {
+      "name": "NSEJS, run by IAPT",
+      "url": "https://iapt.org.in/"
+    },
+    "who": "Classes 8 to 10 (on 30 Nov 2026), born 1 Jan 2012 to 31 Dec 2013 for the 2026 round",
+    "gmin": 8,
+    "gmax": 10,
+    "format": "in-person",
+    "where": "NSEJS at centres across India; INJSO and the camp at HBCSE, Mumbai",
+    "cost": "paid",
+    "cost_note": "Rs 300 NSEJS enrolment",
+    "status": "closed",
+    "dates": [
+      "NSEJS 2026 was on 22 Nov 2026 (enrolment 21 Aug to 14 Sep 2026)",
+      "INJSO 2027 for selected students; date not published on 8 Dec"
+    ],
+    "next_round": "Next NSEJS enrolment expected August 2027",
+    "summary": "India's junior science Olympiad route: the NSEJS school exam, then INJSO, then a training camp that picks the team for IJSO.",
+    "url": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Science Olympiad 2026-2027",
+        "url": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
+        "publisher": "HBCSE",
+        "year": "2026"
+      },
+      {
+        "label": "IAPT home page",
+        "url": "https://iapt.org.in/",
+        "publisher": "Indian Association of Physics Teachers",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "ibo-india-route",
+    "title": "International Biology Olympiad (IBO): India route, NSEB and INBO",
+    "org": "IAPT and HBCSE run the Indian rounds",
+    "type": "competition",
+    "areas": [
+      "science"
+    ],
+    "entry": "qualifier",
+    "india_route": {
+      "name": "NSEB, run by IAPT",
+      "url": "https://iapt.org.in/"
+    },
+    "who": "Classes 10 to 12 (on 30 Nov 2026), born 1 Jul 2007 to 30 Jun 2012 for the 2026 round",
+    "gmin": 10,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "NSEB at centres across India; INBO at HBCSE centres",
+    "cost": "paid",
+    "cost_note": "Rs 300 NSEB enrolment",
+    "status": "closed",
+    "dates": [
+      "NSEB 2026 was on 22 Nov 2026",
+      "INBO 31 Jan 2027, 13:30 to 15:30, for students selected from NSEB"
+    ],
+    "next_round": "Next NSEB enrolment expected August to September 2027",
+    "summary": "India's biology Olympiad route: the NSEB school exam, then INBO, then the orientation camp that picks the IBO team.",
+    "url": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Science Olympiad 2026-2027",
+        "url": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
+        "publisher": "HBCSE",
+        "year": "2026"
+      },
+      {
+        "label": "IAPT home page",
+        "url": "https://iapt.org.in/",
+        "publisher": "Indian Association of Physics Teachers",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "icho-india-route",
+    "title": "International Chemistry Olympiad (IChO): India route, NSEC and INChO",
+    "org": "IAPT and HBCSE run the Indian rounds",
+    "type": "competition",
+    "areas": [
+      "science"
+    ],
+    "entry": "qualifier",
+    "india_route": {
+      "name": "NSEC, run by IAPT",
+      "url": "https://iapt.org.in/"
+    },
+    "who": "Classes 10 to 12 (on 30 Nov 2026), born 1 Jul 2007 to 30 Jun 2012 for the 2026 round",
+    "gmin": 10,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "NSEC at centres across India; INChO at HBCSE centres",
+    "cost": "paid",
+    "cost_note": "Rs 300 NSEC enrolment",
+    "status": "closed",
+    "dates": [
+      "NSEC 2026 was on 22 Nov 2026",
+      "INChO 30 Jan 2027, 13:30 to 16:30, for students selected from NSEC"
+    ],
+    "next_round": "Next NSEC enrolment expected August to September 2027",
+    "summary": "India's chemistry Olympiad route: the NSEC school exam, then INChO, then the orientation camp that picks the IChO team.",
+    "url": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Science Olympiad 2026-2027",
+        "url": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
+        "publisher": "HBCSE",
+        "year": "2026"
+      },
+      {
+        "label": "IAPT home page",
+        "url": "https://iapt.org.in/",
+        "publisher": "Indian Association of Physics Teachers",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "imo-india-route",
+    "title": "International Mathematical Olympiad (IMO): India route, IOQM, RMO and INMO",
+    "org": "MTA(I) and HBCSE run the Indian rounds",
+    "type": "competition",
+    "areas": [
+      "maths"
+    ],
+    "entry": "qualifier",
+    "india_route": {
+      "name": "IOQM, run by the Mathematics Teachers' Association (India)",
+      "url": "https://ioqm.mtai.org.in/"
+    },
+    "who": "Classes 8 to 12, born 1 Aug 2007 to 31 Jul 2014 for the 2026 round",
+    "gmin": 8,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "IOQM at centres across India; RMO regionally; INMO at HBCSE centres",
+    "cost": "paid",
+    "cost_note": "Rs 300 IOQM fee (Rs 180 for KV and JNV students)",
+    "status": "closed",
+    "dates": [
+      "IOQM 2026 was on 6 Sep 2026 (registration June and July 2026)",
+      "RMO 15 Nov 2026",
+      "INMO 17 Jan 2027, 12:00 to 16:30, for students selected from RMO"
+    ],
+    "next_round": "Next IOQM registration expected June 2027",
+    "summary": "India's maths Olympiad route: IOQM, then RMO, then INMO, then the training camp that picks the six-member IMO team.",
+    "url": "https://olympiads.hbcse.tifr.res.in/mathematical-olympiad-2026-2027/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Mathematical Olympiad 2026-2027",
+        "url": "https://olympiads.hbcse.tifr.res.in/mathematical-olympiad-2026-2027/",
+        "publisher": "HBCSE",
+        "year": "2026"
+      },
+      {
+        "label": "IOQM 2026",
+        "url": "https://ioqm.mtai.org.in/",
+        "publisher": "Mathematics Teachers' Association (India)",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "wharton-investment-competition-2026-27",
+    "title": "Wharton Global High School Investment Competition 2026-27",
+    "org": "Wharton School, University of Pennsylvania (Wharton Global Youth Program)",
+    "type": "competition",
+    "areas": [
+      "business"
+    ],
+    "entry": "school",
+    "who": "Classes 9 to 12 in teams with a teacher as advisor; any country",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "Online; the Global Finale is at Wharton, Philadelphia, USA",
+    "cost": "free",
+    "cost_note": "Free",
+    "status": "closed",
+    "dates": [
+      "Registration closed 11 Sep 2026, 5:00 pm ET",
+      "Global Finale 29 and 30 Apr 2027 at Wharton"
+    ],
+    "next_round": "Next registration expected August 2027 (it opened on 10 Aug in 2026)",
+    "summary": "Teams manage a virtual USD 100,000 portfolio for a case-study client over ten weeks and write an investment strategy; the top teams present at Wharton.",
+    "url": "https://globalyouth.wharton.upenn.edu/competitions/investment-competition/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Wharton Global High School Investment Competition",
+        "url": "https://globalyouth.wharton.upenn.edu/competitions/investment-competition/",
+        "publisher": "Wharton Global Youth Program",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "samsung-solve-for-tomorrow-india-2026",
+    "title": "Samsung Solve for Tomorrow India 2026",
+    "org": "Samsung India",
+    "type": "competition",
+    "areas": [
+      "coding",
+      "science",
+      "environment"
+    ],
+    "entry": "solo-or-team",
+    "who": "Indian residents aged 14 to 22 on the last day of the competition; alone or in teams of up to three",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "Online entry; bootcamps and finals in India",
+    "cost": "free",
+    "cost_note": "Free",
+    "status": "closed",
+    "dates": [
+      "2026 edition: the FAQ gives 30 Jun 2026 as the last day of the competition; entries are closed"
+    ],
+    "next_round": "A 2027 edition was not announced on 8 Dec 2026; the 2026 edition opened in May",
+    "summary": "Pitch a technology idea that solves a problem in health, education, sport or sustainability; shortlisted teams get training and grants to build it.",
+    "url": "https://www.samsung.com/in/solvefortomorrow/",
+    "checked": "2026-12-08",
+    "sources": [
+      {
+        "label": "Solve for Tomorrow 2026",
+        "url": "https://www.samsung.com/in/solvefortomorrow/",
+        "publisher": "Samsung India",
+        "year": "2026"
+      }
+    ],
+    "key_dates": []
   }
 ]

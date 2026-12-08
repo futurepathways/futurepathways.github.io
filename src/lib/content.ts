@@ -1,6 +1,7 @@
 // Post helpers shared by every page. Loads all four collections and gives one
 // tidy shape (`Post`) plus the small "card" shape used in JSON indexes.
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { finderKeyDates } from './finders';
 import type { CategoryKey } from '../content.config';
 import { categoryByKey } from '../config/site';
 import { tagBySlug, tagGroupOrder, countryBySlug, type Tag, type TagGroupKey } from './data';
@@ -203,9 +204,17 @@ function normalise(entry: AnyEntry): Post {
     countries: (d.countries ?? []).filter((c: string) => countryBySlug[c]),
     parentSummary: d.parent_summary,
     officialLinks: d.official_links ?? [],
-    keyDates: ((d.key_dates ?? []) as { date: Date; label: string; note?: string; url?: string }[])
-      .map((k) => ({ date: toDateString(k.date), label: k.label, note: k.note, url: k.url }))
-      .sort((a, b) => a.date.localeCompare(b.date)),
+    // Hand-written key dates plus every hard date in the post's table, if it has one (8 Dec 2026): the table is
+    // the single place a competition's date is stored.
+    keyDates: [
+      ...((d.key_dates ?? []) as { date: Date; label: string; note?: string; url?: string }[]).map((k) => ({
+        date: toDateString(k.date),
+        label: k.label,
+        note: k.note,
+        url: k.url,
+      })),
+      ...finderKeyDates(d.finder as string | undefined),
+    ].sort((a, b) => a.date.localeCompare(b.date)),
     coverImage: d.cover_image ?? null,
     coverAlt: d.cover_alt ?? '',
     imageCredit: d.image_credit,
