@@ -5,9 +5,9 @@ Checked 7 and 8 Dec 2026 by Claude for Madan's review (PRD Competitions v1.0, F7
 | Mark | Count |
 |---|---|
 | Added | 3 |
-| Changed | 3 |
-| Confirmed | 59 |
-| Could | 8 |
+| Changed | 4 |
+| Confirmed | 58 |
+| Could not verify | 8 |
 | Removed | 3 |
 
 ## Dates to end of February 2027 (plus the HKU closing date)
@@ -28,7 +28,7 @@ Checked 7 and 8 Dec 2026 by Claude for Madan's review (PRD Competitions v1.0, F7
 | 2026-12-20 | career-roadmaps-which-subjects-keep-which-doors-open | NID DAT 2027 prelims | Confirmed | [link](https://admissions.nid.edu/NIDA2027/download/BDES_IntegratedPathway_AdmissionsHandbook2027_28.pdf) | Handbook: DAT Prelims on Sunday, 20 December 2026 |
 | 2026-12-21 | christ-university | CHRIST final selection list for 2027 entry | Confirmed | [link](https://christuniversity.in/admission/ugpg-selection-process-dates-2027) | 21 Dec 2026, 22:00 hrs |
 | 2026-12-21 | imperial-college-london | Booking closes for the January ESAT and TMUA sitting | Confirmed (note reworded) | [link](https://esat-tmua.ac.uk/) | Bookings open until 6pm GMT on 21 Dec 2026 (11:30 pm IST); sitting 4 to 8 Jan 2027 |
-| 2026-12-31 | animayo-2027-international-poster-contest | Application deadline | Confirmed | [link](https://www.animayo.com/pdf/Bases_Concurso_Carteles_2027_es.pdf) | Closes 23:59 on 31 Dec 2026, Canary Islands time (UTC+0), which is 5:29 am IST on 1 Jan |
+| 2026-12-31 | animayo-2027-international-poster-contest | Application deadline | Changed: 31 Dec 2026 to 1 Jan 2027 | [link](https://www.animayo.com/pdf/Bases_Concurso_Carteles_2027_es.pdf) | Closes 23:59 on 31 Dec 2026, Canary Islands time (UTC+0), which is 5:29 am IST on 1 Jan; the site's rule is the IST date |
 | 2026-12-31 | scholarships-for-cambridge-a-level-students-2027 | APU (Malaysia) international merit awards: last date | Confirmed | [link](https://apu.edu.my/apu-international-students-scholarships-merit-awards) | Deadline 31 December 2026; first come first served |
 | 2026-12-31 | study-abroad-what-changed-2026-27 | Malaysia Graduate Pass for Indian nationals ends | Confirmed | [link](https://visa.educationmalaysia.gov.my/graduate-pass) | Extension to Chinese and Indian nationals valid until 31 Dec 2026 |
 | 2026-12-31 | caltech | SAT or ACT scores due for Regular Decision | Changed (wording) | [link](https://www.admissions.caltech.edu/apply/first-year-applicants/standardized-tests) | Testing must be completed before 31 Dec 2026; label now says the test must be taken, not that scores are due |
@@ -58,7 +58,7 @@ Checked 7 and 8 Dec 2026 by Claude for Madan's review (PRD Competitions v1.0, F7
 | 2027-01-15 | competitions-and-programmes-for-school-students-2026-27 | Diamond Challenge 2027: entries close | Confirmed | [link](https://horn.udel.edu/deadlines2627) | January 14 by 5:00 pm EST (3:30 am IST on 15 Jan) |
 | 2027-01-15 | scholarships-for-cambridge-a-level-students-2027 | CityUHK regular round closes; scholarships automatic | Confirmed | [link](https://cityu.edu.hk/admo/news/2027_Flyer_INTL_Admission.pdf) | Regular application deadline 15 Jan 2027; all non-local applicants automatically considered |
 | 2027-01-15 | mcgill-university | Application deadline for international applicants (Fall 2027) | Could not verify | [link](https://www.mcgill.ca/undergraduate-admissions/apply/deadlines) | McGill returns 403 to automated readers; the home and apply pages carry no date. Left as it was |
-| 2027-01-15 | nus | NUS Speak-With-Us webinar (Indian Standard 12) | Could not verify | [link](https://nus-sg.zoom.us/webinar/register/WN_F80LwgtkTM6OFjYqIwDkhA) | Zoom registration page needs JavaScript; the link was checked live on 29 Nov 2026. Left as it was |
+| 2027-01-15 | nus | NUS Speak-With-Us webinar (Indian Standard 12) | Could not verify | [link](https://nus-sg.zoom.us/webinar/register/WN_F80LwgtkTM6OFjYqIwDkhA) | Zoom registration page needs JavaScript; the links were checked live when added on 3 Dec 2026 (commit 907794a). Left as it was |
 | 2027-01-15 | university-of-toronto | OUAC application deadline for most programmes | Confirmed | [link](https://future.utoronto.ca/deadlines) | January 15 for most full-time programmes (2027 admissions) |
 | 2027-01-16 | competitions-and-programmes-for-school-students-2026-27 | FXB Climate Advocates Spring 2027: applications close | Confirmed | [link](https://fxb.org/en/climate-advocates/) | 15 Jan 2027, 23:59 US East Coast Time (10:29 am IST on 16 Jan) |
 | 2027-01-17 | career-roadmaps-which-subjects-keep-which-doors-open | UCEED 2027 exam | Confirmed | [link](https://www.uceed.iitb.ac.in/2027/) | Sunday 17 Jan 2027, 9:00 am to 12:00 noon |
@@ -90,6 +90,40 @@ Checked 7 and 8 Dec 2026 by Claude for Madan's review (PRD Competitions v1.0, F7
 | 2027-02-21 | competitions-and-programmes-for-school-students-2026-27 | Blue Ocean 2027: entries close | Confirmed | [link](https://blueoceancompetition.org/compete/) | Submit by 21 Feb 2027 at midnight in your own time zone |
 | 2027-02-28 | op-jindal-global-university | JGU law late phase: last day to take the LNAT | Removed | [link](https://lawadmissions.jgu.edu.in/) | The only source was a news site. JGU's own admissions pages publish no phase dates for 2027 (the portal still carries a hidden 2026 line). Needs Madan's decision |
 | 2027-08-25 | hku-scholarships-for-top-cambridge-learners | HKU applications close, noon HKT | Confirmed | [link](https://admissions.hku.hk/apply/international-qualifications) | 25 Aug 2027, applications close at noon (HKT); first-round evaluation closed 25 Nov 2026 |
+
+## Merged duplicates (shown once on the Deadlines page from 8 Dec 2026)
+
+TNEA 2026 registration (Kumaraguru and PSG posts), JEE Main 2027 Session 1 applications close and exam (careers roadmap and Cambridge A Levels posts), JEE Advanced 2027 exam (IISc and Cambridge A Levels posts). Each pair is one event with one official link. 163 dated items, 158 shown: 106 upcoming, 52 past.
+
+## Checked but not yet published (PRD 1 Phase 2 and the add-on's urgent rows), 8 Dec 2026
+
+Read on the organiser's own page:
+
+| Item | Official page | What it states |
+|---|---|---|
+| NFTE World Series of Innovation, Impact League | https://innovation.nfte.com/impact-challenges | Ages 13 to 24, solo or team; submit by 13 Dec 2026, 11:59 PM EST (14 Dec, 10:29 AM IST); finalists 8 Feb, pitch videos 2 Mar, winners 21 Apr 2027; prizes USD 1,500 / 600 / 300 per challenge; fee not stated |
+| Harvard International Economics Essay Contest (HUEA, a student association) | http://www.thehuea.org/competitions/hieec | Worldwide, Grades 9-10 and 11-12 divisions; 5 Jan 2027, 11:59 pm ET (6 Jan, 10:29 AM IST); USD 25 US schools, USD 35 outside the US; results early to mid March 2027; 1,500 words |
+| Sony World Photography Awards, Youth | https://www.worldphoto.org/sony-world-photography-awards/youth | Age 19 or under on the closing date; free; up to 3 images; 5 Jan 2027 at 16:00 GMT (9:30 PM IST); results April 2027 |
+| Wharton High School Data Science Competition | https://wsb.wharton.upenn.edu/wharton-data-competition/timeline-and-dates | Teams of 3 to 5 from one school with a teacher advisor, team leader 16 or over; free; registration 1 Dec 2026 to 26 Jan 2027, 9:00 AM ET (7:30 PM IST); data 1 Feb; finals 14 Apr 2027 |
+| Apple Swift Student Challenge | https://developer.apple.com/swift-student-challenge/ | Age 13 or over in India (not in the 14, 15 or 16 lists), individual, Apple developer registration; submissions 8 to 28 Feb 2027, no closing time stated on the page |
+| National Geographic Slingshot Challenge | https://nationalgeographic.org/explore/programs/slingshot | Ages 13 to 18; one-minute video; due 5 Feb 2027, no time or zone stated; awards up to USD 10,000 |
+| Vermont Pitch Challenge | https://www.uvm.edu/admissions/vermont-pitch-challenge | Grades 10 to 12 worldwide, teams of 1 to 3; free; submissions 15 Oct 2026 to 15 Feb 2027; finals in person 13 Apr 2027; grand prize a full UVM scholarship, contingent on admission (read from UVM's own pages via search results; the page itself was not fetched) |
+| Euclid Mathematics Contest (CEMC) | https://www.cemc.uwaterloo.ca/contests/euclid.html | Final-year students (younger welcome), born on or after 1 Jan 2008 for official ranking outside Canada; CAD 18 a student plus order and shipping fees; school order by 11 Mar 2027; contest 7 Apr 2027 outside the Americas |
+| MIT Battlecode | https://battlecode.org/ | High school tournament for all-high-school teams; registration opens 1 Dec, competition 4 Jan, final tournament 31 Jan (page labelled 2027, no year on the dates); cost not stated |
+| USACO | https://usaco.org/ | Free, open to all; 2026-27 contest dates not announced on the page (only the 2025-26 schedule is shown) |
+| John Locke Institute Global Essay Prize | https://www.johnlockeinstitute.com/essay-competition | Under 19, any country, free, late-entry fees; page still shows the 2026 cycle (registration 31 Mar, essays 31 May 2026, 23:59 GMT); 2027 dates not stated |
+| Olympiad routes (IAPT and HBCSE) | https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/ and https://iapt.org.in/ | NSEJS, NSEB, NSEC 2026 held 22 Nov 2026 (enrolment 21 Aug to 14 Sep 2026); INJSO date not stated; INBO 31 Jan 2027, INChO 30 Jan 2027; fee Rs 300 a subject |
+| Maths Olympiad route (MTA(I) and HBCSE) | https://ioqm.mtai.org.in/ and https://olympiads.hbcse.tifr.res.in/mathematical-olympiad-2026-2027/ | IOQM 2026 on 6 Sep 2026 (registration June and July 2026), born 1 Aug 2007 to 31 Jul 2014, Classes 8 to 12; RMO 15 Nov 2026; INMO 17 Jan 2027 |
+| Harvard Summer School Secondary School Program | https://summer.harvard.edu/high-school/admissions/ | Age 16 by 13 Jun 2027 and not 19 before 31 Jul 2027; early and priority-aid deadline 13 Jan 2027, regular and international deadline 10 Feb 2027, late 31 Mar 2027, all 11:59 pm ET; USD 75 fee; 4-week residential USD 9,260, 7-week residential USD 15,980; aid for US citizens and permanent residents only |
+| Notre Dame Leadership Seminars | https://precollege.nd.edu/leadership-seminars/dates-deadlines/ | Rising seniors (Class 11 now), age 16 by 1 Aug 2027; deadline 20 Jan 2027, 11:59 PM EST (21 Jan, 10:29 AM IST); USD 75 fee; tuition, housing and meals paid by the university; sessions 19 to 30 Jun and 10 to 21 Jul 2027; the pages do not say whether students outside the US may apply |
+| LaunchX | https://launchx.com/admissions/how-to-apply | Ages 14 to 18; early deadline 21 Jan 2027, financial-award deadline 4 Mar, final 31 Mar 2027 (no times); fee USD 75 to 100; in-person USD 13,495 plus USD 250 international fee, online USD 7,495; aid open to every country |
+| Wharton Global Youth Program, on campus | https://globalyouth.wharton.upenn.edu/in-person-programs/application-information/ | Priority 27 Jan 2027, 5:00 pm ET (28 Jan, 3:30 AM IST), advised for visa applicants; final 19 Mar 2027 for most programmes; USD 8,599 to 12,299 plus USD 100 fee; aid generally not available to international students; English test required |
+| Summer Science Program | https://ssp.org/application/ | Applications open 4 Jan 2027; the deadline was to be announced in early December and was not on the page; USD 12,200, free to apply, need-based aid open to international applicants |
+| Engineering Summer Academy at Penn | https://esap.engineering.upenn.edu/apply/ | Completed Grade 9, age 15 by 11 Jul 2027, GPA 3.0; deadline 17 Feb 2027, 11:59 PM EST (18 Feb, 10:29 AM IST); USD 95 fee; USD 9,500 plus international fees; aid for US citizens and permanent residents only; 11 to 30 Jul 2027 |
+| Canada/USA Mathcamp | https://mathcamp.org/admission/deadlines | Ages 13 to 18 worldwide; 2027 deadline and dates not yet published (2026 was 23 Feb, 11:59 pm ET); no fee; 2026 cost USD 7,500 before aid; full scholarships and travel grants for international students |
+| ASHG DNA Day Essay Contest | https://www.ashg.org/discover-genetics/k-12-education/dna-day/ | Grades 9 to 12 worldwide, teacher submits; the page still shows the 2026 contest (closed 4 Mar 2026); 2027 not announced |
+
+Not confirmed on an organiser page (search results or third-party listings only): Oxford Essay Prize by OCAR (no official page found; listings say OCAR is independent of the University of Oxford, free registration to 20 Dec 2026, essays 3 Jan 2027), YRIS Essay Prize (the YRIS site shows no 2027 contest; a listing gives 31 Jan 2027 and names a paid partner), Harvard International Review Academic Writing Contest (official page needs JavaScript; search shows 2 Jan 2027 article deadline, Defense Day 5 Feb 2027, and a US-only eligibility line that needs checking), Harvard Crimson Global Essay Competition (official page not found; listings give early bird 15 Dec 2026 and regular 10 Feb 2027), World of 8 Billion (page blocks automated readers; listings give 3 Mar 2027), Berkeley Economic Review (2027 not announced; 2026 closed 14 Mar), iGEM (site returns no text), Wharton Investment Competition and Samsung Solve for Tomorrow (pages not found at the expected addresses).
 
 ## Not yet rechecked
 

@@ -1,6 +1,6 @@
 ---
 title: "Animayo 2027 International Poster Contest: Design a Festival Poster"
-summary: "Free poster contest for artists aged 16+, worldwide. Design the official poster of a Spanish animation festival. EUR 500 prize. Closes 31 Dec 2026."
+summary: "Free poster contest for artists aged 16+, worldwide. Design the official poster of a Spanish animation festival. EUR 500 prize. Closes 1 Jan 2027, 5:29 AM IST."
 main_category: opportunities
 extra_categories: []
 grade_band: ["11-12"]
@@ -29,7 +29,7 @@ key_dates:
     label: "Winning poster announced"
     url: "https://www.animayo.com/?accion=concurso_carteles"
 opportunity_type: competition
-deadline: 2026-12-31
+deadline: 2027-01-01
 deadline_note: "Closes 11:59 PM Canary Islands time on 31 Dec 2026, which is 5:29 AM IST on 1 Jan 2027"
 rolling: false
 event_dates: "Festival 5 to 8 May 2027, Gran Canaria, Spain"
@@ -37,7 +37,7 @@ mode: online
 cost: free
 apply_link: "https://www.animayo.com/?accion=concurso_carteles"
 author: "Madan Kumar PC"
-last_checked: 2026-11-15
+last_checked: 2026-12-08
 status: published
 published_date: 2026-11-15
 ---
