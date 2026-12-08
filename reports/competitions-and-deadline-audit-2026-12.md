@@ -12,7 +12,7 @@ Report for Madan Kumar PC, covering `PRD-FuturePathways-Competitions.md` (PRD 1)
 | India route | Mentioned in prose for three rows | Named and linked in every "Through a national round" row |
 | Post title | "41 Competitions and Programmes..." | "Competitions and Programmes for School Students in India, 2026-27" (URL unchanged) |
 | New posts | | Summer Programmes Abroad 2027 (15 programmes: 8 described, 7 shared with the table); UniPrep 101 Summer School 2027 (Singapore) |
-| Deadlines page | 105 upcoming, 55 past | 147 upcoming, 52 past (duplicates merged) |
+| Deadlines page | 105 upcoming, 55 past | 145 upcoming, 52 past (duplicates merged) |
 
 ## F8 fixes
 
