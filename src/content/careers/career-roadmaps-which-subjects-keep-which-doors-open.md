@@ -62,13 +62,9 @@ key_dates:
     label: "JEE Main 2027 Session 2 exam (2 to 7 April)"
     note: "Dates from the JEE Main 2027 information bulletin; confirm on the NTA site"
     url: "https://jeemain.nta.nic.in/"
-  - date: 2027-03-01
-    label: "CMI entrance 2027: applications expected to open"
-    note: "Approximate date from CMI's admissions page"
-    url: "https://www.cmi.ac.in/admissions/"
   - date: 2027-05-15
     label: "CMI entrance exam 2027"
-    note: "2 pm, Saturday"
+    note: "Saturday, 2 pm. CMI says applications will open around 1 March 2027, with details by February"
     url: "https://www.cmi.ac.in/admissions/"
 faq:
   - q: "Which school subject should I keep if I am unsure about my career?"

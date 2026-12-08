@@ -168,6 +168,43 @@ Left out, with the reason:
 | WSDC | Indian Schools Debating Society named but no site or trial dates published |
 | Harvard Crimson Global Essay Competition, HIR Academic Writing Contest, iGEM, OCAR, YRIS | As listed above |
 
+## Dates from March 2027 onwards and the remaining table rows (checked 8 Dec 2026)
+
+| Site date | Post or row | Entry | Mark | What the official page states |
+|---|---|---|---|---|
+| 2027-03-01 | careers roadmap | CMI entrance 2027: applications expected to open | Removed | CMI says applications "will open around 1 March 2027"; an estimate stays in the body text |
+| 2027-03-01 | table: GENIUS Olympiad | application due | Confirmed | 1 Mar, 9:00 AM US EST; finals 7 to 12 Jun 2027, Rochester, New York; applications open December 2026 |
+| 2027-03-02 | table: Science Without Borders | entries close | Confirmed, with a warning | 1 Mar 2027, 11:59 pm Eastern; the same page also says the 2027 contest is closed, so the row carries a note |
+| 2027-03-04 | scholarships post | Exeter Excellence Scholarship round 1 | Changed: 4 Mar to 5 Mar 2027 | Round 1 closes Thursday 4 Mar 2027, 11:59 GMT (5:29 am IST on 5 Mar); decisions by 6 Apr; round 2 opens 8 Mar |
+| 2027-03-05 | scholarships post | SUTD applications and scholarships close | Confirmed | Application period 4 Jan to 5 Mar 2027 |
+| 2027-03-10, 03-15 | Yale Young Global Scholars | decisions; enrol and pay | Confirmed | By 10 Mar 2027, 11:59pm ET; accept and pay by 15 Mar 2027, 11:59pm ET |
+| 2027-03-12 | table: Technovation | registration closes | Confirmed; submission date added | Registration 11 Mar 2027, 23:59 UTC; submissions 5 May 2027, 5pm PDT (5:30 am IST on 6 May) |
+| 2027-03-13 | table: Beamline for Schools | proposals due | Confirmed | 12 Mar 2027, 23:59 CET |
+| 2027-03-14 | Ashoka Young Scholars Programme | scholarship application deadline | Confirmed | 14 Mar 2027 for merit-cum-need scholarships; admissions themselves are rolling, as the note says |
+| 2027-03-15 | table: IAAC | qualification round due | Confirmed | 14 Mar 2027, 23:59 UTC+0 |
+| 2027-03-19 | study-abroad changes post | NTU closes for Indian Standard 12 and A Level | Confirmed | Application window 15 Oct 2026 to 19 Mar 2027 |
+| 2027-03-28, 05-02 | FLAME University | Cycle III and IV deadlines | Confirmed | 28 Mar 2027 and 2 May 2027; FEAT 2 to 4 Apr and 4 to 7 May |
+| 2027-03-31 | scholarships post | Shiv Nadar Early Round closes | Confirmed | Phase 3 last date 31 Mar 2027 (phases 1 and 2 closed 31 Dec 2026 and 31 Jan 2027) |
+| 2027-03-31 | ETH Zurich | application and German C1 certificate | Confirmed | "by the application deadline (=31 March)"; ETH entrance exam 18 to 28 Jan 2027 |
+| 2027-03-31 | NIFT | NRI, foreign and OCI registration and SAT scores | Confirmed (NIFTEE 2027 bulletin) | Last date for online registration and for SAT/GMAT/GRE scores 31 Mar 2027 |
+| 2027-04-02, 04-17, 06-04, 06-19 | SRM Kattankulathur | SRMJEEE phases | Could not verify | srmist.edu.in returns 403 to automated readers |
+| 2027-04-15 | table: Purple Comet | contest window closes | Confirmed | 6 to 15 Apr 2027 |
+| 2027-04-15 | Amrita | AEEE window opens (tentative) | Removed | The FAQ calls 15 Apr to 7 May 2027 tentative; it stays in the body text |
+| 2027-04-29 | scholarships post | Exeter round 2 closes | Confirmed | Round 2 closes Thursday 29 Apr 2027 (T&Cs PDF) |
+| 2027-05-09, 06-20 | Summer Schools in India | FLAME FUSIP batch deadlines | Confirmed | 9 May 2027 (Batch I, now full) and 20 Jun 2027 (Batch II) |
+| 2027-05-15 | careers roadmap | CMI entrance exam | Confirmed | Saturday 15 May 2027, 14:00 |
+| 2027-05-23 | Cambridge A Levels post, IISc | JEE Advanced 2027 | Confirmed | 23 May 2027 |
+| 2027-05-31 | University of Melbourne | July start applications close | Could not verify | unimelb.edu.au returns 403 |
+| 2027-06-01 | PES | B.Tech last month to register (June, tentative) | Removed | Month only; stays in the body text |
+| 2027-06-08 | table: Blue Planet | entries close | Confirmed | 7 Jun 2027, 11:59 PM ET |
+| 2027-07-30 | PES | other UG registrations close (tentative) | Confirmed, marked tentative by PES | 30 Jul 2027 under a "Tentative Dates" heading |
+| 2027-08-25 | HKU | applications close, noon HKT | Confirmed | Confirmed earlier; talented.hku.hk (Academy for the Talented) returns 403, so that gap stays open |
+| rolling | US athletic scholarships | rolling | No date to check | The post lists no deadline and no official link; nothing to verify |
+| table rows | Coolest Projects, picoCTF/CyLab, XLAB, IPPF, SJWP India, Zayed, IRIS, Breakthrough, HiMCM, IYMC, Bebras India, FTC India, WRO India, IM2C | Confirmed | Statuses unchanged: Coolest Projects opens 13 Jan 2027 with no closing date yet; CyLab shows no 2027 dates; XLAB 7 to 29 Aug 2027, EUR 3,900; IPPF finals 16 to 17 Apr 2027; SJWP India 2027 not posted; Zayed 2027 cycle not announced; IRIS closed, ISEF 8 to 14 May 2027; Breakthrough 2026 cycle closed; HiMCM 4 to 17 Nov 2026 shown; IYMC 2026 shown; Bebras India challenge runs to 12 Dec 2026; FTC India tournaments Jan to Feb 2027, nationals Feb 2027 in Pune; WRO India 2027 launches 15 Jan 2027 |
+| table rows | Conrad Challenge, NASA Space Apps, UWC Dilijan | Could not verify | Site timed out, TLS error, or 403 |
+
+Scholarships post entries with no date (automatic awards): Glasgow, Nottingham, Lancaster, UWA, Melbourne, Queensland, Monash, UBC, York entrance awards, Carleton, Nottingham Malaysia, Monash Malaysia are automatic with the offer and have no separate deadline, so none is missing. SUTD, NTU, Heriot-Watt, UCSI and Adelaide need the admission or scholarship application; their dates sit on the admission rows above or are rolling.
+
 ## Not yet rechecked
 
-Upcoming dates from March to August 2027, the rolling entry, the remaining competition rows and the other university dates: Phase 4 of the PRD.
+Past dates (left as they were, per the PRD). Pages that block automated readers (listed above) need Madan to open them.

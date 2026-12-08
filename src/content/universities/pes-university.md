@@ -22,10 +22,6 @@ official_links:
   - label: "PES University Admissions Portal (Official)"
     url: "https://admissions.pes.edu/"
 key_dates:
-  - date: 2027-06-01
-    label: "PES B.Tech 2027: last month to register (June 2027, tentative)"
-    note: "PES gives the month only; JEE Main first-round counselling is also in June"
-    url: "https://pes.edu/important-dates/"
   - date: 2027-07-30
     label: "PES 2027: last day to register for other UG programmes (tentative)"
     note: "PES Entrance Process runs from 2 November 2026 to 30 July 2027"

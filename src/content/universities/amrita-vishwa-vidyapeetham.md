@@ -21,11 +21,7 @@ official_links:
     url: "https://www.amrita.edu/admissions/nri-admission/"
   - label: "Amrita International Admissions FAQ (Official)"
     url: "https://www.amrita.edu/international/admissions/faq/"
-key_dates:
-  - date: 2027-04-15
-    label: "AEEE 2027 exam window opens (15 April to 7 May 2027, tentative)"
-    note: "Applications opened on 7 November 2026; slot booking dates not yet announced"
-    url: "https://aeee.amrita.edu/"
+key_dates: []
 glance:
   kind: deemed
   where: "Ettimadai, Coimbatore, Tamil Nadu (plus campuses across India)"
@@ -38,7 +34,7 @@ glance:
   fee_band: 3-6l
   watch: "Your rank decides the fee slab, not just the seat: the same CSE degree cost ₹1.5 lakh or ₹5.25 lakh a year in 2026. Agree the budget before CSAP."
 author: "Madan Kumar PC"
-last_checked: 2026-11-15
+last_checked: 2026-12-08
 status: published
 published_date: 2026-11-15
 ---

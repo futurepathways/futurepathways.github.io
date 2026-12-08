@@ -202,7 +202,7 @@
       }
     ],
     "note": "Essays must be in English with American spelling. Finalist travel covers up to 5 people per team.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -303,8 +303,8 @@
         "year": "2026"
       }
     ],
-    "note": "Only hand-made 2D art (painting, drawing). Digital art, photos and AI work are not accepted.",
-    "checked": "2026-12-04",
+    "note": "On 8 Dec 2026 the page showed the 1 Mar 2027 deadline but also a line saying the 2027 contest is closed; confirm on the page before you enter",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -362,7 +362,7 @@
       }
     ],
     "note": "Needs an adult sponsor; under 13s need parent consent. AI-generated work is disqualified. One entry per category.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -419,7 +419,7 @@
       }
     ],
     "note": "The application portal is up, but 2027 dates are not posted yet. Check sjwpindia.in from February.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": [],
     "india_route": {
       "name": "Stockholm Junior Water Prize India (IIT Madras)",
@@ -479,7 +479,7 @@
       }
     ],
     "note": "The school applies, not an individual student. Projects must be student-led, not school admin or teaching reforms.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -537,7 +537,7 @@
       }
     ],
     "note": "Under 16s can enter with parental consent, but only students aged 16 or over on arrival can travel if the team wins.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -604,7 +604,7 @@
       }
     ],
     "note": "Finalists must present in person. Students under 18 need an adult chaperone, who also registers and pays the fee.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -679,7 +679,8 @@
     "dates": [
       "IRIS submissions closed 13 Oct 2026",
       "IRIS National Fair: site says Nov 2026 in one place, Jan to Feb 2027 in another",
-      "Regeneron ISEF 8 to 14 May 2027, Los Angeles"
+      "Regeneron ISEF 8 to 14 May 2027, Los Angeles",
+      "Regeneron ISEF 2027: 8 to 14 May 2027, Los Angeles, for Team India finalists"
     ],
     "next_round": "Next IRIS cycle (for ISEF 2028) likely opens around 1 Aug 2027",
     "summary": "The world's largest school science and engineering fair. Students in India reach it by winning at the IRIS National Fair with an original research project.",
@@ -711,7 +712,7 @@
       }
     ],
     "note": "IRIS is open to classes 5 to 12, but only students in classes 9 to 12 can go on to ISEF. Students must be of Indian origin.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": [],
     "india_route": {
       "name": "IRIS National Fair",
@@ -811,7 +812,7 @@
       }
     ],
     "note": "Chemistry and computing topics count only if they link clearly to physics, life sciences or maths.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -943,7 +944,7 @@
       }
     ],
     "note": "Generative AI tools are banned during the contest. Calculators are allowed.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -989,7 +990,7 @@
       }
     ],
     "note": "Your age group is fixed by your grade or age on 14 Mar 2027.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -1082,7 +1083,7 @@
     ],
     "note": "India selects its teams through India STEM Society. Ask a teacher to contact them for the 2027 selection dates.",
     "cost": "paid",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": [],
     "india_route": {
       "name": "India STEM Society (see the IM2C country list)",
@@ -1128,7 +1129,7 @@
       }
     ],
     "note": "Registration for 2026 is closed. Only the advisor registers and pays.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -1164,7 +1165,7 @@
         "year": "2026"
       }
     ],
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -1218,8 +1219,14 @@
       }
     ],
     "note": "Members under 16 on 1 Aug 2027 need parental approval on file. Only the Senior division submits a business canvas.",
-    "checked": "2026-12-04",
-    "key_dates": []
+    "checked": "2026-12-08",
+    "key_dates": [
+      {
+        "date": "2027-05-06",
+        "label": "project submissions close",
+        "note": "5 pm PDT on 5 May, which is 5:30 am IST on 6 May (the organiser gives the IST time)"
+      }
+    ]
   },
   {
     "id": "coolest-projects-2027-online",
@@ -1266,7 +1273,7 @@
       }
     ],
     "note": "An in-person Coolest Projects India event is planned for 2027; date not announced (2026 was 19 Sep in Hyderabad).",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -1308,7 +1315,7 @@
       }
     ],
     "note": "Prizes are for set regions (US, Japan, Africa in 2026). Students in India can play on the global scoreboard.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -1351,7 +1358,7 @@
       }
     ],
     "note": "Students cannot enter alone. Ask a teacher to register the school next year; already-registered schools can still add students.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -1403,7 +1410,7 @@
       }
     ],
     "note": "Each qualifier takes 28 teams. A new team has very little time to build a robot this season; July 2027 is the realistic start.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -1425,8 +1432,8 @@
     "cost_note": "2026: Rs 20,000 a team (RoboMission, RoboSports); 1 free Future Innovators team per school",
     "status": "upcoming",
     "dates": [
-      "Season 2027 launches 15 Jan 2027",
-      "2026 nationals were 26 to 28 Aug 2026, Hyderabad"
+      "2026 nationals were 26 to 28 Aug 2026, Hyderabad",
+      "WRO India 2027 season launches 15 Jan 2027; registration and regional dates follow"
     ],
     "summary": "Teams build and program robots in four categories: RoboMission, Future Innovators, RoboSports and Future Engineers. National winners go to the international final.",
     "url": "https://wroindia.org/",
@@ -1445,7 +1452,7 @@
       }
     ],
     "note": "2027 categories, fees and rules are released at the launch. The 2026 fees shown may change.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
@@ -1972,7 +1979,7 @@
       }
     ],
     "note": "No closing date is posted, so apply early. You need a motivation letter, CV, science teacher reference and last school report.",
-    "checked": "2026-12-04",
+    "checked": "2026-12-08",
     "key_dates": []
   },
   {
