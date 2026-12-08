@@ -25,7 +25,7 @@ import {
   type Post,
 } from '../../lib/content';
 import { countryBySlug } from '../../lib/data';
-import { formatDateString } from '../../lib/deadlines';
+import { formatDateString, istTodayString } from '../../lib/deadlines';
 
 export async function getStaticPaths() {
   const posts = await getVisiblePosts();
@@ -78,6 +78,9 @@ if (post.category === 'universities' && post.glance) {
   );
 }
 const faq = [...autoFaq, ...post.faq];
+// A post with a table carries every table date; its box shows only the next few (8 Dec 2026). The table and the
+// Deadlines page have them all.
+const boxDates = post.finder ? post.keyDates.filter((k) => k.date >= istTodayString()).slice(0, 12) : post.keyDates;
 
 // Structured data: the guide as an Article, its breadcrumb trail, and its questions.
 const pageUrl = new URL(post.path, Astro.site).href;
@@ -284,13 +287,13 @@ if (faq.length) {
         }
 
         {
-          post.keyDates.length > 0 && (
+          boxDates.length > 0 && (
             <aside class="keydates-box" aria-labelledby="keydates-heading">
               <h2 id="keydates-heading">
                 <Icon name="calendar" size={22} /> Key dates
               </h2>
               <ul class="keydates-list">
-                {post.keyDates.map((k) => (
+                {boxDates.map((k) => (
                   <li>
                     <span class="keydates-date">{formatDateString(k.date)}</span>
                     <span class="keydates-text">
@@ -301,6 +304,11 @@ if (faq.length) {
                   </li>
                 ))}
               </ul>
+              {boxDates.length < post.keyDates.length && (
+                <p class="keydates-foot">
+                  The next {boxDates.length} of {post.keyDates.length} dates. Every one is in the table below and on the Upcoming Deadlines page.
+                </p>
+              )}
               <p class="keydates-foot">
                 Dates are for the cycle named in the post and can change. Check the official page before you plan.
                 See every date on the site on the <a href="/deadlines/">Upcoming Deadlines</a> page.
