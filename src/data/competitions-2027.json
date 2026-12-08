@@ -2769,5 +2769,1381 @@
       }
     ],
     "key_dates": []
+  },
+  {
+    "id": "iypt-india-route",
+    "title": "International Young Physicists' Tournament (IYPT) 2027: India route",
+    "org": "IYPT; India's member organisation is Bombay Scottish School, Mahim",
+    "areas": [
+      "science"
+    ],
+    "entry": "qualifier",
+    "india_route": {
+      "name": "Bombay Scottish School (India's IYPT member organisation)",
+      "url": "https://www.events-at-scottishmahim.com/iypt"
+    },
+    "who": "National teams of five school students; only a country's IYPT member organisation can register a team",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "IYPT 2027 at Auckland, New Zealand",
+    "cost": "paid",
+    "cost_note": "Team fee EUR 2,700 to 5,000 paid by the member organisation; travel extra",
+    "status": "tba",
+    "next_round": "IYPT 2027 runs 5 to 12 Jul 2027; India's team selection dates are not published. Ask the member organisation",
+    "dates": [
+      "Team managers pre-register by 15 Dec 2026 (midnight CET)"
+    ],
+    "summary": "Teams defend and oppose solutions to 17 open physics problems in 'physics fights' judged by scientists; India's team is chosen by its member school.",
+    "url": "https://iypt.org/",
+    "sources": [
+      {
+        "label": "How to join",
+        "url": "https://iypt.org/how-to-join/",
+        "publisher": "IYPT",
+        "year": "2026"
+      },
+      {
+        "label": "Contact and member organisations",
+        "url": "https://iypt.org/contact/",
+        "publisher": "IYPT",
+        "year": "2026"
+      }
+    ],
+    "note": "Needs travel to New Zealand for the team that is selected",
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": []
+  },
+  {
+    "id": "australian-mathematics-competition-2027",
+    "title": "Australian Mathematics Competition 2027",
+    "org": "Australian Maths Trust (AMT)",
+    "areas": [
+      "maths"
+    ],
+    "entry": "school",
+    "who": "Years 3 to 12, entered by a teacher at a registered school; students cannot register alone",
+    "gmin": 3,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "At your own school, online or on paper",
+    "cost": "paid",
+    "cost_note": "AUD 9.70 a student online, AUD 10.20 on paper (2027), paid by the school",
+    "status": "upcoming",
+    "deadline": "2027-07-30",
+    "deadline_label": "Online entries close 30 Jul 2027 (no time given)",
+    "key_dates": [
+      {
+        "date": "2027-06-25",
+        "label": "printed-paper entries close for international schools"
+      },
+      {
+        "date": "2027-08-03",
+        "label": "competition window, 3 to 5 Aug 2027"
+      }
+    ],
+    "summary": "A 75-minute multiple-choice maths competition sat at school by more than a dozen countries; no Indian partner is named, so the school registers directly with AMT.",
+    "url": "https://amt.edu.au/amc",
+    "sources": [
+      {
+        "label": "Australian Mathematics Competition",
+        "url": "https://amt.edu.au/amc",
+        "publisher": "Australian Maths Trust",
+        "year": "2026"
+      },
+      {
+        "label": "Competitions",
+        "url": "https://amt.edu.au/competitions",
+        "publisher": "Australian Maths Trust",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "dates": []
+  },
+  {
+    "id": "pumac",
+    "title": "Princeton University Mathematics Competition (PUMaC)",
+    "org": "Princeton University students",
+    "areas": [
+      "maths"
+    ],
+    "entry": "team",
+    "who": "High school teams from one school or region; individuals can apply through a coach account; international teams accepted",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "On campus at Princeton University, New Jersey, USA",
+    "cost": "paid",
+    "cost_note": "2027 fee not stated (USD 12.50 a student in 2022)",
+    "status": "closed",
+    "dates": [
+      "PUMaC 2026 was on 21 Nov 2026; registration closed 11 Oct 2026"
+    ],
+    "next_round": "2027 edition not announced; registration usually opens in late summer",
+    "summary": "A one-day team and individual maths competition at Princeton; the whole event is in person, so an Indian team needs US visas and travel.",
+    "url": "https://pumac.princeton.edu/",
+    "sources": [
+      {
+        "label": "PUMaC",
+        "url": "https://pumac.princeton.edu/",
+        "publisher": "Princeton University Mathematics Competition",
+        "year": "2026"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://pumac.princeton.edu/faq",
+        "publisher": "Princeton University Mathematics Competition",
+        "year": "2026"
+      }
+    ],
+    "note": "In person, USA: travel at your own cost",
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": []
+  },
+  {
+    "id": "stanford-math-tournament-online",
+    "title": "Stanford Math Tournament (SMT) Online",
+    "org": "Stanford University students (SUMO)",
+    "areas": [
+      "maths"
+    ],
+    "entry": "solo-or-team",
+    "who": "Middle and high school students anywhere in the world; the in-person SMT is for US residents only",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "paid",
+    "cost_note": "In-person fee was USD 30 a student in 2026; the SMT Online fee is not stated",
+    "status": "tba",
+    "next_round": "2027 dates not announced. SMT 2026 was 17 to 18 Apr 2026, applications by 18 Feb 2026, 11:59 PM PT",
+    "summary": "Stanford's student-run maths tournament with team, power and individual rounds; international students take part through SMT Online.",
+    "url": "https://www.stanfordmathtournament.org/",
+    "sources": [
+      {
+        "label": "Stanford Math Tournament",
+        "url": "https://www.stanfordmathtournament.org/",
+        "publisher": "SUMO, Stanford University",
+        "year": "2026"
+      },
+      {
+        "label": "SMT 2026",
+        "url": "https://www.stanfordmathtournament.org/competitions/smt-2026",
+        "publisher": "SUMO, Stanford University",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "issdc-global-qualifier-2027",
+    "title": "International Space Settlement Design Competition 2027: Global Qualifier",
+    "org": "Aerospace Education Competitions (ISSDC)",
+    "areas": [
+      "science",
+      "coding",
+      "research"
+    ],
+    "entry": "team",
+    "who": "Any high school team in the world may enter the Global Qualifier",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online qualifying round; later rounds abroad",
+    "cost": "free",
+    "cost_note": "No fee is mentioned for the Global Qualifier",
+    "status": "open",
+    "deadline": "2027-02-01",
+    "deadline_label": "Global Qualifier proposal due 1 Feb 2027 (no time given)",
+    "summary": "Teams answer a request for proposal for a space settlement, as a real aerospace company would; qualifiers go on to the international final.",
+    "url": "https://www.aerospaceeducationcompetitions.org/",
+    "sources": [
+      {
+        "label": "Aerospace Education Competitions",
+        "url": "https://www.aerospaceeducationcompetitions.org/",
+        "publisher": "ISSDC",
+        "year": "2026"
+      },
+      {
+        "label": "Register",
+        "url": "https://www.aerospaceeducationcompetitions.org/register",
+        "publisher": "ISSDC",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "zero-robotics-2027",
+    "title": "Zero Robotics 2027 (MIT)",
+    "org": "MIT",
+    "areas": [
+      "coding",
+      "science"
+    ],
+    "entry": "team",
+    "who": "High school teams of at least three or four students with an adult advisor; international teams welcome, India not restricted",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online; the final is held at MIT and streamed, attendance optional",
+    "cost": "free",
+    "cost_note": "Free for every team",
+    "status": "open",
+    "deadline": "2026-12-16",
+    "deadline_label": "Register by 16 Dec 2026 (no time given)",
+    "dates": [
+      "Programme 11 Jan to 12 Feb 2027",
+      "Final event 19 Feb 2027"
+    ],
+    "summary": "Teams program a satellite in simulation over five weeks; finalists' code is run on the International Space Station's robots.",
+    "url": "https://zerorobotics.mit.edu/",
+    "sources": [
+      {
+        "label": "Zero Robotics",
+        "url": "https://zerorobotics.mit.edu/",
+        "publisher": "MIT",
+        "year": "2026"
+      },
+      {
+        "label": "High School Tournament 2027",
+        "url": "https://zerorobotics.mit.edu/tournaments/46/",
+        "publisher": "MIT",
+        "year": "2026"
+      }
+    ],
+    "note": "Team size: the FAQ says at least three students, the 2027 announcement says four",
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": []
+  },
+  {
+    "id": "iasc-asteroid-search-2027",
+    "title": "International Astronomical Search Collaboration (IASC) 2027 campaigns",
+    "org": "IASC (Hardin-Simmons University)",
+    "areas": [
+      "science",
+      "research"
+    ],
+    "entry": "school",
+    "who": "School teams of at least two with a teacher; several campaigns are run by groups in India",
+    "gmin": 8,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online, with a Windows computer",
+    "cost": "free",
+    "cost_note": "Free",
+    "status": "open",
+    "key_dates": [
+      {
+        "date": "2027-01-04",
+        "label": "January campaign begins (4 to 28 Jan 2027); register a few days before"
+      }
+    ],
+    "summary": "Teams search real telescope images for asteroids; discoveries are credited to the students. Indian groups such as Hands-On Universe India run campaigns.",
+    "url": "https://iasc.cosmosearch.org/",
+    "sources": [
+      {
+        "label": "IASC",
+        "url": "https://iasc.cosmosearch.org/",
+        "publisher": "International Astronomical Search Collaboration",
+        "year": "2026"
+      },
+      {
+        "label": "Registration",
+        "url": "https://iasc.cosmosearch.org/Home/Registration",
+        "publisher": "International Astronomical Search Collaboration",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "dates": []
+  },
+  {
+    "id": "concord-review",
+    "title": "The Concord Review",
+    "org": "The Concord Review",
+    "areas": [
+      "essay",
+      "research"
+    ],
+    "entry": "solo",
+    "who": "Secondary school students anywhere; a history research paper written before finishing school",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "paid",
+    "cost_note": "USD 90 to 150 including the USD 70 submission fee and a subscription",
+    "status": "open",
+    "key_dates": [
+      {
+        "date": "2027-02-01",
+        "label": "deadline for the Summer issue"
+      },
+      {
+        "date": "2027-05-01",
+        "label": "deadline for the Fall issue"
+      }
+    ],
+    "dates": [
+      "Rolling: 1 Aug (Winter), 1 Nov (Spring), 1 Feb (Summer) and 1 May (Fall) each year"
+    ],
+    "summary": "A quarterly journal that publishes history research papers of 5,000 to 10,000 words by school students; being published is the prize.",
+    "url": "https://tcr.org/",
+    "sources": [
+      {
+        "label": "Submit",
+        "url": "https://tcr.org/submit",
+        "publisher": "The Concord Review",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08"
+  },
+  {
+    "id": "foyle-young-poets-2027",
+    "title": "Foyle Young Poets of the Year Award 2027",
+    "org": "The Poetry Society (UK)",
+    "areas": [
+      "arts"
+    ],
+    "entry": "solo",
+    "who": "Ages 11 to 17 on the closing date, anywhere in the world; one poem for international entrants",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Free to enter",
+    "status": "tba",
+    "next_round": "2027 dates not out on 8 Dec 2026. The 2026 award closed at midnight BST on 31 Jul 2026",
+    "summary": "One of the biggest poetry prizes for young writers: 15 top winners and 85 commended poets each year, poems of up to 40 lines.",
+    "url": "https://poetrysociety.org.uk/competitions/foyle-young-poets-of-the-year-award/",
+    "sources": [
+      {
+        "label": "Foyle Young Poets of the Year Award",
+        "url": "https://poetrysociety.org.uk/competitions/foyle-young-poets-of-the-year-award/",
+        "publisher": "The Poetry Society",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "bennington-young-writers-awards",
+    "title": "Bennington College Young Writers Awards",
+    "org": "Bennington College",
+    "areas": [
+      "arts"
+    ],
+    "entry": "solo",
+    "who": "Classes 9 to 12 anywhere in the world; a sponsoring teacher approves the entry",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "No entry fee",
+    "status": "closed",
+    "dates": [
+      "2026 window closed 1 Nov 2026, 11:59 PM ET"
+    ],
+    "next_round": "Next window expected 1 Sep to 1 Nov 2027",
+    "summary": "Poetry, fiction and non-fiction prizes of USD 2,000, 1,000 and 500 per category, 1,500 words at most, no AI.",
+    "prize": "USD 2,000, 1,000 and 500 per category; scholarships for winners who enrol",
+    "url": "https://www.bennington.edu/events/young-writers-awards",
+    "sources": [
+      {
+        "label": "Young Writers Awards",
+        "url": "https://www.bennington.edu/events/young-writers-awards",
+        "publisher": "Bennington College",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": []
+  },
+  {
+    "id": "patricia-grodd-poetry-prize-2027",
+    "title": "Patricia Grodd Poetry Prize for Young Writers 2027",
+    "org": "The Kenyon Review",
+    "areas": [
+      "arts"
+    ],
+    "entry": "solo",
+    "who": "High school sophomores and juniors (Classes 10 and 11); the page does not restrict by country",
+    "gmin": 10,
+    "gmax": 11,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Free to enter; one unpublished poem",
+    "status": "open",
+    "deadline": "2026-12-16",
+    "deadline_label": "Portal closes (11:59 pm ET on 15 Dec = 10:29 am IST on 16 Dec)",
+    "summary": "One poem; the winner gets a full scholarship to a Kenyon Review Young Writers workshop and is published with the runners-up.",
+    "prize": "Full scholarship to a Kenyon Review Young Writers workshop; publication",
+    "url": "https://kenyonreview.org/submit/patricia-grodd/",
+    "sources": [
+      {
+        "label": "Patricia Grodd Poetry Prize",
+        "url": "https://kenyonreview.org/submit/patricia-grodd/",
+        "publisher": "The Kenyon Review",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "queens-commonwealth-writing-competition-2027",
+    "title": "Queen's Commonwealth Writing Competition 2027",
+    "org": "Royal Commonwealth Society",
+    "areas": [
+      "essay"
+    ],
+    "entry": "solo",
+    "who": "Age 18 or under, a national or resident of a Commonwealth country (India included)",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Fee not stated",
+    "status": "tba",
+    "next_round": "2027 dates not out on 8 Dec 2026; the 2026 competition is closed (judging ended Oct 2026)",
+    "summary": "The world's oldest schools' writing competition, up to 1,000 words; regional winners from five regions and an overall winner invited to London.",
+    "url": "https://www.royalcwsociety.org/writing-competition",
+    "sources": [
+      {
+        "label": "Writing Competition",
+        "url": "https://www.royalcwsociety.org/writing-competition",
+        "publisher": "Royal Commonwealth Society",
+        "year": "2026"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://www.royalcwsociety.org/faq",
+        "publisher": "Royal Commonwealth Society",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "lsesu-economics-essay-competition",
+    "title": "LSESU Economics Society Essay Competition",
+    "org": "LSE Students' Union Economics Society",
+    "areas": [
+      "essay",
+      "business"
+    ],
+    "entry": "solo",
+    "who": "Students who have finished the penultimate or final year of school, or are about to start university; global",
+    "gmin": 11,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Fee not stated",
+    "status": "tba",
+    "next_round": "2027 cycle not announced; the 2026 essay closed 1 Sep 2026, 23:59 BST",
+    "summary": "A student-run essay competition on one of five economics questions, with certificates and gift-card prizes; a separate multiple-choice Economics Challenge opens in early 2027.",
+    "url": "https://lsesueconsoc.org/competitions/",
+    "sources": [
+      {
+        "label": "Competitions",
+        "url": "https://lsesueconsoc.org/competitions/",
+        "publisher": "LSESU Economics Society",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "julia-wood-history-essay-prize-2027",
+    "title": "Julia Wood History Essay Prize 2027 (St Hugh's College, Oxford)",
+    "org": "St Hugh's College, University of Oxford",
+    "areas": [
+      "essay"
+    ],
+    "entry": "solo",
+    "who": "Year 12 or 13 or the international equivalent (Classes 11 and 12), or gap-year students; not yet at university",
+    "gmin": 11,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Fee not stated",
+    "status": "tba",
+    "next_round": "2027 details due in late January or early February 2027; the 2026 round closed 22 Jul 2026, 2pm BST",
+    "summary": "A 2,000 to 4,000 word history essay judged by Oxford historians; international entries welcome.",
+    "url": "https://www.st-hughs.ox.ac.uk/prospective-students/outreach-at-st-hughs/essay-competitions/julia-wood-history-essay-competition/",
+    "sources": [
+      {
+        "label": "Julia Wood History Essay Competition",
+        "url": "https://www.st-hughs.ox.ac.uk/prospective-students/outreach-at-st-hughs/essay-competitions/julia-wood-history-essay-competition/",
+        "publisher": "St Hugh's College, Oxford",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "mary-renault-prize-2027",
+    "title": "Mary Renault Classical Reception Essay Prize 2027 (St Hugh's College, Oxford)",
+    "org": "St Hugh's College, University of Oxford",
+    "areas": [
+      "essay"
+    ],
+    "entry": "solo",
+    "who": "Year 12 or 13 or the international equivalent (Classes 11 and 12), or gap-year students; not yet at university",
+    "gmin": 11,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Fee not stated",
+    "status": "tba",
+    "next_round": "2027 details due in late January or early February 2027; the 2026 round closed 22 Jul 2026, 2pm BST",
+    "summary": "A 2,000 to 4,000 word essay on how the ancient world is reimagined in later art, film, books or politics.",
+    "url": "https://www.st-hughs.ox.ac.uk/prospective-students/outreach-at-st-hughs/essay-competitions/the-mary-renault-prize/",
+    "sources": [
+      {
+        "label": "The Mary Renault Prize",
+        "url": "https://www.st-hughs.ox.ac.uk/prospective-students/outreach-at-st-hughs/essay-competitions/the-mary-renault-prize/",
+        "publisher": "St Hugh's College, Oxford",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "trinity-robson-history-prize-2027",
+    "title": "Robert Robson Prize for Essays in History 2027 (Trinity College, Cambridge)",
+    "org": "Trinity College, University of Cambridge",
+    "areas": [
+      "essay"
+    ],
+    "entry": "solo",
+    "who": "Students in the penultimate year of school (Class 11) from any country",
+    "gmin": 11,
+    "gmax": 11,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Fee not stated",
+    "status": "tba",
+    "next_round": "2027 information due in February 2027; the 2026 deadline was 12 noon UK time on 31 Jul 2026",
+    "summary": "A history essay of up to 3,000 words; first prize GBP 600 and second GBP 400, shared between the student and the school.",
+    "prize": "GBP 600 and 400, split between student and school",
+    "url": "https://www.trin.cam.ac.uk/undergraduate/essay-prizes/history/",
+    "sources": [
+      {
+        "label": "Robson History Prize",
+        "url": "https://www.trin.cam.ac.uk/undergraduate/essay-prizes/history/",
+        "publisher": "Trinity College, Cambridge",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "trinity-robert-walker-law-prize-2027",
+    "title": "Robert Walker Prize for Essays in Law 2027 (Trinity College, Cambridge)",
+    "org": "Trinity College, University of Cambridge",
+    "areas": [
+      "essay"
+    ],
+    "entry": "solo",
+    "who": "Final or penultimate year of school (Classes 11 and 12); separate UK and International divisions",
+    "gmin": 11,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Fee not stated",
+    "status": "tba",
+    "next_round": "2027 information due in February 2027; the 2026 deadline was 1pm UK time on 2 Apr 2026",
+    "summary": "A law essay of up to 2,000 words with an International Division; past winners include students from Indian schools.",
+    "prize": "About GBP 300 and 200 per division",
+    "url": "https://www.trin.cam.ac.uk/undergraduate/essay-prizes/law/",
+    "sources": [
+      {
+        "label": "Robert Walker Prize for Essays in Law",
+        "url": "https://www.trin.cam.ac.uk/undergraduate/essay-prizes/law/",
+        "publisher": "Trinity College, Cambridge",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "trinity-ra-butler-politics-prize-2027",
+    "title": "R.A. Butler Prize for Essays in Politics 2027 (Trinity College, Cambridge)",
+    "org": "Trinity College, University of Cambridge",
+    "areas": [
+      "essay"
+    ],
+    "entry": "solo",
+    "who": "Students in the penultimate year of school (Class 11) from any country",
+    "gmin": 11,
+    "gmax": 11,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Fee not stated",
+    "status": "tba",
+    "next_round": "2027 information due in February 2027; the 2026 deadline was 12 noon UK time on 31 Jul 2026",
+    "summary": "A politics or international relations essay of up to 3,000 words, run with Cambridge's Department of Politics and International Studies.",
+    "prize": "GBP 600 and 400, split between student and school",
+    "url": "https://www.trin.cam.ac.uk/undergraduate/essay-prizes/politics/",
+    "sources": [
+      {
+        "label": "R.A. Butler Politics Prize",
+        "url": "https://www.trin.cam.ac.uk/undergraduate/essay-prizes/politics/",
+        "publisher": "Trinity College, Cambridge",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "trinity-languages-cultures-essay-prize-2027",
+    "title": "Languages and Cultures Essay Prize 2027 (Trinity College, Cambridge)",
+    "org": "Trinity College, University of Cambridge",
+    "areas": [
+      "essay"
+    ],
+    "entry": "solo",
+    "who": "Year 12 or Lower Sixth (Class 11); students based abroad welcome",
+    "gmin": 11,
+    "gmax": 11,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Fee not stated",
+    "status": "tba",
+    "next_round": "2027 information due in February 2027; the 2026 deadline was 12 noon UK time on 31 Jul 2026",
+    "summary": "An essay of up to 3,000 words on a language, literature or culture question set by Trinity's modern languages fellows.",
+    "prize": "GBP 600 and 400, split between student and school",
+    "url": "https://www.trin.cam.ac.uk/undergraduate/essay-prizes/languagesandcultures/",
+    "sources": [
+      {
+        "label": "Languages and Cultures Essay Prize",
+        "url": "https://www.trin.cam.ac.uk/undergraduate/essay-prizes/languagesandcultures/",
+        "publisher": "Trinity College, Cambridge",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "jasna-essay-contest-2027",
+    "title": "JASNA Essay Contest 2027 (High School division)",
+    "org": "Jane Austen Society of North America",
+    "areas": [
+      "essay",
+      "arts"
+    ],
+    "entry": "solo",
+    "who": "Students at high school level during the contest year, anywhere in the world",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "No fee is mentioned; membership not required",
+    "status": "tba",
+    "next_round": "2027 details were due in November 2026 and submissions open in February 2027; the 2026 deadline was 1 Jun 2026",
+    "summary": "An essay on the year's Jane Austen topic; scholarships of USD 1,000, 500 and 250 in the high school division.",
+    "prize": "USD 1,000, 500 and 250 scholarships",
+    "url": "https://jasna.org/programs/essay-contest/",
+    "sources": [
+      {
+        "label": "Essay Contest",
+        "url": "https://jasna.org/programs/essay-contest/",
+        "publisher": "Jane Austen Society of North America",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "river-of-words-2027",
+    "title": "River of Words 2027",
+    "org": "Saint Mary's College of California",
+    "areas": [
+      "arts",
+      "environment"
+    ],
+    "entry": "solo",
+    "who": "Ages 5 to 19 and enrolled in school, any country; poems or art about watersheds and nature",
+    "gmin": 1,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Free",
+    "status": "upcoming",
+    "deadline": "2027-03-19",
+    "deadline_label": "Entries close 19 Mar 2027 (no time given); entries open 18 Jan 2027",
+    "summary": "An international youth poetry and art contest about the natural world: up to two poems of 32 lines, or two artworks; no AI-made work.",
+    "url": "https://www.stmarys-ca.edu/river-of-words",
+    "sources": [
+      {
+        "label": "River of Words",
+        "url": "https://www.stmarys-ca.edu/river-of-words",
+        "publisher": "Saint Mary's College of California",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "iol-india-route-plo",
+    "title": "International Linguistics Olympiad (IOL) 2027: India route, Panini Linguistics Olympiad",
+    "org": "Panini Linguistics Olympiad (IIIT Hyderabad) for India; IOL",
+    "areas": [
+      "essay",
+      "maths"
+    ],
+    "entry": "qualifier",
+    "india_route": {
+      "name": "Panini Linguistics Olympiad (PLO)",
+      "url": "http://ltrc.iiit.ac.in/nlpmt/plo/#/"
+    },
+    "who": "Classes 6 to 8 (Juniors) and 9 to 12 (Seniors) for the PLO; the IOL team is picked from the Senior round",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "PLO rounds in India; IOL 2027 in Bangkok, Thailand, 21 to 28 Jul 2027",
+    "cost": "paid",
+    "cost_note": "PLO fee not stated",
+    "status": "closed",
+    "dates": [
+      "PLO Round 1 registration closed 20 Nov 2026; contest 29 Nov 2026",
+      "Round 1 results 15 Jan 2027; APLO Mar to Apr 2027; camp May to Jun 2027"
+    ],
+    "next_round": "Next PLO registration expected September 2027",
+    "summary": "Puzzles that decode unknown languages from clues: the Panini Linguistics Olympiad picks India's team for the International Linguistics Olympiad.",
+    "url": "https://ioling.org/",
+    "sources": [
+      {
+        "label": "IOL",
+        "url": "https://ioling.org/",
+        "publisher": "International Linguistics Olympiad",
+        "year": "2026"
+      },
+      {
+        "label": "Countries",
+        "url": "https://ioling.org/countries/",
+        "publisher": "International Linguistics Olympiad",
+        "year": "2026"
+      },
+      {
+        "label": "Panini Linguistics Olympiad",
+        "url": "http://ltrc.iiit.ac.in/nlpmt/plo/#/",
+        "publisher": "IIIT Hyderabad",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": []
+  },
+  {
+    "id": "ieo-india-route",
+    "title": "International Economics Olympiad (IEO) 2027: India route",
+    "org": "IEO; India's national qualifiers are run by Meccademia",
+    "areas": [
+      "business",
+      "maths"
+    ],
+    "entry": "qualifier",
+    "india_route": {
+      "name": "IEO National Qualifiers, India",
+      "url": "http://ieo.meccademia.in"
+    },
+    "who": "School students born less than 20 years before 30 Jun 2027; national teams of up to five",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "National round in India; IEO 2027 host not yet stated",
+    "cost": "free",
+    "cost_note": "IEO participation is free of charge; national round fee not stated",
+    "status": "tba",
+    "next_round": "IEO 2027 host and dates not published on 8 Dec 2026; the national qualifier's dates are on its own site",
+    "summary": "Economics, finance and a team business case; India's team is chosen through national qualifiers. See also the IEOx Essay Challenge row.",
+    "url": "https://ieo-official.org/",
+    "sources": [
+      {
+        "label": "IEO",
+        "url": "https://ieo-official.org/",
+        "publisher": "International Economics Olympiad",
+        "year": "2026"
+      },
+      {
+        "label": "India",
+        "url": "https://ieo-official.org/countries/india",
+        "publisher": "International Economics Olympiad",
+        "year": "2026"
+      },
+      {
+        "label": "Regulations",
+        "url": "https://ieo-official.org/regulations",
+        "publisher": "International Economics Olympiad",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "hmmt-february-2027",
+    "title": "HMMT February 2027 (Harvard-MIT Mathematics Tournament)",
+    "org": "Harvard and MIT students",
+    "areas": [
+      "maths"
+    ],
+    "entry": "team",
+    "who": "Under 21 and in school; teams of six to eight from one school or within 150 miles; individuals may apply",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "In person at MIT and Harvard, Cambridge, Massachusetts, USA",
+    "cost": "paid",
+    "cost_note": "USD 80 a team or USD 10 an individual, paid at check-in",
+    "status": "closed",
+    "dates": [
+      "Registration closed 20 Sep 2026",
+      "Tournament 13 Feb 2027"
+    ],
+    "next_round": "Season 31 registration expected around September 2027",
+    "summary": "One of the hardest high school maths tournaments, held twice a year in person; an unofficial online tournament exists with no prizes.",
+    "url": "https://www.hmmt.org/",
+    "sources": [
+      {
+        "label": "HMMT",
+        "url": "https://www.hmmt.org/",
+        "publisher": "Harvard-MIT Mathematics Tournament",
+        "year": "2026"
+      },
+      {
+        "label": "Deadlines",
+        "url": "https://www.hmmt.org/rg/deadlines",
+        "publisher": "Harvard-MIT Mathematics Tournament",
+        "year": "2026"
+      }
+    ],
+    "note": "In person, USA: travel at your own cost",
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": []
+  },
+  {
+    "id": "mcm-icm-2027",
+    "title": "MCM and ICM 2027 (COMAP mathematical modeling contests)",
+    "org": "COMAP",
+    "areas": [
+      "maths",
+      "research"
+    ],
+    "entry": "team",
+    "who": "Teams of up to three school or college students with an advisor; any country",
+    "gmin": 11,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online, 96 hours",
+    "cost": "paid",
+    "cost_note": "USD 100 a team",
+    "status": "open",
+    "deadline": "2027-01-29",
+    "deadline_label": "Advisor registration closes (3 pm EST on 28 Jan = 1:30 am IST on 29 Jan); contest 28 Jan to 1 Feb 2027",
+    "summary": "Teams spend four days building a mathematical model of a real problem and writing a paper; mainly for undergraduates but open to school teams.",
+    "url": "https://comap.org/contests/mcm-icm",
+    "sources": [
+      {
+        "label": "MCM/ICM",
+        "url": "https://comap.org/contests/mcm-icm",
+        "publisher": "COMAP",
+        "year": "2026"
+      },
+      {
+        "label": "Register",
+        "url": "https://www.contest.comap.com/undergraduate/contests/mcm/register.php",
+        "publisher": "COMAP",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "jagda-international-student-poster-award",
+    "title": "JAGDA International Student Poster Award",
+    "org": "Japan Graphic Designers Association (JAGDA)",
+    "areas": [
+      "arts"
+    ],
+    "entry": "solo",
+    "who": "Students from high school age up, anywhere in the world",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online entry; selected posters are printed and exhibited in Japan",
+    "cost": "paid",
+    "cost_note": "1,000 yen an entry",
+    "status": "tba",
+    "next_round": "2027 dates not announced; the 2026 award took entries 1 May to 31 Jul 2026, 23:59 JST",
+    "summary": "A B1 poster on the year's theme, judged by Japan's leading graphic designers; about 200 works are selected and exhibited.",
+    "url": "https://www.jagda.or.jp/awards/student/",
+    "sources": [
+      {
+        "label": "International Student Poster Award",
+        "url": "https://www.jagda.or.jp/awards/student/",
+        "publisher": "JAGDA",
+        "year": "2026"
+      },
+      {
+        "label": "JISPA",
+        "url": "https://jagda-gakusei.jp/",
+        "publisher": "JAGDA",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "connecther-film-festival",
+    "title": "ConnectHER Film Festival",
+    "org": "ConnectHER",
+    "areas": [
+      "arts"
+    ],
+    "entry": "solo-or-team",
+    "who": "Ages 13 to 25 at submission, any country except those under US sanctions; short films on women and girls",
+    "gmin": 8,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "No fee is mentioned",
+    "status": "closed",
+    "dates": [
+      "2026 window closed 15 Oct 2026"
+    ],
+    "next_round": "Next window expected 1 Jul to about 1 Oct 2027",
+    "summary": "Three-to-six-minute films on issues facing women and girls; scholarship prizes of USD 2,500 to 5,000 in each category.",
+    "prize": "USD 5,000 Judges' Choice; USD 2,500 in each other category",
+    "url": "https://www.connectherfilmfest.org/",
+    "sources": [
+      {
+        "label": "ConnectHER Film Festival",
+        "url": "https://www.connectherfilmfest.org/",
+        "publisher": "ConnectHER",
+        "year": "2026"
+      },
+      {
+        "label": "Submit",
+        "url": "https://www.connectherfilmfest.org/submit/",
+        "publisher": "ConnectHER",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": []
+  },
+  {
+    "id": "tisdc-taiwan-international-student-design-competition",
+    "title": "Taiwan International Student Design Competition (TISDC)",
+    "org": "Taiwan Ministry of Education",
+    "areas": [
+      "arts"
+    ],
+    "entry": "solo-or-team",
+    "who": "Students at senior high school or above, any country, aged 30 or under",
+    "gmin": 11,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Free",
+    "status": "tba",
+    "next_round": "2027 dates not announced; the 2026 competition opened 27 Apr and closed 6 Jul 2026, 23:59 Taipei time",
+    "summary": "Product, visual, animation, architecture and fashion design on the year's theme; the grand prize is NT$400,000 and category golds NT$250,000.",
+    "prize": "NT$400,000 grand prize; NT$250,000 gold in each category",
+    "url": "https://www.tisdc.org/",
+    "sources": [
+      {
+        "label": "TISDC",
+        "url": "https://www.tisdc.org/",
+        "publisher": "Taiwan International Student Design Competition",
+        "year": "2026"
+      },
+      {
+        "label": "Theme and schedule",
+        "url": "https://www.tisdc.org/rules/theme-and-schedule/",
+        "publisher": "Taiwan International Student Design Competition",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "fao-world-food-day-poster-contest",
+    "title": "World Food Day Poster Contest (FAO)",
+    "org": "Food and Agriculture Organization of the United Nations",
+    "areas": [
+      "arts",
+      "environment"
+    ],
+    "entry": "solo",
+    "who": "Ages 5 to 19, anywhere in the world, in four age groups",
+    "gmin": 1,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "free",
+    "cost_note": "Free",
+    "status": "closed",
+    "dates": [
+      "2026 contest closed 6 Nov 2026, 12:00 CET"
+    ],
+    "next_round": "Next contest expected to open in July 2027 and close in early November",
+    "summary": "A poster on the year's World Food Day theme; 15 shortlisted and 3 finalists in each age group, published on the FAO site.",
+    "url": "https://www.fao.org/world-food-day/contest/en",
+    "sources": [
+      {
+        "label": "Poster Contest",
+        "url": "https://www.fao.org/world-food-day/contest/en",
+        "publisher": "FAO",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": []
+  },
+  {
+    "id": "nss-space-settlement-contest-2027",
+    "title": "NSS Gerard K. O'Neill Space Settlement Contest 2027",
+    "org": "National Space Society (USA)",
+    "areas": [
+      "science",
+      "research"
+    ],
+    "entry": "solo-or-team",
+    "who": "Students up to Class 12 anywhere in the world; alone, in small groups of 2 to 5 or large groups of 6 to 12",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "paid",
+    "cost_note": "USD 15 entry fee, waived in hardship cases",
+    "status": "open",
+    "deadline": "2027-02-15",
+    "deadline_label": "Entries close (02:00 am PST on 15 Feb = 3:30 pm IST)",
+    "dates": [
+      "Results usually by the end of March",
+      "Winners invited to ISDC 2027, Los Angeles, 27 to 30 May 2027"
+    ],
+    "summary": "Design a space settlement and write it up in a report of up to 50 pages; one of the longest-running student space contests.",
+    "url": "https://nss.org/nss-space-settlement-contest/",
+    "sources": [
+      {
+        "label": "Space Settlement Contest",
+        "url": "https://nss.org/nss-space-settlement-contest/",
+        "publisher": "National Space Society",
+        "year": "2026"
+      },
+      {
+        "label": "About the Contest",
+        "url": "https://nss.org/nss-space-settlement-contest/about-the-contest/",
+        "publisher": "National Space Society",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": []
+  },
+  {
+    "id": "seaperch-international-challenge-2027",
+    "title": "International SeaPerch Challenge 2027: Wild Card entry",
+    "org": "RoboNation",
+    "areas": [
+      "coding",
+      "science"
+    ],
+    "entry": "team",
+    "who": "School teams; teams from countries without a regional contest apply for Wild Card places",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "Finals 5 to 6 Jun 2027 at College Park, Maryland, USA",
+    "cost": "paid",
+    "cost_note": "Fee not stated on the pages read; see the team handbook",
+    "status": "open",
+    "deadline": "2027-02-01",
+    "deadline_label": "Wild Card applications close 1 Feb 2027 (no time given)",
+    "dates": [
+      "Wild Card invitations 10 Feb 2027",
+      "Registration 15 Jan to 7 Apr 2027 for invited teams"
+    ],
+    "summary": "Build an underwater robot from a kit and compete in pool missions; teams outside the US can apply for a Wild Card place at the final.",
+    "url": "https://seaperch.org/competition/",
+    "sources": [
+      {
+        "label": "International SeaPerch Challenge",
+        "url": "https://seaperch.org/competition/",
+        "publisher": "RoboNation",
+        "year": "2026"
+      },
+      {
+        "label": "2027 Challenge",
+        "url": "https://seaperch.org/programs/2027-challenge/",
+        "publisher": "RoboNation",
+        "year": "2026"
+      }
+    ],
+    "note": "In person, USA: the final needs travel to Maryland at your own cost",
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": []
+  },
+  {
+    "id": "sigma-xi-student-research-showcase",
+    "title": "Sigma Xi Student Research Showcase",
+    "org": "Sigma Xi, The Scientific Research Honor Society",
+    "areas": [
+      "research",
+      "science"
+    ],
+    "entry": "solo",
+    "who": "High school, undergraduate and graduate students; country rules not stated",
+    "gmin": 9,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online",
+    "cost": "paid",
+    "cost_note": "USD 35 for members, USD 50 for others, USD 30 each for groups of ten (2026)",
+    "status": "tba",
+    "next_round": "2027 dates not out on 8 Dec 2026; the 2026 showcase took registrations 12 Jan to 13 Mar and ran 12 to 26 Apr 2026, online",
+    "summary": "Present your own research online as a website and video, with feedback from working scientists, in a judged showcase.",
+    "url": "https://sigmaxi.org/meetings-events/student-research-showcase",
+    "sources": [
+      {
+        "label": "Student Research Showcase",
+        "url": "https://sigmaxi.org/meetings-events/student-research-showcase",
+        "publisher": "Sigma Xi",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "future-problem-solving-india-open-affiliate",
+    "title": "Future Problem Solving Program International 2026-27: India (Open Affiliate)",
+    "org": "Future Problem Solving Program International",
+    "areas": [
+      "essay",
+      "research"
+    ],
+    "entry": "qualifier",
+    "india_route": {
+      "name": "FPS Open Affiliate (for countries without an affiliate)",
+      "url": "https://fpspi.org/open-affiliate/"
+    },
+    "who": "School students and teams; India enters through the Open Affiliate programme",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "hybrid",
+    "where": "Online rounds; World Finals 9 to 13 Jun 2027 at Indiana University, Bloomington, USA",
+    "cost": "paid",
+    "cost_note": "Fee not stated for India",
+    "status": "open",
+    "dates": [
+      "Registration open for 2026-27",
+      "World Finals 9 to 13 Jun 2027"
+    ],
+    "summary": "Teams and individuals analyse a future scene and write solutions using a six-step process; Open Affiliate winners qualify for the World Finals.",
+    "url": "https://fpspi.org/",
+    "sources": [
+      {
+        "label": "FPSPI",
+        "url": "https://fpspi.org/",
+        "publisher": "Future Problem Solving Program International",
+        "year": "2026"
+      },
+      {
+        "label": "International Conference",
+        "url": "https://fpspi.org/international-conference/",
+        "publisher": "Future Problem Solving Program International",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": []
+  },
+  {
+    "id": "odyssey-of-the-mind-india",
+    "title": "Odyssey of the Mind 2027: India route",
+    "org": "Odyssey of the Mind; India has an international association",
+    "areas": [
+      "science",
+      "arts"
+    ],
+    "entry": "qualifier",
+    "india_route": {
+      "name": "Odyssey of the Mind India",
+      "url": "https://www.ootmindia.com/"
+    },
+    "who": "School teams; how teams from India qualify is not stated on the international site",
+    "gmin": 3,
+    "gmax": 12,
+    "format": "in-person",
+    "where": "Indian rounds; World Finals 26 to 29 May 2027 at Michigan State University, USA",
+    "cost": "paid",
+    "cost_note": "Fee not stated",
+    "status": "tba",
+    "next_round": "Indian qualification dates not published on 8 Dec 2026; contact Odyssey of the Mind India",
+    "summary": "A creative problem-solving competition in which teams build and perform their solutions; India is listed among the international associations.",
+    "url": "https://odysseyofthemind.com/",
+    "sources": [
+      {
+        "label": "Odyssey of the Mind",
+        "url": "https://odysseyofthemind.com/",
+        "publisher": "Creative Competitions Inc.",
+        "year": "2026"
+      },
+      {
+        "label": "International associations",
+        "url": "https://odysseyofthemind.com/local-contacts/",
+        "publisher": "Creative Competitions Inc.",
+        "year": "2026"
+      },
+      {
+        "label": "World Finals 2027",
+        "url": "https://omworldfinals.com/",
+        "publisher": "Creative Competitions Inc.",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08",
+    "key_dates": [],
+    "dates": []
+  },
+  {
+    "id": "global-social-leaders-2026-27",
+    "title": "Global Social Leaders (GSL) Global Goals Competition 2026-27",
+    "org": "Future Foundations",
+    "areas": [
+      "environment",
+      "business"
+    ],
+    "entry": "school",
+    "who": "Ages 11 to 18 in teams of three to seven; only GSL member schools may enter",
+    "gmin": 6,
+    "gmax": 12,
+    "format": "online",
+    "where": "Online; finalists at the GSL Festival in June 2027",
+    "cost": "paid",
+    "cost_note": "School membership (GBP 2,500 in 2024-25); no separate entry fee stated",
+    "status": "open",
+    "deadline": "2027-05-06",
+    "deadline_label": "Final project report due 6 May 2027 (no time given)",
+    "key_dates": [
+      {
+        "date": "2027-02-16",
+        "label": "project feedback submission"
+      }
+    ],
+    "dates": [
+      "GSL Festival and winners 10 to 11 Jun 2027"
+    ],
+    "summary": "Teams run a social action project linked to the UN Global Goals and report on it; schools join as GSL members.",
+    "url": "https://www.globalsocialleaders.com/ggcompetition/",
+    "sources": [
+      {
+        "label": "Global Goals Competition",
+        "url": "https://www.globalsocialleaders.com/ggcompetition/",
+        "publisher": "Future Foundations",
+        "year": "2026"
+      },
+      {
+        "label": "Membership fees",
+        "url": "https://www.globalsocialleaders.com/membershipfees/",
+        "publisher": "Future Foundations",
+        "year": "2026"
+      }
+    ],
+    "type": "competition",
+    "checked": "2026-12-08"
   }
 ]

@@ -131,6 +131,43 @@ Read on the organiser's own page:
 
 Not confirmed on an organiser page (search results or third-party listings only): Oxford Essay Prize by OCAR (no official page found; listings say OCAR is independent of the University of Oxford, free registration to 20 Dec 2026, essays 3 Jan 2027), YRIS Essay Prize (the YRIS site shows no 2027 contest; a listing gives 31 Jan 2027 and names a paid partner), Harvard International Review Academic Writing Contest (official page needs JavaScript; search shows 2 Jan 2027 article deadline, Defense Day 5 Feb 2027, and a US-only eligibility line that needs checking), Harvard Crimson Global Essay Competition (official page not found; listings give early bird 15 Dec 2026 and regular 10 Feb 2027), World of 8 Billion (page blocks automated readers; listings give 3 Mar 2027), Berkeley Economic Review (2027 not announced; 2026 closed 14 Mar), iGEM (site returns no text), Wharton Investment Competition and Samsung Solve for Tomorrow (pages not found at the expected addresses).
 
+## Grade-B rows checked on 8 Dec 2026 (PRD 1 Phase 3 and add-on G1)
+
+Added (35), each from the organiser's own page: IYPT India route (member organisation Bombay Scottish School, Mahim), Australian Mathematics Competition, PUMaC (closed; in person USA), Stanford Math Tournament Online, ISSDC Global Qualifier (1 Feb 2027), Zero Robotics (register by 16 Dec 2026), IASC asteroid search campaigns, The Concord Review, Foyle Young Poets, Bennington Young Writers Awards, Patricia Grodd Poetry Prize (closes 16 Dec 2026 IST), Queen's Commonwealth Writing Competition, LSESU Economics essay, Julia Wood and Mary Renault prizes, the four Trinity College Cambridge essay prizes, JASNA, River of Words, IOL via the Panini Linguistics Olympiad, IEO via the national qualifiers, HMMT February (closed; in person USA), MCM/ICM, JAGDA poster award, ConnectHER, TISDC, FAO World Food Day poster, NSS Space Settlement Contest, SeaPerch Wild Card, Sigma Xi showcase, Future Problem Solving (Open Affiliate), Odyssey of the Mind India route, Global Social Leaders.
+
+Left out, with the reason:
+
+| Row | Reason |
+|---|---|
+| IYNT | 2027 host and dates not published; the regulations PDF could not be read |
+| NASA Human Exploration Rover Challenge | No programme page found on nasa.gov |
+| International Brain Bee (India) | The IBB country list points to an unrelated site for India; no Indian dates |
+| International Neuroscience Olympiad | No official organiser page identified |
+| AMC 10 and 12 | maa.org blocks automated readers; no Indian centre confirmed |
+| World Mathematics Team Championship | Site unreachable |
+| International Research Olympiad | Site returns no readable text |
+| FIRST Robotics Competition India, VEX V5 and VEX AI India, RoboCupJunior India | Indian organiser sites unreachable or no India events found |
+| Microsoft Imagine Cup Junior | No junior division; the main Imagine Cup is for adults |
+| STEM Racing India | No Indian organiser named on stemracing.com |
+| Marshall Society, Cambridge Re:think | Domains do not resolve |
+| Georgetown Journal, Princeton Legal Journal, Columbia Undergraduate Law Review, Columbia Political Review | No 2026-27 contest open on the official page |
+| New York Times contests (four) | nytimes.com cannot be read by this tool; four rows dropped, as agreed |
+| UPU letter-writing (India Post) | India Post's notice PDF could not be read; the route is not confirmed |
+| Pulitzer Center Fighting Words, PLURAL+, FAI Young Artists, Oxford Said Climate Tech Challenge, World of 8 Billion | Sites block automated readers |
+| One Teen Story | Contest page returns 404 |
+| Think Essay Prize, Lumiere Scholars Essay Award, International Youth Environmental Contest, Global Youth Entrepreneurship Challenge | No official organiser page found (gyec.org belongs to a different organisation) |
+| Harvard Model Congress Asia | hmcasia.org home page carries no dates in its text |
+| Poster for Tomorrow | TLS certificate error |
+| Red Dot Junior Award | For apprentices, students and young professionals; school-student eligibility not stated |
+| Doodle for Google India | No 2026-27 India edition announced |
+| NASA youth art contest | None found on nasa.gov |
+| Hult Prize Future Leaders | No school-level track on hultprize.org |
+| Biomimicry Youth Design Challenge | 2026-27 not announced |
+| MATE ROV, International Biology Bowl, TOPSS (APA) | Pages 404, DNS failure or empty |
+| Destination Imagination, SAGE Global | No Indian affiliate or participating country |
+| WSDC | Indian Schools Debating Society named but no site or trial dates published |
+| Harvard Crimson Global Essay Competition, HIR Academic Writing Contest, iGEM, OCAR, YRIS | As listed above |
+
 ## Not yet rechecked
 
 Upcoming dates from March to August 2027, the rolling entry, the remaining competition rows and the other university dates: Phase 4 of the PRD.
