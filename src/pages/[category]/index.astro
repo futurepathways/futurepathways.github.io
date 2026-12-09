@@ -35,6 +35,9 @@ const intro: Record<CategoryKey, string> = {
       <p class="kicker"><Icon name={key} size={22} /> Category</p>
       <h1>{cat.name}</h1>
       <p class="page-hero-lead">{intro[key]}</p>
+      <a class="section-rss" href={`${cat.path}rss.xml`} title="Get new posts in this section in your feed reader">
+        <Icon name="rss" size={16} /> Follow {cat.shortName} by RSS
+      </a>
     </div>
   </section>
   {
@@ -66,3 +69,25 @@ const intro: Record<CategoryKey, string> = {
   </div>
 </Base>
 
+<style>
+  .section-rss {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.9rem;
+    padding: 0.35rem 0.8rem;
+    border-radius: 999px;
+    border: 1px solid rgb(240 163 94 / 0.5);
+    color: #f0a35e;
+    font-size: 0.88rem;
+    text-decoration: none;
+  }
+  .section-rss:hover {
+    background: rgb(240 163 94 / 0.12);
+    border-color: #f0a35e;
+  }
+  :global([data-theme='light']) .section-rss {
+    color: #b45309;
+    border-color: rgb(180 83 9 / 0.5);
+  }
+</style>
