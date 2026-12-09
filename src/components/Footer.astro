@@ -34,6 +34,7 @@ const year = new Date().getFullYear();
         <li><a href="/search/">Search</a></li>
         <li><a href="/about/">About</a></li>
         <li><a href={site.contactUrl}>Contact Madan</a></li>
+        <li><a class="footer-rss footer-ig" href="https://www.instagram.com/pcmadankumar/" target="_blank" rel="noopener" title="@pcmadankumar on Instagram"><Icon name="instagram" size={15} /> Follow on Instagram</a></li>
         <li><a class="footer-rss" href="/rss.xml" title="Get new guides in your feed reader"><Icon name="rss" size={15} /> RSS feed</a></li>
       </ul>
     </nav>
@@ -184,6 +185,9 @@ const year = new Date().getFullYear();
   }
   .footer-rss :global(svg) {
     color: #f0a35e;
+  }
+  .footer-ig :global(svg) {
+    color: #f06a9a;
   }
   .footer-bottom {
     display: flex;

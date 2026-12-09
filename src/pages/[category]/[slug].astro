@@ -438,6 +438,7 @@ if (faq.length) {
           >
             Share on WhatsApp
           </a>
+          <button type="button" class="btn btn--outline" data-ig-share title="Share on Instagram (DM or Story)">Share on Instagram</button>
         </div>
 
         {
@@ -506,6 +507,26 @@ if (faq.length) {
     } catch {
       prompt('Copy this link:', location.href);
     }
+  });
+
+  // Instagram (FPC-233): no web share link exists, so a phone gets its own share menu
+  // (Instagram DM or Story is one choice) and a computer gets the link copied to paste.
+  const ig = document.querySelector<HTMLButtonElement>('[data-ig-share]');
+  ig?.addEventListener('click', async () => {
+    const link = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')?.href ?? location.href;
+    const title = document.querySelector('h1')?.textContent?.trim() ?? document.title;
+    if (matchMedia('(pointer: coarse)').matches && navigator.share) {
+      navigator.share({ title, text: title, url: link }).catch(() => {});
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(link);
+      ig.textContent = 'Link copied. Paste it in Instagram';
+    } catch {
+      prompt('Copy this link, then paste it in Instagram:', link);
+      return;
+    }
+    setTimeout(() => (ig.textContent = 'Share on Instagram'), 3500);
   });
 </script>
 
