@@ -1,0 +1,416 @@
+---
+// Entrance Exams and Admissions 2027 finder (11 Dec 2026, FPC-234): every Class 12 entrance exam and university
+// admission cycle on the site, from src/data/entrance-exams-2027.json. Dates marked "Not confirmed yet" are what the
+// organiser calls tentative, or what is not yet on the organiser's own page; they stay off the Deadlines page.
+import { formatDateString } from '../lib/deadlines';
+import { entranceRows, statusLabel, streamLabel } from '../lib/entranceExams';
+
+const rank = { open: 0, closed: 1, upcoming: 2, tba: 3, check: 4 } as const;
+const firstFuture = (r: (typeof entranceRows)[number], today: string) => r.dates.find((d) => d.date >= today)?.date ?? '9999';
+const today = new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
+const rows = [...entranceRows].sort(
+  (a, b) => rank[a.status] - rank[b.status] || firstFuture(a, today).localeCompare(firstFuture(b, today)) || a.name.localeCompare(b.name),
+);
+const streams = Object.entries(streamLabel).filter(([k]) => rows.some((r) => r.stream === k));
+const refs = rows
+  .flatMap((r) => r.sources.map((s) => ({ ...s, title: r.name })))
+  .sort((a, b) => a.title.localeCompare(b.title));
+---
+
+<section class="ee" data-ee aria-labelledby="ee-heading">
+  <h2 id="ee-heading">The table: exams and admissions for 2027 entry</h2>
+  <p class="ee-lead">
+    <strong>{rows.length} exams and admission rounds</strong>, open ones first. Every link opens the official page. Dates
+    marked <span class="ee-tent">Not confirmed yet</span> are what the organiser calls tentative, or are not on its own
+    page yet; they are not on the Deadlines page.
+  </p>
+
+  <form class="ee-filters js-only" data-ee-form aria-label="Filter entrance exams and admissions">
+    <label class="ee-search">
+      <span>Search</span>
+      <input type="search" name="q" placeholder="Exam, university or course, for example JEE, law, B.Des" autocomplete="off" />
+    </label>
+    <label>
+      <span>Field</span>
+      <select name="stream">
+        <option value="">Every field</option>
+        {streams.map(([k, v]) => <option value={k}>{v}</option>)}
+      </select>
+    </label>
+    <label class="ee-check">
+      <input type="checkbox" name="open" value="1" />
+      <span>Applications open now</span>
+    </label>
+    <button type="button" class="btn btn--outline btn--small" data-ee-clear>Clear</button>
+  </form>
+  <p class="ee-count" data-ee-count aria-live="polite"></p>
+
+  <div class="ee-table-wrap">
+    <table class="ee-table">
+      <thead>
+        <tr>
+          <th scope="col">Exam or admission</th>
+          <th scope="col">Leads to</th>
+          <th scope="col">Key dates (India time)</th>
+          <th scope="col">Not out yet, and how to apply</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          rows.map((r) => (
+            <tr
+              data-row
+              id={`ee-${r.id}`}
+              data-text={`${r.name} ${r.org} ${r.for} ${r.summary} ${streamLabel[r.stream]}`.toLowerCase()}
+              data-stream={r.stream}
+              data-status={r.status}
+            >
+              <th scope="row" data-label="Exam or admission">
+                <a href={r.url} target="_blank" rel="noopener">
+                  {r.name} <span class="ee-ext" aria-label="(official site, opens in a new tab)">↗</span>
+                </a>
+                <span class="ee-sub">{r.org}</span>
+                <span class={`ee-status ee-status--${r.status}`}>{statusLabel[r.status]}</span>
+                <span class="ee-summary">{r.summary}</span>
+                {r.post && (
+                  <a class="ee-guide" href={r.post}>
+                    Read my full guide
+                  </a>
+                )}
+              </th>
+              <td data-label="Leads to">
+                <span class="ee-field">{streamLabel[r.stream]}</span>
+                <span class="ee-line">{r.for}</span>
+              </td>
+              <td data-label="Key dates (India time)">
+                {r.dates.length === 0 && <span class="ee-sub">No 2027 dates published yet</span>}
+                <ul class="ee-dates">
+                  {r.dates.map((d) => (
+                    <li data-date={d.date} class={d.tentative ? 'is-tentative' : undefined}>
+                      <strong>{formatDateString(d.date)}</strong> {d.label}
+                      {d.tentative && <span class="ee-tent">Not confirmed yet</span>}
+                      {d.note && <span class="ee-sub">{d.note}</span>}
+                    </li>
+                  ))}
+                </ul>
+              </td>
+              <td data-label="Not out yet, and how to apply">
+                {r.not_yet.map((t) => (
+                  <span class="ee-line ee-notyet">{t}</span>
+                ))}
+                <span class="ee-line">{r.how}</span>
+                {r.note && <span class="ee-sub">{r.note}</span>}
+                <span class="ee-checked">Checked {formatDateString(r.checked)}</span>
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+  <p class="ee-empty" data-ee-empty hidden>Nothing matches. Try clearing a filter.</p>
+  <p class="ee-note">
+    Every row shows the day it was checked on the organiser's official page. Dates that have gone by are greyed out.
+    Organisers do change dates, so always confirm on the official page before you plan or pay.
+  </p>
+
+  <section class="ee-refs" aria-labelledby="ee-refs-heading">
+    <h2 id="ee-refs-heading">References</h2>
+    <p class="ee-note">Official pages read for this table.</p>
+    <ol>
+      {
+        refs.map((s) => (
+          <li>
+            {s.publisher}. ({s.year}). {s.label} [{s.title}].{' '}
+            <a href={s.url} target="_blank" rel="noopener">
+              {s.url}
+            </a>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+</section>
+
+<script>
+  function istToday(): string {
+    return new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
+  }
+  document.querySelectorAll<HTMLElement>('[data-ee]').forEach((root) => {
+    const form = root.querySelector<HTMLFormElement>('[data-ee-form]')!;
+    const rows = Array.from(root.querySelectorAll<HTMLTableRowElement>('[data-row]'));
+    const count = root.querySelector<HTMLElement>('[data-ee-count]')!;
+    const empty = root.querySelector<HTMLElement>('[data-ee-empty]')!;
+    const today = istToday();
+    // Grey out dates that have passed since the page was built.
+    root.querySelectorAll<HTMLElement>('[data-date]').forEach((li) => {
+      if ((li.dataset.date || '') < today) li.classList.add('is-past');
+    });
+    const params = new URLSearchParams(location.search);
+    for (const el of Array.from(form.elements) as HTMLInputElement[]) {
+      const v = params.get(el.name);
+      if (v === null) continue;
+      if (el.type === 'checkbox') el.checked = v === el.value;
+      else el.value = v;
+    }
+    function apply() {
+      const f = new FormData(form);
+      const q = String(f.get('q') || '').trim().toLowerCase();
+      const stream = String(f.get('stream') || '');
+      const open = f.get('open') === '1';
+      let shown = 0;
+      for (const r of rows) {
+        const d = r.dataset;
+        const ok =
+          (!q || q.split(/\s+/).every((w) => (d.text || '').includes(w))) &&
+          (!stream || d.stream === stream) &&
+          (!open || d.status === 'open');
+        r.hidden = !ok;
+        if (ok) shown++;
+      }
+      count.textContent = shown === rows.length ? `Showing all ${rows.length}` : `${shown} of ${rows.length} match`;
+      empty.hidden = shown > 0;
+      const out = new URLSearchParams();
+      f.forEach((v, k) => v && out.set(k, String(v)));
+      const qs = out.toString();
+      history.replaceState(null, '', qs ? `?${qs}` : location.pathname + location.hash);
+    }
+    form.addEventListener('input', apply);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    root.querySelector('[data-ee-clear]')!.addEventListener('click', () => {
+      form.reset();
+      apply();
+    });
+    apply();
+  });
+</script>
+
+<style>
+  .ee {
+    margin: 2rem 0 2.4rem;
+  }
+  .ee h2 {
+    margin: 0 0 0.3rem;
+  }
+  .ee-lead {
+    margin: 0 0 1rem;
+    color: var(--text-muted);
+  }
+  .ee-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 0.8rem;
+    align-items: flex-end;
+    margin-bottom: 0.5rem;
+  }
+  .ee-filters label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    font-weight: 600;
+    font-size: 0.85rem;
+  }
+  .ee-filters label > span {
+    color: var(--text-muted);
+  }
+  .ee-filters select,
+  .ee-filters input[type='search'] {
+    font: inherit;
+    font-weight: 400;
+    font-size: 0.95rem;
+    min-height: 40px;
+    padding: 0.3rem 0.6rem;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    color: var(--text);
+  }
+  .ee-search {
+    flex: 1 1 100%;
+  }
+  .ee-search input {
+    width: 100%;
+    font-size: 1.05rem;
+    min-height: 46px;
+  }
+  .ee-filters .ee-check {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 40px;
+  }
+  .ee-check input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--blue);
+  }
+  .ee-count {
+    margin: 0.3rem 0 0.6rem;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+  }
+  .ee-table-wrap {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .ee-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .ee-table thead th {
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    background: var(--bg-soft);
+    padding: 0.6rem 0.7rem;
+  }
+  .ee-table td,
+  .ee-table tbody th {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.7rem 0.7rem;
+    border-top: 1px solid var(--border);
+    font-weight: 400;
+  }
+  .ee-table tbody th {
+    width: 27%;
+  }
+  .ee-table td:nth-child(3) {
+    width: 34%;
+  }
+  .ee-table tbody th > a:first-child {
+    font-weight: 700;
+  }
+  .ee-sub,
+  .ee-summary,
+  .ee-line,
+  .ee-guide,
+  .ee-checked,
+  .ee-field {
+    display: block;
+  }
+  .ee-sub {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    margin-top: 0.2rem;
+  }
+  .ee-summary {
+    margin-top: 0.35rem;
+  }
+  .ee-line {
+    margin-top: 0.3rem;
+  }
+  .ee-field {
+    font-weight: 600;
+  }
+  .ee-notyet {
+    color: var(--text-muted);
+  }
+  .ee-guide {
+    margin-top: 0.4rem;
+    font-weight: 600;
+  }
+  .ee-checked {
+    margin-top: 0.35rem;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+  .ee-ext {
+    font-size: 0.8em;
+  }
+  .ee-dates {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .ee-dates li {
+    margin: 0 0 0.45rem;
+  }
+  .ee-dates li.is-past {
+    opacity: 0.55;
+  }
+  .ee-tent {
+    display: inline-block;
+    margin-left: 0.3rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0 0.45rem;
+    border-radius: 999px;
+    border: 1px dashed currentColor;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+  .ee-status {
+    display: inline-block;
+    margin-top: 0.35rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    padding: 0.1rem 0.5rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+  }
+  .ee-status--open {
+    color: var(--green, #1a7f37);
+    border-color: currentColor;
+  }
+  .ee-status--upcoming {
+    color: var(--blue);
+    border-color: currentColor;
+  }
+  .ee-empty,
+  .ee-note {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin: 0.8rem 0 0;
+  }
+  .ee-refs {
+    margin-top: 2rem;
+  }
+  .ee-refs ol {
+    font-size: 0.88rem;
+    padding-left: 1.2rem;
+  }
+  .ee-refs li {
+    margin: 0.35rem 0;
+    overflow-wrap: anywhere;
+  }
+  @media (max-width: 800px) {
+    .ee-table thead {
+      display: none;
+    }
+    .ee-table tr {
+      display: block;
+      border-top: 1px solid var(--border);
+      padding: 0.4rem 0;
+    }
+    .ee-table tr:first-child {
+      border-top: 0;
+    }
+    .ee-table td,
+    .ee-table tbody th,
+    .ee-table td:nth-child(3) {
+      display: block;
+      width: auto;
+      border-top: 0;
+      padding: 0.45rem 0.8rem;
+    }
+    .ee-table td::before {
+      content: attr(data-label);
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.15rem;
+    }
+  }
+</style>

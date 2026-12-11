@@ -1,0 +1,508 @@
+[
+  {
+    "id": "jee-main-2027",
+    "name": "JEE Main 2027",
+    "org": "National Testing Agency (NTA)",
+    "stream": "engineering",
+    "for": "B.E./B.Tech at NITs, IIITs and many state and private colleges; B.Arch and B.Planning (Paper 2). The route to JEE Advanced and the IITs",
+    "dates": [
+      { "date": "2026-12-30", "label": "Session 1, exam city announced", "url": "https://nta.ac.in/Download/Notice/Notice_20261024220013.pdf" },
+      { "date": "2027-01-05", "label": "Session 2, application form opens (to 3 February, 11:50 PM)", "note": "Late fee 4 to 7 February; correction window 8 to 10 February. NTA will also announce these in a public notice", "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf" },
+      { "date": "2027-01-13", "label": "Session 1, admit card", "url": "https://nta.ac.in/Download/Notice/Notice_20261024220013.pdf" },
+      { "date": "2027-01-20", "label": "Session 1 exam (20 to 24 and 28 January)", "note": "Shifts 9 AM to 12 noon and 3 to 6 PM", "url": "https://nta.ac.in/Download/Notice/Notice_20261024220013.pdf", "elsewhere": true },
+      { "date": "2027-02-03", "label": "Session 2, last date to apply (11:50 PM)", "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf", "elsewhere": true },
+      { "date": "2027-03-12", "label": "Session 2, exam city announced", "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf" },
+      { "date": "2027-03-25", "label": "Session 2, admit card", "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf" },
+      { "date": "2027-04-02", "label": "Session 2 exam (2 to 7 April)", "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf", "elsewhere": true }
+    ],
+    "not_yet": ["Answer keys and results: \"will be displayed on the NTA website\""],
+    "status": "upcoming",
+    "how": "Session 1 forms closed on 26 November (with late fee). Session 2 is a separate form on jeemain.nta.nic.in from 5 January. Your better score of the two counts",
+    "summary": "India's main engineering entrance, run twice a year. Session 1 is in January; Session 2 in April is a second chance for everyone, including those who missed Session 1.",
+    "url": "https://jeemain.nta.nic.in/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "JEE (Main) 2027 Session 1 public notice, 24 October 2026", "url": "https://nta.ac.in/Download/Notice/Notice_20261024220013.pdf", "publisher": "National Testing Agency", "year": "2026" },
+      { "label": "JEE (Main) 2027 Information Bulletin (Important Dates)", "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf", "publisher": "National Testing Agency", "year": "2026" }
+    ]
+  },
+  {
+    "id": "jee-advanced-2027",
+    "name": "JEE Advanced 2027",
+    "org": "IIT Delhi, for the IITs",
+    "stream": "engineering",
+    "for": "B.Tech, BS and dual degrees at the 23 IITs, and some IISc and IISER seats",
+    "dates": [
+      { "date": "2027-05-23", "label": "Exam (Sunday)", "elsewhere": true }
+    ],
+    "not_yet": ["Registration dates: not announced (they follow the JEE Main Session 2 results)"],
+    "status": "tba",
+    "how": "Only the top 2,50,000 in JEE Main 2027 Paper 1 can register, on jeeadv.ac.in. Born on or after 1 October 2002 (five years' relaxation for SC, ST and PwD); at most two attempts in consecutive years",
+    "summary": "The second exam for the IITs. You qualify for it through JEE Main, so a Class 12 student sits JEE Main first.",
+    "url": "https://jeeadv.ac.in/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "JEE (Advanced) 2027 home page and eligibility", "url": "https://jeeadv.ac.in/eligibility.html", "publisher": "IIT Delhi", "year": "2026" }
+    ]
+  },
+  {
+    "id": "viteee-2027",
+    "name": "VITEEE 2027",
+    "org": "Vellore Institute of Technology",
+    "stream": "engineering",
+    "for": "B.Tech at VIT Vellore, Chennai, AP and Bhopal",
+    "dates": [
+      { "date": "2027-03-31", "label": "Last date to apply" },
+      { "date": "2027-04-25", "label": "Admit card (25 to 30 April)", "tentative": true },
+      { "date": "2027-04-27", "label": "Exam, computer-based (27 April to 2 May)", "tentative": true }
+    ],
+    "not_yet": ["Result and counselling: second week of May 2027 (VIT calls this tentative)"],
+    "status": "open",
+    "how": "Apply on viteee.vit.ac.in; forms opened on 20 October 2026. Fee ₹1,450",
+    "summary": "VIT's own entrance test. Your rank sets your campus, branch and fee category.",
+    "url": "https://viteee.vit.ac.in/",
+    "post": "/universities/vit-vellore/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "VITEEE 2027 Important Dates", "url": "https://viteee.vit.ac.in/", "publisher": "Vellore Institute of Technology", "year": "2026" }
+    ]
+  },
+  {
+    "id": "srmjeee-2027",
+    "name": "SRMJEEE (UG) 2027",
+    "org": "SRM Institute of Science and Technology",
+    "stream": "engineering",
+    "for": "B.Tech at SRM Kattankulathur and its other campuses",
+    "dates": [
+      { "date": "2027-04-02", "label": "Phase 1, last date to apply", "tentative": true },
+      { "date": "2027-04-17", "label": "Phase 1 exam (17 and 18 April)", "tentative": true },
+      { "date": "2027-06-04", "label": "Phase 2, last date to apply", "tentative": true },
+      { "date": "2027-06-19", "label": "Phase 2 exam (19 and 20 June)", "tentative": true }
+    ],
+    "not_yet": [],
+    "status": "open",
+    "how": "Each phase needs its own application on applications.srmist.edu.in",
+    "summary": "SRM's own entrance test, in two phases this year.",
+    "url": "https://www.srmist.edu.in/srmjeee/",
+    "post": "/universities/srm-kattankulathur/",
+    "note": "srmist.edu.in blocks automated readers, so these dates could not be re-read on 11 December; open the SRMJEEE page to confirm.",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "SRMJEEE (UG) 2027", "url": "https://www.srmist.edu.in/srmjeee/", "publisher": "SRM Institute of Science and Technology", "year": "2026" }
+    ]
+  },
+  {
+    "id": "keam-2027",
+    "name": "KEAM 2027",
+    "org": "Commissioner for Entrance Examinations (CEE), Kerala",
+    "stream": "engineering",
+    "for": "Engineering, architecture, pharmacy and medical-allied courses in Kerala",
+    "dates": [
+      { "date": "2026-12-03", "label": "Notice to collect reservation, fee-concession and NRI-quota certificates now", "url": "https://cee.kerala.gov.in/KEAM/Noti_eng.pdf" },
+      { "date": "2027-04-21", "label": "Exam (reported as 21 to 26 April, 2 to 5 PM)", "note": "In news reports; not yet on CEE Kerala's site", "tentative": true }
+    ],
+    "not_yet": ["Registration: \"Applications for KEAM 2027 will be invited soon\""],
+    "status": "upcoming",
+    "how": "Apply on cee.kerala.gov.in once registration opens. Start collecting certificates (nativity, community, income, NRI sponsor papers) now",
+    "summary": "Kerala's common entrance test. CEE has asked candidates to arrange their certificates before the form opens.",
+    "url": "https://cee.kerala.gov.in/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "KEAM 2027, collecting certificates in advance (CEE/780/2026-TA1, 3 December 2026)", "url": "https://cee.kerala.gov.in/KEAM/Noti_eng.pdf", "publisher": "Commissioner for Entrance Examinations, Kerala", "year": "2026" }
+    ]
+  },
+  {
+    "id": "mht-cet-2027",
+    "name": "MHT CET 2027",
+    "org": "State CET Cell, Maharashtra",
+    "stream": "engineering",
+    "for": "Engineering (PCM group) and pharmacy and agriculture (PCB group) in Maharashtra",
+    "dates": [
+      { "date": "2027-04-08", "label": "PCB group, attempt 1 (8 to 13 April)", "tentative": true },
+      { "date": "2027-04-16", "label": "PCM group, attempt 1 (16 to 26 April)", "tentative": true },
+      { "date": "2027-05-06", "label": "PCB group, attempt 2 (6 to 8 May)", "tentative": true },
+      { "date": "2027-05-10", "label": "PCM group, attempt 2 (10 to 15 May)", "tentative": true }
+    ],
+    "not_yet": ["Registration, admit card and result: not announced"],
+    "status": "upcoming",
+    "how": "Watch cetcell.mahacet.org for registration. The first attempt is compulsory, the second optional; the higher percentile counts",
+    "summary": "Two attempts this year. The CET Cell's note of 16 November calls the schedule probable. The same note lists 5-year LLB (28 to 29 March), B.Design (18 April) and BBA/BCA/BMS (28 to 30 April) CETs.",
+    "url": "https://cetcell.mahacet.org/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "Press note on the 2027 CET dates, 16 November 2026 (Marathi)", "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf", "publisher": "State Common Entrance Test Cell, Maharashtra", "year": "2026" }
+    ]
+  },
+  {
+    "id": "mit-wpu-2027",
+    "name": "MIT-WPU CET 2027",
+    "org": "MIT World Peace University, Pune",
+    "stream": "engineering",
+    "for": "B.Tech, B.Arch, B.Pharm, design and other UG programmes at MIT-WPU",
+    "dates": [
+      { "date": "2026-12-14", "label": "CET (UG) form closes", "url": "https://mitwpu.edu.in/mit-wpu-cet-2027" },
+      { "date": "2027-04-15", "label": "Last application date for B.Tech, B.Arch, B.Pharm and Pharm.D", "url": "https://mitwpu.edu.in/important-dates" }
+    ],
+    "not_yet": [],
+    "status": "open",
+    "how": "Apply on mitwpu.edu.in. The 14 December date is for the university's own CET; programmes that take JEE or other scores stay open to 15 April",
+    "summary": "A private university in Pune with its own entrance test. The CET form closes on 14 December.",
+    "url": "https://mitwpu.edu.in/mit-wpu-cet-2027",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "MIT-WPU CET 2027", "url": "https://mitwpu.edu.in/mit-wpu-cet-2027", "publisher": "MIT World Peace University", "year": "2026" },
+      { "label": "Important dates", "url": "https://mitwpu.edu.in/important-dates", "publisher": "MIT World Peace University", "year": "2026" }
+    ]
+  },
+  {
+    "id": "clat-2027",
+    "name": "CLAT 2027 (UG)",
+    "org": "Consortium of National Law Universities",
+    "stream": "law",
+    "for": "Five-year integrated law degrees (BA LLB and others) at the National Law Universities, except NLU Delhi",
+    "dates": [
+      { "date": "2026-12-06", "label": "Exam held (offline, 2 to 4 PM)", "url": "https://consortiumofnlus.ac.in/clat-2027/notifications/Press_Release_CLAT_2027.pdf" },
+      { "date": "2026-12-09", "label": "Provisional answer key; objections until 10 AM on 11 December", "url": "https://consortiumofnlus.ac.in/clat-2027/" }
+    ],
+    "not_yet": ["Final answer key, result and counselling: not announced yet"],
+    "status": "closed",
+    "how": "Applications have closed. Watch consortiumofnlus.ac.in for the result and register for counselling there",
+    "summary": "The common law entrance for the NLUs. The exam is over; the result and counselling come next.",
+    "url": "https://consortiumofnlus.ac.in/clat-2027/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "CLAT 2027 press release, 22 July 2026", "url": "https://consortiumofnlus.ac.in/clat-2027/notifications/Press_Release_CLAT_2027.pdf", "publisher": "Consortium of National Law Universities", "year": "2026" },
+      { "label": "CLAT 2027 notifications (provisional answer key notice, 6 December 2026)", "url": "https://consortiumofnlus.ac.in/clat-2027/", "publisher": "Consortium of National Law Universities", "year": "2026" }
+    ]
+  },
+  {
+    "id": "ailet-2027",
+    "name": "AILET 2027",
+    "org": "National Law University Delhi",
+    "stream": "law",
+    "for": "BA LLB (Hons.) at NLU Delhi (110 seats plus 10 for foreign nationals)",
+    "dates": [
+      { "date": "2026-12-13", "label": "Exam (offline, OMR sheet, 2 to 4 PM)", "note": "Report by 1:30 PM; no entry after 2:15 PM. 0.25 marks deducted for a wrong answer", "url": "https://nationallawuniversitydelhi.in/notification/AILET_2027_Admit_Card_Notification.pdf" },
+      { "date": "2027-04-30", "label": "Foreign national and OCI/PIO applicants, last date", "url": "https://nationallawuniversitydelhi.in/notification/Admision%20Notice_AILET%202027.pdf" }
+    ],
+    "not_yet": ["Answer key and result: not announced yet"],
+    "status": "closed",
+    "how": "Applications closed on 13 November. Admit cards are on the AILET portal until 1:30 PM on exam day",
+    "summary": "NLU Delhi's own law entrance; it does not take CLAT scores.",
+    "url": "https://nationallawuniversitydelhi.in/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "AILET 2027 admit card notification, 23 November 2026", "url": "https://nationallawuniversitydelhi.in/notification/AILET_2027_Admit_Card_Notification.pdf", "publisher": "National Law University Delhi", "year": "2026" },
+      { "label": "Admission Notice, AILET 2027", "url": "https://nationallawuniversitydelhi.in/notification/Admision%20Notice_AILET%202027.pdf", "publisher": "National Law University Delhi", "year": "2026" }
+    ]
+  },
+  {
+    "id": "slat-2027",
+    "name": "SLAT 2027",
+    "org": "Symbiosis International (Deemed University)",
+    "stream": "law",
+    "for": "Five-year law programmes at the Symbiosis Law Schools (Pune, Noida, Hyderabad, Nagpur)",
+    "dates": [
+      { "date": "2026-12-11", "label": "SLAT 01, admit card (after 3 PM)" },
+      { "date": "2026-12-18", "label": "SLAT 02, admit card" },
+      { "date": "2026-12-19", "label": "SLAT 01 test (computer-based)" },
+      { "date": "2026-12-26", "label": "SLAT 02 test (computer-based)" },
+      { "date": "2027-01-12", "label": "Result" }
+    ],
+    "not_yet": [],
+    "status": "closed",
+    "how": "Registration closed on 4 December. You may sit both tests; the higher score counts",
+    "summary": "Symbiosis's own law test, offered twice in December. Symbiosis says the schedule and the test mode can change.",
+    "url": "https://www.slat-test.org/important-dates.php",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "SLAT 2027 important dates", "url": "https://www.slat-test.org/important-dates.php", "publisher": "Symbiosis International (Deemed University)", "year": "2026" }
+    ]
+  },
+  {
+    "id": "jgls-2027",
+    "name": "Jindal Global Law School 2027 (LNAT)",
+    "org": "O.P. Jindal Global University",
+    "stream": "law",
+    "for": "BA LLB (Hons.) and other five-year law degrees at JGLS, Sonipat",
+    "dates": [
+      { "date": "2026-12-01", "label": "Second and final admission cycle (to 28 February 2027)", "note": "Reported in the legal press; not on JGU's own pages", "tentative": true },
+      { "date": "2027-01-20", "label": "LNAT main sitting, last day to book a test slot", "url": "https://lnat.ac.uk/registration/dates-and-deadlines/" }
+    ],
+    "not_yet": ["JGU's own last date for the LNAT: not published"],
+    "status": "open",
+    "how": "Admission is only through the LNAT-UK test, booked on lnat.ac.uk, plus 45% in Class 12. JGU does not accept CLAT",
+    "summary": "The only Indian university that uses the LNAT. Ask JGU's admissions office which LNAT date it needs before you book.",
+    "url": "https://lawadmissions.jgu.edu.in/",
+    "post": "/universities/op-jindal-global-university/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "LNAT dates and deadlines", "url": "https://lnat.ac.uk/registration/dates-and-deadlines/", "publisher": "LNAT Consortium", "year": "2026" },
+      { "label": "JGLS BA LLB (Hons.) admissions", "url": "https://jgu.edu.in/jgls/admissions/ba-llbhons", "publisher": "O.P. Jindal Global University", "year": "2026" }
+    ]
+  },
+  {
+    "id": "niftee-2027",
+    "name": "NIFT Entrance Exam 2027",
+    "org": "NTA, for the National Institute of Fashion Technology",
+    "stream": "design",
+    "for": "B.Des (GAT and CAT) and B.FTech (GAT only) at NIFT campuses",
+    "dates": [
+      { "date": "2026-12-21", "label": "Advance exam city slip", "url": "https://nift.ac.in/sites/default/files/2026-10/Public%20Notice-NIFTEE%202027_16.10.2026%20Latest.pdf" },
+      { "date": "2027-01-04", "label": "Admit card", "url": "https://nift.ac.in/sites/default/files/2026-10/Public%20Notice-NIFTEE%202027_16.10.2026%20Latest.pdf" },
+      { "date": "2027-01-10", "label": "Exam, GAT on computer, CAT on paper" }
+    ],
+    "not_yet": ["B.Des situation test: March or April 2027 (NIFT calls it tentative)", "Final result: first week of May 2027 (tentative)"],
+    "status": "closed",
+    "how": "Applications and the one-time correction window have closed",
+    "summary": "One exam for every NIFT campus. B.Des candidates who clear it take a situation test later.",
+    "url": "https://exams.nta.nic.in/niftee/",
+    "post": "/universities/nift/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "NIFTEE 2027 public notice, 16 October 2026", "url": "https://nift.ac.in/sites/default/files/2026-10/Public%20Notice-NIFTEE%202027_16.10.2026%20Latest.pdf", "publisher": "National Testing Agency / NIFT", "year": "2026" }
+    ]
+  },
+  {
+    "id": "nid-dat-2027",
+    "name": "NID DAT 2027 (B.Des)",
+    "org": "National Institute of Design",
+    "stream": "design",
+    "for": "B.Des at NID Ahmedabad, Gandhinagar and Bengaluru, and the other NIDs; some CEPT B.Des seats",
+    "dates": [
+      { "date": "2026-12-01", "label": "Applications closed (extended to 2 PM)", "elsewhere": true },
+      { "date": "2026-12-10", "label": "Prelims admit card (from 4 PM)", "url": "https://admissions.nid.edu/NIDA2027/download/BDES_IntegratedPathway_AdmissionsHandbook2027_28.pdf" },
+      { "date": "2026-12-20", "label": "Prelims exam", "elsewhere": true },
+      { "date": "2027-03-16", "label": "Prelims result (4 PM)", "url": "https://admissions.nid.edu/NIDA2027/download/BDES_IntegratedPathway_AdmissionsHandbook2027_28.pdf" }
+    ],
+    "not_yet": ["Mains (studio test) and its result: \"to be announced later\""],
+    "status": "closed",
+    "how": "Applications have closed. Download the prelims admit card from admissions.nid.edu",
+    "summary": "A two-stage design test: a written prelims in December, then a studio test for those who clear it.",
+    "url": "https://admissions.nid.edu/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "B.Des admissions handbook 2027-28 (amended to 26 November 2026)", "url": "https://admissions.nid.edu/NIDA2027/download/BDES_IntegratedPathway_AdmissionsHandbook2027_28.pdf", "publisher": "National Institute of Design", "year": "2026" },
+      { "label": "NID admissions home page", "url": "https://admissions.nid.edu/", "publisher": "National Institute of Design", "year": "2026" }
+    ]
+  },
+  {
+    "id": "uceed-2027",
+    "name": "UCEED 2027",
+    "org": "IIT Bombay",
+    "stream": "design",
+    "for": "B.Des at IIT Bombay, Delhi, Guwahati, Hyderabad, Roorkee, IIITDM Jabalpur and other participating institutes",
+    "dates": [
+      { "date": "2027-01-01", "label": "Admit card (from 1 PM)" },
+      { "date": "2027-01-08", "label": "Last date to fix errors in the admit card (5 PM)" },
+      { "date": "2027-01-17", "label": "Exam (9 AM to 12 noon)", "elsewhere": true },
+      { "date": "2027-01-19", "label": "Draft answer key (comments by 21 January, 5 PM)" },
+      { "date": "2027-03-06", "label": "Result" }
+    ],
+    "not_yet": ["Seat allotment rounds: dates are tentative"],
+    "status": "closed",
+    "how": "Registration closed on 10 November. Download the admit card from the UCEED portal",
+    "summary": "The design entrance for the IITs' B.Des. Any stream can take it.",
+    "url": "https://www.uceed.iitb.ac.in/2027/important-dates.html",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "UCEED 2027 important dates", "url": "https://www.uceed.iitb.ac.in/2027/important-dates.html", "publisher": "IIT Bombay", "year": "2026" }
+    ]
+  },
+  {
+    "id": "wudat-2027",
+    "name": "WUDAT 2027",
+    "org": "World University of Design, Sonipat",
+    "stream": "design",
+    "for": "UG and PG design, architecture and fashion programmes at WUD",
+    "dates": [
+      { "date": "2026-12-26", "label": "Last date to register" },
+      { "date": "2027-01-02", "label": "WUDAT (online)" }
+    ],
+    "not_yet": ["Result and interviews: not announced"],
+    "status": "open",
+    "how": "Register on worlduniversityofdesign.ac.in",
+    "summary": "A private design university's own aptitude test, taken online.",
+    "url": "https://worlduniversityofdesign.ac.in/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "Important dates (home page)", "url": "https://worlduniversityofdesign.ac.in/", "publisher": "World University of Design", "year": "2026" }
+    ]
+  },
+  {
+    "id": "ipmat-indore-2027",
+    "name": "IPMAT Indore 2027",
+    "org": "IIM Indore",
+    "stream": "management",
+    "for": "The five-year Integrated Programme in Management (IPM) at IIM Indore; Krea and some other schools also accept the score",
+    "dates": [
+      { "date": "2027-04-24", "label": "Exam (Saturday, afternoon)" }
+    ],
+    "not_yet": ["Registration and last date to apply: not announced"],
+    "status": "tba",
+    "how": "Watch iimidr.ac.in for the registration notice",
+    "summary": "IIM Indore's entrance for its five-year management programme, taken straight after Class 12.",
+    "url": "https://iimidr.ac.in/announcements/important-announcement-ipm-at-2026/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "Important announcement for IPM AT 2027, 9 November 2026", "url": "https://iimidr.ac.in/announcements/important-announcement-ipm-at-2026/", "publisher": "IIM Indore", "year": "2026" }
+    ]
+  },
+  {
+    "id": "krea-imba-2027",
+    "name": "Krea IFMR GSB Integrated MBA 2027",
+    "org": "Krea University, Sri City",
+    "stream": "management",
+    "for": "A five-year integrated MBA after Class 12",
+    "dates": [
+      { "date": "2026-12-10", "label": "Round 1, Krea Aptitude Test (10 to 12 December)" },
+      { "date": "2026-12-17", "label": "Round 1, interviews (17 to 20 December)" },
+      { "date": "2027-01-19", "label": "Round 1, last date to accept an offer" },
+      { "date": "2027-04-10", "label": "Round 2, last date to apply", "note": "KAT 15 to 18 April; interviews 29 April to 3 May" },
+      { "date": "2027-05-16", "label": "Round 3, last date to apply", "note": "Accepts KAT, SAT, IPMAT 2027 or JEE Main 2027" },
+      { "date": "2027-06-13", "label": "Round 4, last date to apply", "note": "IPMAT 2027 scores only" }
+    ],
+    "not_yet": [],
+    "status": "open",
+    "how": "Apply on krea.edu.in with a KAT, SAT, IPMAT or JEE Main score (Round 2 takes 2026 scores)",
+    "summary": "Four rounds; Round 2 is open now. Krea's schedule differs from dates circulating elsewhere, so use the official page.",
+    "url": "https://krea.edu.in/ifmr-gsb/admissions/imba/admissions-schedule/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "Integrated MBA admissions schedule", "url": "https://krea.edu.in/ifmr-gsb/admissions/imba/admissions-schedule/", "publisher": "Krea University", "year": "2026" }
+    ]
+  },
+  {
+    "id": "ashoka-ug-2027",
+    "name": "Ashoka University UG 2027",
+    "org": "Ashoka University, Sonipat",
+    "stream": "liberal-arts",
+    "for": "Four-year undergraduate degrees in the sciences, social sciences and humanities (August 2027 intake)",
+    "dates": [
+      { "date": "2027-01-20", "label": "Round 2, last date to apply", "note": "Assessment 31 January; decision 14 April" },
+      { "date": "2027-02-03", "label": "Round 1 decisions" },
+      { "date": "2027-04-14", "label": "Round 3, last date to apply", "note": "Assessment 25 April; decision 7 June" },
+      { "date": "2027-05-23", "label": "Round 4, last date to apply", "note": "Ashoka says Round 4 dates may change", "tentative": true }
+    ],
+    "not_yet": [],
+    "status": "open",
+    "how": "Apply on application.ashoka.edu.in. There is no application fee",
+    "summary": "No application fee, and 500 merit and merit-cum-need scholarships for the 2027 class.",
+    "url": "https://www.ashoka.edu.in/undergraduate-admissions-timelines/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "Undergraduate admissions calendar, August 2027 intake", "url": "https://www.ashoka.edu.in/undergraduate-admissions-timelines/", "publisher": "Ashoka University", "year": "2026" },
+      { "label": "Scholarships", "url": "https://www.ashoka.edu.in/admissions/scholarships/", "publisher": "Ashoka University", "year": "2026" }
+    ]
+  },
+  {
+    "id": "flame-ug-2027",
+    "name": "FLAME University UG 2027",
+    "org": "FLAME University, Pune",
+    "stream": "liberal-arts",
+    "for": "Liberal education, BBA, B.Des and other undergraduate programmes",
+    "dates": [
+      { "date": "2027-01-03", "label": "Cycle I, apply by", "note": "FEAT 8 to 10 January; interviews 15 to 17 January; result 10 February" },
+      { "date": "2027-02-01", "label": "Cycle II, apply by", "note": "Result 16 March" },
+      { "date": "2027-03-28", "label": "Cycle III, apply by", "note": "Result 4 May" },
+      { "date": "2027-05-02", "label": "Cycle IV, apply by", "note": "Result 9 June" }
+    ],
+    "not_yet": [],
+    "status": "open",
+    "how": "Apply on flame.edu.in. A valid SAT, ACT or JEE Main Paper 1 score lets you skip FLAME's own test (FEAT)",
+    "summary": "Four application cycles; FLAME says dates may change.",
+    "url": "https://www.flame.edu.in/admissions/ug/admission-schedule",
+    "post": "/universities/flame-university/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "UG admission schedule", "url": "https://www.flame.edu.in/admissions/ug/admission-schedule", "publisher": "FLAME University", "year": "2026" }
+    ]
+  },
+  {
+    "id": "snusat-2027",
+    "name": "Shiv Nadar University SNUSAT 2027",
+    "org": "Shiv Nadar University, Delhi-NCR",
+    "stream": "liberal-arts",
+    "for": "B.Tech, B.Sc, BA, BMS and B.Des",
+    "dates": [
+      { "date": "2026-12-31", "label": "Early Round phase 1, last date to apply", "note": "SNUSAT 10 January; result 30 January" },
+      { "date": "2027-01-31", "label": "Phase 2, last date to apply", "note": "SNUSAT 7 February; result 24 February" },
+      { "date": "2027-03-31", "label": "Phase 3, last date to apply", "note": "SNUSAT 11 April; result 3 May" }
+    ],
+    "not_yet": [],
+    "status": "open",
+    "how": "Apply on snuadmissions.com with SNUSAT or a JEE Main, CUET, SAT, ACT or UCEED (B.Des) score. Needs 65% overall in Class 12",
+    "summary": "Three phases; the first closes on 31 December.",
+    "url": "https://snuadmissions.com/admission_info_2027.php",
+    "post": "/universities/shiv-nadar-university/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "Admission info 2027", "url": "https://snuadmissions.com/admission_info_2027.php", "publisher": "Shiv Nadar University", "year": "2026" }
+    ]
+  },
+  {
+    "id": "christ-2027",
+    "name": "CHRIST University 2027",
+    "org": "CHRIST (Deemed to be University), Bengaluru",
+    "stream": "liberal-arts",
+    "for": "BBA, BCom, BA, BSc, law and other undergraduate programmes",
+    "dates": [
+      { "date": "2026-12-11", "label": "Selection process I, skill assessment and interviews (11 to 13 December)" },
+      { "date": "2026-12-21", "label": "Selection process I, final list (on or before)" },
+      { "date": "2027-03-24", "label": "Selection process II, last date for entrance-test programmes (5 PM)" },
+      { "date": "2027-04-05", "label": "Selection process II, entrance test" },
+      { "date": "2027-04-21", "label": "Selection process II, final list (on or before)" }
+    ],
+    "not_yet": [],
+    "status": "open",
+    "how": "Selection process II applications are open on christuniversity.in",
+    "summary": "Two selection rounds; the April round is open now.",
+    "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027",
+    "post": "/universities/christ-university/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "UG and PG selection process dates 2027", "url": "https://christuniversity.in/admission/ugpg-selection-process-dates-2027", "publisher": "CHRIST (Deemed to be University)", "year": "2026" }
+    ]
+  },
+  {
+    "id": "wpu-goa-2027",
+    "name": "WPU Goa 2027 (founding batch)",
+    "org": "WPU Goa",
+    "stream": "liberal-arts",
+    "for": "Undergraduate programmes in the university's first batch, starting August 2027",
+    "dates": [
+      { "date": "2026-12-15", "label": "Early round closes" },
+      { "date": "2027-03-15", "label": "Regular round closes" }
+    ],
+    "not_yet": ["Assessments and interviews: April to May 2027", "Offers: June 2027"],
+    "status": "open",
+    "how": "Apply on wpugoa.edu.in",
+    "summary": "A new university taking its first students in 2027.",
+    "url": "https://wpugoa.edu.in/admission-process-and-schedule/",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "Admission process and schedule, key dates 2027-28", "url": "https://wpugoa.edu.in/admission-process-and-schedule/", "publisher": "WPU Goa", "year": "2026" }
+    ]
+  },
+  {
+    "id": "ahmedabad-university-2027",
+    "name": "Ahmedabad University UG 2027",
+    "org": "Ahmedabad University",
+    "stream": "liberal-arts",
+    "for": "Undergraduate programmes across arts, sciences, commerce, management and engineering",
+    "dates": [
+      { "date": "2026-12-08", "label": "Early admission round 2 closed", "tentative": true },
+      { "date": "2027-02-10", "label": "Early admission round 2 decisions", "tentative": true }
+    ],
+    "not_yet": ["Later rounds: see the admission calendar"],
+    "status": "check",
+    "how": "Check the admission calendar on ahduni.edu.in for the next round",
+    "summary": "Admission in several rounds through the year.",
+    "url": "https://ahduni.edu.in/admission/undergraduate-admission/admission-calendar/",
+    "note": "ahduni.edu.in blocks automated readers, so these dates could not be confirmed; open the admission calendar to check.",
+    "checked": "2026-12-11",
+    "sources": [
+      { "label": "Undergraduate admission calendar", "url": "https://ahduni.edu.in/admission/undergraduate-admission/admission-calendar/", "publisher": "Ahmedabad University", "year": "2026" }
+    ]
+  }
+]

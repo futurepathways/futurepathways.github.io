@@ -32,9 +32,9 @@ key_dates:
     label: "CA Foundation January 2027: exam form opens (3 to 16 November)"
     note: "Only for students who registered with ICAI before 1 September 2026"
     url: "https://www.icai.org/"
-  - date: 2026-11-30
+  - date: 2026-12-01
     label: "NID DAT 2027: registration closes"
-    note: "11:59 PM; prelims on 20 December 2026"
+    note: "Extended from 30 November to 2 PM on 1 December; prelims on 20 December 2026"
     url: "https://admissions.nid.edu/"
   - date: 2026-12-20
     label: "NID DAT 2027 prelims"
@@ -79,7 +79,7 @@ faq:
     a: "Most Indian entrance exams and universities accept A Level. Some ask for a UGC equivalence certificate (formerly issued by the AIU) or a minimum mark in specific subjects, so check this early, not in Grade 12."
 author: "Madan Kumar PC"
 reviewed_by: "Madan Kumar PC"
-last_checked: 2026-12-08
+last_checked: 2026-12-11
 fold: true
 status: published
 published_date: 2026-10-18
@@ -108,7 +108,7 @@ The roles cover seven families: software engineering, data and AI, cloud and sec
 
 ## Entrance exam dates confirmed so far for 2027
 
-The Key dates box above lists the dates confirmed on official sites: UCEED, NID DAT, CA Foundation, CMI, and JEE Main 2027 (Session 1 exam 20 to 24 and 28 January 2027; the Session 2 form runs 5 January to 3 February, exam 2 to 7 April 2027). Not yet announced when last checked: CUET-UG, IPMAT, BITSAT, ISI and TNEA 2027. I will add them to this post and to the [Upcoming Deadlines](/deadlines/) page as they come out.
+The Key dates box above lists the dates confirmed on official sites: UCEED, NID DAT, CA Foundation, CMI, and JEE Main 2027 (Session 1 exam 20 to 24 and 28 January 2027; the Session 2 form runs 5 January to 3 February, exam 2 to 7 April 2027). IPMAT 2027 (IIM Indore) is on 24 April 2027; its registration dates are not out yet. Not yet announced when last checked: CUET-UG, BITSAT, ISI and TNEA 2027. Every Class 12 entrance exam and university round is in my [entrance exams and admissions 2027 table](/opportunities/entrance-exams-and-admissions-2027/). I will add them to this post and to the [Upcoming Deadlines](/deadlines/) page as they come out.
 
 ## Do Indian entrance exams accept Cambridge A Levels?
 

@@ -41,6 +41,17 @@ key_dates:
     label: "CHRIST final selection list for 2027 entry"
     note: "Year 1 fee due within seven days of the result"
     url: "https://christuniversity.in/admission/ugpg-selection-process-dates-2027"
+  - date: 2027-03-24
+    label: "CHRIST selection process II: applications close for entrance-test programmes"
+    note: "5 pm. Admit card 3 April; programmes without an entrance test close 4 April"
+    url: "https://christuniversity.in/admission/ugpg-selection-process-dates-2027"
+  - date: 2027-04-05
+    label: "CHRIST Entrance Test, selection process II"
+    note: "Assessments and interviews 9 to 14 April"
+    url: "https://christuniversity.in/admission/ugpg-selection-process-dates-2027"
+  - date: 2027-04-21
+    label: "CHRIST selection process II: final list (on or before)"
+    url: "https://christuniversity.in/admission/ugpg-selection-process-dates-2027"
 glance:
   kind: deemed
   where: "Bengaluru, Karnataka (also Delhi NCR and Pune Lavasa)"
@@ -53,7 +64,7 @@ glance:
   fee_band: 1-3l
   watch: "The first round for 2027 entry closes by early December 2026. A foreign-syllabus student may be charged the higher NRI fee in Year 1, so confirm it."
 author: "Madan Kumar PC"
-last_checked: 2026-11-15
+last_checked: 2026-12-11
 status: published
 published_date: 2026-11-15
 ---

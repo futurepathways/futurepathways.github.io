@@ -2,6 +2,7 @@
 import type { KeyDate } from './content';
 import { competitionKeyDates } from './competitions';
 import { summerAbroadKeyDates } from './summerAbroad';
+import { entranceKeyDates } from './entranceExams';
 
 export function finderKeyDates(finder: string | null | undefined): KeyDate[] {
   switch (finder) {
@@ -9,6 +10,8 @@ export function finderKeyDates(finder: string | null | undefined): KeyDate[] {
       return competitionKeyDates();
     case 'summer-abroad-2027':
       return summerAbroadKeyDates();
+    case 'entrance-exams-2027':
+      return entranceKeyDates();
     default:
       return [];
   }

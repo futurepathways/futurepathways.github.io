@@ -11,6 +11,7 @@ import GlanceCard from '../../components/GlanceCard.astro';
 import SummerSchoolFinder from '../../components/SummerSchoolFinder.astro';
 import CompetitionFinder from '../../components/CompetitionFinder.astro';
 import SummerAbroadFinder from '../../components/SummerAbroadFinder.astro';
+import EntranceExamFinder from '../../components/EntranceExamFinder.astro';
 import { site, categoryByKey } from '../../config/site';
 import {
   getVisiblePosts,
@@ -368,6 +369,7 @@ if (faq.length) {
         {post.finder === 'summer-2027' && <SummerSchoolFinder />}
         {post.finder === 'competitions-2027' && <CompetitionFinder />}
         {post.finder === 'summer-abroad-2027' && <SummerAbroadFinder />}
+        {post.finder === 'entrance-exams-2027' && <EntranceExamFinder />}
 
         {
           faq.length > 0 && (

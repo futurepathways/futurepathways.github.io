@@ -24,7 +24,7 @@ official_links:
 key_dates:
   - date: 2026-04-12
     label: "2026 cycle: VITEEE applications closed"
-    note: "For reference; VITEEE 2027 not yet announced"
+    note: "For reference"
     url: "https://viteee.vit.ac.in/"
   - date: 2026-04-28
     label: "2026 cycle: VITEEE exam (28 April to 3 May)"
@@ -33,6 +33,14 @@ key_dates:
   - date: 2026-06-20
     label: "2026 cycle: counselling ended"
     note: "Final tuition by 4 July 2026"
+    url: "https://viteee.vit.ac.in/"
+  - date: 2026-10-20
+    label: "VITEEE 2027: applications opened"
+    note: "Fee ₹1,450"
+    url: "https://viteee.vit.ac.in/"
+  - date: 2027-03-31
+    label: "VITEEE 2027: last date to apply"
+    note: "VIT gives the exam as 27 April to 2 May 2027 and the result in the second week of May, both tentative"
     url: "https://viteee.vit.ac.in/"
 glance:
   kind: deemed
@@ -47,7 +55,7 @@ glance:
   watch: "The fee category is set by VITEEE rank at counselling and cannot be changed later; decide the family's limit before counselling."
 author: "Madan Kumar PC"
 reviewed_by: "Madan Kumar PC"
-last_checked: 2026-10-11
+last_checked: 2026-12-11
 status: published
 published_date: 2026-09-27
 ---
@@ -69,7 +77,7 @@ VIT has its own campus video. [Watch Campus Life by Vellore Institute of Technol
 
 ## What does VIT ask of CBSE, State Board and Cambridge A Level students?
 
-> Please read the Minimum to Apply row and the Deadlines row first. VIT checks the board marks after the fee is paid, and that order catches families out. Every date below is from the 2026 cycle. VITEEE 2027 had not been announced when this edition went out, and VIT usually opens applications in late October or November.
+> Please read the Minimum to Apply row and the Deadlines row first. VIT checks the board marks after the fee is paid, and that order catches families out. VITEEE 2027 applications opened on 20 October 2026 and close on 31 March 2027 (fee ₹1,450). VIT gives the exam as 27 April to 2 May 2027, admit cards from 25 April and the result in the second week of May, all marked tentative (checked 11 December 2026). The other dates below are from the 2026 cycle, for reference.
 
 | Requirement | CBSE / Indian State Boards | Cambridge A Level |
 |---|---|---|
@@ -118,7 +126,7 @@ VIT's own data to NIRF 2026 covers 11,913 four year undergraduates who finished 
 - Hostel is compulsory and strict. The main gate closes at 7 pm and the hostel gate at 8:30 pm. First year students may not leave the campus for three months. Home visits are twice a month with parent approval. Attendance is biometric every night between 9 and 10:15 pm, and a miss sends a message to the parent. No visitors, including parents, may enter the hostel blocks. No electrical gadgets or cooking. Laptops and phones are allowed. Parents and students sign these rules on stamp paper.
 - Four campuses, two universities. One VITEEE counselling covers Vellore, Chennai, AP and Bhopal, but only Vellore and Chennai are the deemed university that carries the rankings above. In 2026, ranks above 1,00,000 were offered AP and Bhopal only. Check the campus on the allotment.
 - Read placement numbers with care. VIT's own figures show a median of INR 6 lakhs and 59 percent of four year graduates placed in 2024-25. Offer counts cover all four campuses and count more than one offer per student.
-- VITEEE 2027 was not announced when this edition went out. Coaching sites expect applications to open in late October or November 2026 and the exam in April 2027, but that is a guess. Use only vit.ac.in and viteee.vit.ac.in. VIT itself warns of fake sites and agents, and it has no management quota.
+- VITEEE 2027: apply by 31 March 2027. The exam window of 27 April to 2 May 2027 is tentative until VIT confirms it. Use only vit.ac.in and viteee.vit.ac.in. VIT itself warns of fake sites and agents, and it has no management quota.
 - VIT's own blog says it leads private universities in QS 2027. It does not. Shoolini, Chandigarh University and BITS Pilani sit above it in that list. It is the fastest climber, which is a fair claim. NIRF 2026 was not out when this edition went out, so we use NIRF 2025.
 - Close to home, with care on site. Trains from most Tamil Nadu towns reach Katpadi in about 3 to 5 hours, and the campus is 3 km from the station. The health centre runs 24 hours with doctors, nurses, about 20 beds and three ambulances. Hostel security escorts students to the station for late night or early morning trains.
 - Money that does not come back: the application fee of INR 1,350, the counselling fee of INR 5,900 and the hostel admission fee of INR 15,000. Hostel fees rise every year, and there is no refund for moving to a cheaper room or mess.

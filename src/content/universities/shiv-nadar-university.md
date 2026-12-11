@@ -13,6 +13,8 @@ tags_skill: []
 countries: [india]
 parent_summary: "A private Institution of Eminence in Greater Noida, near Delhi, with engineering, sciences, economics, management, humanities and design. Students can enter through its own SNUSAT test, JEE Main, SAT, ACT or CUET, and need 65 percent in Class 12. Cambridge students need two A Levels with at least 65 percent. Most programmes cost about ₹6.4 to 8.4 lakh a year with hostel (2026 figures), and scholarships can cover up to the full tuition."
 official_links:
+  - label: "Shiv Nadar University UG Admissions Info 2027 (Official)"
+    url: "https://snuadmissions.com/admission_info_2027.php"
   - label: "Shiv Nadar University UG Admissions Info 2026 (Official)"
     url: "https://snuadmissions.com/admission_info_2026.php"
   - label: "Shiv Nadar University Admissions and Scholarships (Official)"
@@ -22,8 +24,23 @@ official_links:
 key_dates:
   - date: 2026-06-15
     label: "SNUSAT 2026: last application window closed (for reference)"
-    note: "Window 1 to 15 June 2026, test 22 June, offers 30 June. 2027 dates not yet published"
+    note: "Window 1 to 15 June 2026, test 22 June, offers 30 June"
     url: "https://snuadmissions.com/admission_info_2026.php"
+  - date: 2026-12-31
+    label: "Shiv Nadar 2027 Early Round, phase 1: last date to apply"
+    note: "Book the SNUSAT slot by 4 January; test 10 January; result 30 January 2027"
+    url: "https://snuadmissions.com/admission_info_2027.php"
+  - date: 2027-01-10
+    label: "SNUSAT 2027, phase 1 test"
+    url: "https://snuadmissions.com/admission_info_2027.php"
+  - date: 2027-01-31
+    label: "Shiv Nadar 2027 Early Round, phase 2: last date to apply"
+    note: "Test 7 February; result 24 February 2027"
+    url: "https://snuadmissions.com/admission_info_2027.php"
+  - date: 2027-04-11
+    label: "SNUSAT 2027, phase 3 test"
+    note: "Phase 3 applications close 31 March 2027; result 3 May"
+    url: "https://snuadmissions.com/admission_info_2027.php"
 glance:
   kind: deemed
   where: "Greater Noida, Uttar Pradesh (Delhi NCR)"
@@ -36,7 +53,7 @@ glance:
   fee_band: 6-15l
   watch: "Shiv Nadar University Chennai is a separate university. Seats and scholarships fill as SNUSAT cycles pass, so apply early."
 author: "Madan Kumar PC"
-last_checked: 2026-11-15
+last_checked: 2026-12-11
 status: published
 published_date: 2026-11-15
 ---
@@ -73,7 +90,7 @@ Shiv Nadar University offers B.Tech (Computer Science, Electrical and Computer E
 ## When do applications open, and what is the fee?
 
 - **2026 cycle (for reference):** SNUSAT ran in six cycles from January to July 2026. The last window ran 1 to 15 June 2026, with the test on 22 June and offers on 30 June.
-- **2027 entry:** The university's site says undergraduate registrations for 2027 are open, but the 2027 dates and fees had not been published on 15 November 2026. Check snuadmissions.com.
+- **2027 entry:** Registration opened on 21 November 2026 in three phases: apply by 31 December 2026 (SNUSAT 10 January), 31 January 2027 (SNUSAT 7 February) or 31 March 2027 (SNUSAT 11 April). JEE Main, CUET, SAT, ACT and UCEED (B.Des) scores are also accepted, with 65 percent overall in Class 12 (checked 11 December 2026). The university says it may send offers before or after the published dates.
 - **Fee:** An entrance fee of ₹2,500 (2026 cycle).
 
 ## How much does it cost a year?
@@ -112,7 +129,7 @@ The admissions pages do not describe a separate NRI, OCI or foreign quota or fee
 - **Two universities share the name.** Apply to the right one (Delhi NCR through snuadmissions.com).
 - **Keep Maths.** Economics, Economics and Finance, Physics, Civil, Chemical and BS Computer Science all need it.
 - **Apply early in the cycle.** In 2026, SNUSAT ran from January; seats and scholarships fill as cycles pass.
-- **Watch the 2027 page.** All dates and fees here are from the 2026 cycle.
+- **Watch the 2027 page.** The 2027 dates are above; the fees here are still from the 2026 cycle.
 
 ## Talk to me
 

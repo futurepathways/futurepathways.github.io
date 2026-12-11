@@ -208,3 +208,35 @@ Scholarships post entries with no date (automatic awards): Glasgow, Nottingham, 
 ## Not yet rechecked
 
 Past dates (left as they were, per the PRD). Pages that block automated readers (listed above) need Madan to open them.
+
+## Entrance exams and admissions 2027 table (checked 11 Dec 2026, FPC-234)
+
+Dates came in from a secondary exam newsletter (not named on the site) and were each re-read on the organiser's own page or notice. Confirmed dates feed the Deadlines page; dates marked tentative stay in the table only.
+
+| Row | Mark | What the official page states |
+|---|---|---|
+| JEE Main 2027 | Confirmed | Session 1 notice (24 Oct): city 30 Dec, admit card 13 Jan, exam 20 to 24 and 28 Jan 2027. Bulletin: Session 2 form 5 Jan to 3 Feb (late fee 4 to 7 Feb), correction 8 to 10 Feb, city 12 Mar, admit card 25 Mar, exam 2 to 7 Apr. NTA says Session 2 will also be notified by a public notice |
+| JEE Advanced 2027 | Confirmed | 23 May 2027 (Sunday). "Paper 1 and 2" not stated; registration not scheduled |
+| VITEEE 2027 | Confirmed; three dates tentative | Apply by 31 Mar 2027; admit card 25 to 30 Apr, exam 27 Apr to 2 May, result second week of May, all "(Tentatively)". Opened 20 Oct 2026; fee ₹1,450 |
+| SRMJEEE 2027 | Could not verify | srmist.edu.in returns 403; marked "not confirmed yet" in the table (the SRM post's own dates are unchanged) |
+| KEAM 2027 | Changed | Exam 21 to 26 Apr and 2 to 5 PM are not on cee.kerala.gov.in (news only): tentative. 3 Dec certificates notice confirmed; "Applications … will be invited soon" |
+| MHT CET 2027 | Confirmed, probable | Press note 16 Nov 2026 calls the schedule "संभाव्य" (probable): PCB 8 to 13 Apr / 6 to 8 May, PCM 16 to 26 Apr / 10 to 15 May. All tentative |
+| CLAT 2027 | Confirmed; added | Exam 6 Dec, 2 to 4 PM, "OFFLINE mode". New: provisional key 9 Dec, objections to 10 AM 11 Dec. Final key, result, counselling not announced |
+| AILET 2027 | Confirmed | 13 Dec 2026, 2 to 4 PM, OMR. Foreign national and OCI/PIO applications to 30 Apr 2027 |
+| SLAT 2027 | Confirmed; added | Closed 4 Dec; SLAT 01 admit card 11 Dec, SLAT 02 admit card 18 Dec; tests 19 and 26 Dec (computer-based); result 12 Jan 2027 |
+| JGLS (LNAT) | Not on official site | Early phase close (30 Nov) and second cycle (1 Dec to 28 Feb) appear only in the legal press; jgls.edu.in has a TLS error. LNAT main sitting: book by 20 Jan 2027 |
+| NIFTEE 2027 | Confirmed; one changed | City slip 21 Dec, admit card 4 Jan, exam 10 Jan. Situation test is "March / April 2027" (tentative), not "fourth week of April" |
+| NID DAT 2027 | Changed; one not on site | Applications extended to 2 PM, 1 Dec (not 30 Nov); prelims admit card 10 Dec, prelims 20 Dec, result 16 Mar 2027. Mains "to be announced later". Career Roadmaps entry moved to 1 Dec |
+| UCEED 2027 | Confirmed; added | Admit card 1 Jan (1 PM), fix errors by 8 Jan, exam 17 Jan, draft key 19 Jan, result 6 Mar 2027 |
+| WUDAT 2027 | Confirmed | Register by 26 Dec 2026; test 2 Jan 2027 (online) |
+| IPMAT Indore 2027 | Confirmed | 24 Apr 2027, afternoon; registration not announced. Career Roadmaps text updated |
+| Krea IMBA 2027 | Changed | Official schedule: KAT 10 to 12 Dec (not 8 to 12), interviews 17 to 20 Dec (not 15 to 19), accept by 19 Jan 2027 (not 5 Jan), Round 2 to 10 Apr (not 28 Mar); no decision date published |
+| MIT-WPU | Changed wording | 14 Dec is the MIT-WPU CET form's last date, not "early admissions"; B.Tech and other programmes take forms to 15 Apr 2027 |
+| WPU Goa | Confirmed | Early 15 Dec, regular 15 Mar 2027; assessments Apr to May, offers June (month only, in the table text) |
+| Ahmedabad University | Could not verify | ahduni.edu.in returns 403; both dates tentative in the table |
+| Shiv Nadar (SNUSAT 2027) | Confirmed; added | Phases close 31 Dec, 31 Jan, 31 Mar; SNUSAT 10 Jan, 7 Feb, 11 Apr; 65% in Class 12 |
+| FLAME | Confirmed | Cycles I to IV unchanged; "Dates may be subject to change" |
+| Ashoka UG 2027 | Confirmed | Round 2 by 20 Jan, Round 3 by 14 Apr, Round 4 by 23 May ("subject to change", tentative); Round 1 decision 3 Feb; no application fee; 500 scholarships |
+| CHRIST | Confirmed; added | Selection I 11 to 13 Dec, final list on or before 21 Dec. Selection II: entrance-test programmes close 24 Mar, test 5 Apr, list by 21 Apr 2027 |
+
+For Madan to open in a browser: srmist.edu.in/srmjeee, ahduni.edu.in admission calendar, lawadmissions.jgu.edu.in (JGLS cycle dates).

@@ -33,6 +33,9 @@ key_dates:
     label: "NIFTEE 2027: correction window (30 November to 2 December)"
     note: "Only to fix a form already submitted; you cannot apply fresh. No further correction chance"
     url: "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf"
+  - date: 2026-12-21
+    label: "NIFTEE 2027: advance exam city slip"
+    url: "https://nift.ac.in/sites/default/files/2026-10/Public%20Notice-NIFTEE%202027_16.10.2026%20Latest.pdf"
   - date: 2027-01-10
     label: "NIFTEE 2027 entrance exam (GAT and CAT)"
     note: "Admit card from 4 January 2027"
@@ -53,7 +56,7 @@ glance:
   fee_band: 3-6l
   watch: "The form for 2027 entry closes on 24 November 2026 (29 November with a late fee), months before board exams. Miss it and you wait a year."
 author: "Madan Kumar PC"
-last_checked: 2026-11-15
+last_checked: 2026-12-11
 status: published
 published_date: 2026-11-15
 ---
