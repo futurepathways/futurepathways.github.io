@@ -24,7 +24,7 @@ key_dates:
     label: "HKU undergraduate applications (international qualifications) close, noon Hong Kong time"
     url: "https://admissions.hku.hk/apply/international-qualifications"
 author: "Madan Kumar PC"
-last_checked: 2026-12-03
+last_checked: 2026-12-16
 status: published
 published_date: 2026-12-03
 ---
@@ -59,7 +59,7 @@ HKU's admissions director, Professor Bennett Yim, said Cambridge International A
 
 **How many.** 20 worldwide, with 10 kept for East Asia. A student from India competes for one of the other 10.
 
-**What is not published yet.** As of 3 December 2026, neither Cambridge nor HKU has said how winners will be chosen, when the programmes run, or whether travel and stay are covered. The Academy's own website does not mention the scheme yet. I will update this post when they do.
+**What is not published yet.** I checked again on 16 December 2026. Neither Cambridge nor HKU has yet said how the 20 winners will be chosen (whether students apply or are nominated, and which award categories count), which programmes are included, when they run, whether travel and stay are covered, or any deadline. The agreement itself was signed in Shanghai by Peter Phillips for Cambridge and Professor Bennett Yim for HKU; that is the only detail added since the announcement. I will update this post as soon as either side publishes more.
 
 **What to do now.** If your child has won an Outstanding Cambridge Learner Award, ask the school's Cambridge exams officer to watch for news from Cambridge about this scheme.
 
@@ -77,7 +77,7 @@ This scholarship is small, 20 places for the whole world, and it is a taste of u
 
 ## References
 
-This post is my summary of the Cambridge blog article in reference 1. I checked its facts against the other official pages listed here on 3 December 2026.
+This post is my summary of the Cambridge blog article in reference 1. I checked its facts against the other official pages listed here on 3 December 2026, and checked again for new details on 16 December 2026.
 
 1. Gavine, C. (2026, November 30). The University of Hong Kong's rising profile makes it a top choice for Cambridge learners. Cambridge International Education blog. <https://blog.cambridgeinternational.org/the-university-of-hong-kongs-rising-profile-makes-it-a-top-choice-for-cambridge-learners/>
 2. Cambridge International Education. (2026, November 30). The University of Hong Kong to offer talent scholarships to top Cambridge learners [News release]. <https://www.cambridgeinternational.org/news/news-details/view/the-university-of-hong-kong-to-offer-talent-scholarships-to-top-cambridge-learners-20261130/>
