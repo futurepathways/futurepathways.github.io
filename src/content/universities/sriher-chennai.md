@@ -44,7 +44,7 @@ glance:
   fee_band: 15-40l
   watch: "MBBS tuition alone is about ₹1.6 crore across the course; decide what the family can afford before MCC choice filling."
 author: "Madan Kumar PC"
-last_checked: 2026-11-15
+last_checked: 2026-12-16
 status: published
 published_date: 2026-11-15
 ---
@@ -79,6 +79,7 @@ Take Physics, Chemistry, Biology and English in Class 11 and 12. Sit NEET, then 
 
 - **Subjects.** Plan Physics, Chemistry and Biology at A Level, with English. NTA's 2026 bulletin says a student from a foreign or international board must show that the last two years of school covered Physics, Chemistry and Biology (with practical tests) and English to the same scope and standard as an Indian Class 12. SRIHER's own MBBS prospectus asks NRI candidates for Physics, Chemistry, Biology or Biotechnology, and English.
 - **Equivalence certificate.** SRIHER's 2026-27 MBBS prospectus asks students with foreign qualifications for an equivalence certificate from the University Grants Commission (UGC). Since 2025, UGC issues these certificates for school results through its portal, equivalence.ugc.ac.in. NTA's NEET bulletin still mentions the Association of Indian Universities (AIU), the body that used to do this, so apply to UGC and keep the certificate ready before counselling.
+- **SRIHER's own eligibility certificate.** For the programmes in SRIHER's 2026-27 Group A and Group B prospectuses, every student from a board outside Tamil Nadu, including CBSE and Cambridge, needs SRIHER's own Eligibility Certificate ([Group A prospectus](https://media.sriramachandra.edu/ms/storage/2026/02/UG-A-SRIHER-EXAM-PROSPECTUS-2026-27.pdf), clause 2, p. 29; [Group B prospectus](https://media.sriramachandra.edu/ms/storage/2026/04/UG-B-SRIHER-EXAM-NCAHP-PROSPECTUS-2026-27-1.pdf), clause 2, p. 32). Ask SRIHER when to apply for it and what it costs.
 - **Grade conversion.** SRIHER does not publish a Cambridge grade to percentage table. Cambridge's statement of results shows a percentage uniform mark (PUM) for each AS and A Level subject, and Indian universities often use these. Ask SRIHER which figure it will use.
 
 ## How to get in: nursing, pharmacy and allied health

@@ -7,7 +7,7 @@
     "kind": "private",
     "cambridge": "check",
     "cambridge_note": "No A Level rule published. Site asks only for 10+2 or equivalent with 50% aggregate; confirm Cambridge eligibility.",
-    "entry": "CLAT or LSAT India score, or the university's own AUSAT test, then shortlist and personal interview.",
+    "entry": "CLAT score (2027-28 pages list only CLAT); without CLAT, own AUSAT or ACLAT (pages differ), then shortlist and interview. LSAT India discontinued.",
     "routes": [
       "other",
       "own-test",
@@ -16,7 +16,7 @@
     "cost": "BA LLB Year 1 (2027 intake): INR 3,63,000 fees; about INR 6,56,000 with single AC hostel.",
     "fee_band": "6-15l",
     "url": "https://www.alliance.edu.in/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-28"
   },
   {
     "vault": 2,
@@ -55,10 +55,10 @@
       "sat-act",
       "cuet"
     ],
-    "cost": "B.Tech CSE about Rs 6.5 lakh in Year 1 with AC hostel (2026); sponsored category about Rs 8.5 lakh.",
+    "cost": "B.Tech CSE about Rs 6.68 lakh in Year 1 with AC hostel and deposits (2026 fees); sponsored category about Rs 8.87 lakh.",
     "fee_band": "6-15l",
     "url": "https://www.amity.edu/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-28"
   },
   {
     "vault": 5,
@@ -68,14 +68,14 @@
     "kind": "private",
     "cambridge": "with-conditions",
     "cambridge_note": "Not named; TNEA treats it as Other Boards. Needs Maths, Physics and Chemistry with a 45% PCM average (40% reserved categories).",
-    "entry": "No entrance test. TNEA rank on Class 12 PCM marks; management quota also on Class 12 PCM marks.",
+    "entry": "No entrance test. TNEA rank on Class 12 PCM marks; management quota through the Coimbatore consortium, merit basis not published.",
     "routes": [
       "class-12-marks"
     ],
     "cost": "Management quota 2026-27: tuition Rs 1,65,000 plus hostel about Rs 63,000, about Rs 2,28,000 a year (hostel third party).",
     "fee_band": "1-3l",
     "url": "https://www.bitsathy.ac.in/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-28"
   },
   {
     "vault": 6,
@@ -85,7 +85,7 @@
     "kind": "private",
     "cambridge": "with-conditions",
     "cambridge_note": "Physics and Maths at A Level plus one listed subject, 45% aggregate (COA rule), and a NATA or JEE Main Paper 2A score.",
-    "entry": "NATA or JEE Main Paper 2A merit through KEA or COMEDK counselling; management seats by direct admission.",
+    "entry": "NATA or JEE Main Paper 2A merit through COMEDK; KEA seats need NATA plus CET registration. Management seats by direct admission.",
     "routes": [
       "other",
       "jee-main"
@@ -93,7 +93,7 @@
     "cost": "Management quota B.Arch 2026-27: INR 7,00,000 a year tuition; hostel fee not published.",
     "fee_band": "6-15l",
     "url": "https://bmsca.org/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-28"
   },
   {
     "vault": 9,
@@ -103,7 +103,7 @@
     "kind": "private",
     "cambridge": "with-conditions",
     "cambridge_note": "Not named. Needs an equivalence certificate accepted by Bharathiar University; now issued by UGC, so confirm which one.",
-    "entry": "No entrance test. Merit on Class 11 and 12 marks, then an interview for shortlisted candidates.",
+    "entry": "No entrance test. Merit on Class 12 marks; the college lists an interview, but state rules say +2 marks only. Confirm for 2027-28.",
     "routes": [
       "class-12-marks",
       "interview"
@@ -111,7 +111,7 @@
     "cost": "About INR 1,75,000 for B.Sc Computer Science Year 1 incl. hostel and food, 2026 listing (third-party figure).",
     "fee_band": "1-3l",
     "url": "https://www.grd.org/grdcs/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-28"
   },
   {
     "vault": 10,
@@ -136,8 +136,8 @@
     "where": "Bengaluru, Karnataka",
     "region": "Karnataka",
     "kind": "deemed",
-    "cambridge": "check",
-    "cambridge_note": "Not found. Only a 10+2 pass from a recognised or equivalent board; no A Level count or grade rule published.",
+    "cambridge": "with-conditions",
+    "cambridge_note": "B.Tech: 3 A Levels incl. Physics, Chemistry and Maths, 45% (40% SC/ST). Other UG: 10+2 pass from a recognised or equivalent board; no A Level rule.",
     "entry": "Own JET test, then extempore or group discussion and a personal interview; B.Tech also takes JEE Main, KCET, COMEDK.",
     "routes": [
       "own-test",
@@ -145,10 +145,10 @@
       "jee-main",
       "other"
     ],
-    "cost": "BBA Year 1 about INR 5,00,000 incl. hostel, 2027 listing (third-party figure).",
+    "cost": "BBA Year 1 about INR 5,10,000 incl. hostel, 2027 listing (third-party figure). B.Tech CSE tuition INR 3,35,000 a year (2027).",
     "fee_band": "3-6l",
     "url": "https://www.jainuniversity.ac.in/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-29"
   },
   {
     "vault": 13,
@@ -158,14 +158,14 @@
     "kind": "private",
     "cambridge": "with-conditions",
     "cambridge_note": "Not named; TNEA treats it as Other Boards. Needs Maths, Physics and Chemistry with a 45% PCM average (40% reserved categories). Check management quota.",
-    "entry": "No entrance test. TNEA rank on Class 12 PCM marks; management quota on Class 12 PCM merit.",
+    "entry": "No entrance test. TNEA rank on Class 12 PCM marks; management quota through the Coimbatore association, merit basis not published.",
     "routes": [
       "class-12-marks"
     ],
     "cost": "B.E. CSE management quota 2025-26: tuition Rs 1,65,000 plus hostel about Rs 85,000, about Rs 2,50,000 a year.",
     "fee_band": "1-3l",
     "url": "https://www.kongu.ac.in/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-29"
   },
   {
     "vault": 14,
@@ -174,15 +174,15 @@
     "region": "Tamil Nadu",
     "kind": "private",
     "cambridge": "with-conditions",
-    "cambridge_note": "TNEA treats Cambridge as Other Boards: Maths, Physics, Chemistry with 45% PCM average. Foreign route: 50% overall and in PCM.",
-    "entry": "No entrance test. TNEA rank on Class 12 PCM marks; management quota direct with the college on Class 12 PCM.",
+    "cambridge_note": "TNEA treats Cambridge as Other Boards: Maths, Physics, Chemistry with 45% PCM average. Foreign route: 50% overall and in PCM, or 45% PCM (pages differ).",
+    "entry": "No entrance test. TNEA rank on Class 12 PCM marks; management seats through the Coimbatore association, on qualifying-exam subject marks.",
     "routes": [
       "class-12-marks"
     ],
     "cost": "B.E. CSE management quota (2025 disclosure): tuition Rs 87,000 plus hostel about Rs 1,22,400, about Rs 2,09,400 a year.",
     "fee_band": "1-3l",
     "url": "https://www.kpriet.ac.in/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-29"
   },
   {
     "vault": 15,
@@ -192,7 +192,7 @@
     "kind": "private",
     "cambridge": "with-conditions",
     "cambridge_note": "At least 3 A Levels at grade C or above. Site still asks for AIU equivalence; now issued by UGC, so confirm which one.",
-    "entry": "Own online test and personality test, then a campus day with critical thinking task, statement of purpose and interview.",
+    "entry": "Own online test and personality test, then a campus day and interview. State rules say +2 marks only; confirm the 2027-28 process.",
     "routes": [
       "own-test",
       "interview"
@@ -200,7 +200,7 @@
     "cost": "About INR 2,55,000 for B.Com or BBA Year 1 incl. hostel; tuition 2025, hostel 2024-25 (third-party figure).",
     "fee_band": "1-3l",
     "url": "https://www.kclas.ac.in/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-29"
   },
   {
     "vault": 17,
@@ -216,10 +216,10 @@
       "jee-main",
       "cuet"
     ],
-    "cost": "B.Tech CSE Year 1: about INR 4,59,100 incl. hostel and mess (2026 fees, no scholarship).",
+    "cost": "B.Tech CSE Year 1: about INR 4,65,400 incl. hostel and mess (2026 programme fee, 2027-28 room rate, no scholarship).",
     "fee_band": "3-6l",
     "url": "https://www.lpu.in/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-28"
   },
   {
     "vault": 21,
@@ -228,16 +228,16 @@
     "region": "Karnataka",
     "kind": "deemed",
     "cambridge": "check",
-    "cambridge_note": "Not mentioned. Class 12 or equivalent with course subject rules; a board eligibility fee applies. Confirm with admissions.",
-    "entry": "Own online test, document shortlist, then personal interview for most B.Com, BBA and BA programmes.",
+    "cambridge_note": "Not mentioned. Class 12 or equivalent with course subject rules. Confirm with admissions.",
+    "entry": "Own MCU_UG_CAT test, compulsory for every UG programme, then interview. Weighting: Class 12 60%, test 20%, interview 20%.",
     "routes": [
       "own-test",
       "interview"
     ],
-    "cost": "BBA Year 1: about INR 2,05,000 tuition and fees for a non-Karnataka student, year not stated; hostel extra.",
+    "cost": "BBA Year 1: INR 2,31,500 programme fee for a non-Karnataka student (2027-28 pages, year not printed); hostel fee not found.",
     "fee_band": "1-3l",
     "url": "https://mccblr.edu.in/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-28"
   },
   {
     "vault": 26,
@@ -268,10 +268,10 @@
     "routes": [
       "neet"
     ],
-    "cost": "MBBS 2026-27: management quota about INR 17,14,000 a year; NRI quota about INR 29,14,000 (hostel and mess third party).",
+    "cost": "MBBS 2026-27: management quota about INR 18,17,000 a year; NRI quota about INR 30,17,000 (incl. hostel and mess).",
     "fee_band": "15-40l",
     "url": "https://psgimsr.ac.in/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-29"
   },
   {
     "vault": 29,
@@ -305,10 +305,10 @@
       "jee-main",
       "other"
     ],
-    "cost": "B.Tech CSE management quota 2026-27: INR 10,50,000 tuition and fees (per year not stated); hostel extra.",
+    "cost": "B.Tech CSE management quota 2026-27: INR 10,50,000 tuition and fees; about INR 12,69,400 with double-sharing hostel.",
     "fee_band": "6-15l",
     "url": "https://rvu.edu.in/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-29"
   },
   {
     "vault": 31,
@@ -371,14 +371,14 @@
     "kind": "private",
     "cambridge": "with-conditions",
     "cambridge_note": "Not named; HSC or equivalent with Maths, Physics and Chemistry at a 45% average (40% reserved categories).",
-    "entry": "No entrance test. TNEA rank on Class 12 PCM marks; management quota on Class 12 PCM marks.",
+    "entry": "No entrance test. TNEA rank on Class 12 PCM marks; management quota through the consortium, merit basis not published.",
     "routes": [
       "class-12-marks"
     ],
     "cost": "B.E. CSE management quota: about INR 2,65,000 a year incl. hostel; tuition per 2025 disclosure (third-party figure).",
     "fee_band": "1-3l",
     "url": "https://skcet.ac.in/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-29"
   },
   {
     "vault": 38,
@@ -387,17 +387,17 @@
     "region": "Karnataka",
     "kind": "government",
     "cambridge": "with-conditions",
-    "cambridge_note": "Five IGCSE passes incl. English and 2 or 3 A Levels at grade C or above. AIU equivalence if in doubt; now issued by UGC.",
+    "cambridge_note": "Five IGCSE passes incl. English and 2 or 3 A Levels at grade C or above (another page says 3; confirm). AIU equivalence if in doubt; now UGC.",
     "entry": "Shortlist on Class 12 marks, then interview; own SJUET test first for some programmes.",
     "routes": [
       "class-12-marks",
       "interview",
       "own-test"
     ],
-    "cost": "B.Com 2026-27, non-Karnataka student: about INR 3,26,000 first year incl. ladies' hostel and mess.",
+    "cost": "B.Com 2027-28, non-Karnataka student: about INR 3,31,150 first year incl. ladies' hostel and mess (2026-27 hostel rates).",
     "fee_band": "3-6l",
     "url": "https://www.sju.edu.in/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-29"
   },
   {
     "vault": 39,
@@ -502,10 +502,10 @@
       "class-12-marks",
       "other"
     ],
-    "cost": "About Rs 1.43 lakh in year 1 for B.E. CSE (Self Supporting) with hostel, 2025-26; regular seats cost less",
+    "cost": "About Rs 1,44,600 in year 1 for B.E. CSE (Self Supporting) with hostel, 2026-27; regular seats cost less",
     "fee_band": "1-3l",
     "url": "https://www.annauniv.edu/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-29"
   },
   {
     "vault": 46,
@@ -519,10 +519,10 @@
     "routes": [
       "neet"
     ],
-    "cost": "About Rs 68,073 a year for MBBS, 2026-27: official fee Rs 18,073 plus hostel up to Rs 50,000; mess extra (third-party figure)",
+    "cost": "About Rs 73,073 a year for MBBS, 2026-27: fee Rs 18,073, welfare fund Rs 5,000, hostel up to Rs 50,000 (third party); mess extra",
     "fee_band": "under-1l",
     "url": "https://tnmedicalselection.net/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-29"
   },
   {
     "vault": 47,
@@ -532,16 +532,16 @@
     "kind": "private",
     "cambridge": "with-conditions",
     "cambridge_note": "MBBS: Physics, Chemistry, Biology, English passed in one attempt, 50% in PCB (40% reserved), plus a Dr. M.G.R. Medical University Eligibility Certificate.",
-    "entry": "MBBS on NEET UG rank only, with CMC's own application and Tamil Nadu counselling. Nursing and allied health: CMC's own entrance test, then tests and interviews.",
+    "entry": "MBBS on NEET UG rank only, with CMC's own application and Tamil Nadu counselling. Nursing and allied health: CMC's own test; BPT and BOT expect NEET UG from 2027-28.",
     "routes": [
       "neet",
       "own-test",
       "interview"
     ],
-    "cost": "About INR 2,08,330 in the first year for MBBS with hostel, 2026-27; nursing and allied health degrees cost less",
+    "cost": "About INR 2,08,330 for MBBS Year 1 with hostel (2026-27 prospectus); INR 2,98,474 on other official figures; confirm with CMC",
     "fee_band": "1-3l",
     "url": "https://admissions.cmcvellore.ac.in/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-29"
   },
   {
     "vault": 48,
@@ -550,16 +550,16 @@
     "region": "Karnataka",
     "kind": "government",
     "cambridge": "with-conditions",
-    "cambridge_note": "BA LLB: pass in 10+2 or equivalent with at least 45% or its equivalent in grade (40% SC/ST/PwD). No subject rule stated. NLS BA (Hons) needs 55%.",
+    "cambridge_note": "BA LLB: pass in 10+2 or equivalent with at least 45% or its equivalent in grade (40% SC/ST). No subject rule stated. NLS BA (Hons) needs 55%.",
     "entry": "BA LLB (Hons): CLAT UG rank only, through Consortium counselling, no interview. NLS BA (Hons): NLSIU's own NLSAT-BA. Foreign nationals: own test plus interview.",
     "routes": [
       "other",
       "own-test"
     ],
-    "cost": "INR 4,51,000 a year for BA LLB (Hons), 2026-27: tuition and facilities plus housing with meals; one-time fees extra",
+    "cost": "About INR 5,38,000 for BA LLB (Hons) Year 1, 2027-28, incl. refundable deposits; subject to approval",
     "fee_band": "3-6l",
     "url": "https://www.nls.ac.in/admissions/ba-llb-hons/",
-    "checked": "2026-10-18"
+    "checked": "2026-11-29"
   },
   {
     "vault": 49,
@@ -573,10 +573,10 @@
     "routes": [
       "jee-main"
     ],
-    "cost": "INR 1,24,497 for the first semester of B.Arch with mess, 2025-27 notices; full-year total not published",
+    "cost": "About INR 2,01,497 for B.Arch Year 1: two semesters, hostel and mess (2026-27 notices)",
     "fee_band": "1-3l",
     "url": "https://spa.ac.in/index.php/en/academics/programs/under-graduate-programmes",
-    "checked": "2026-10-18"
+    "checked": "2026-11-29"
   },
   {
     "vault": 50,
@@ -608,10 +608,10 @@
     "routes": [
       "ucas"
     ],
-    "cost": "About £50,239 a year for BSc Computer Science, 2027 entry: tuition £39,700 plus living costs; visa and health surcharge extra",
+    "cost": "About £50,527 a year for BSc Computer Science, 2027 entry: tuition £39,700 plus living costs; visa and health surcharge extra",
     "fee_band": "over-40l",
     "url": "https://www.manchester.ac.uk/study/undergraduate/applications/how-to-apply/",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 52,
@@ -625,10 +625,10 @@
     "routes": [
       "ucas"
     ],
-    "cost": "About £44,239 a year for Computer Science BSc, 2027/28: tuition £33,700 plus living costs; visa and health surcharge extra",
+    "cost": "About £44,527 a year for Computer Science BSc, 2027/28: tuition £33,700 plus living costs; visa and health surcharge extra",
     "fee_band": "over-40l",
     "url": "https://courses.leeds.ac.uk/3260/computer-science-bsc",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 53,
@@ -638,14 +638,14 @@
     "kind": "foreign-private",
     "cambridge": "with-conditions",
     "cambridge_note": "Rules differ by programme. Example: Computer Science needs A Level pass with at least DD, plus 5 IGCSE/O Level credits including Additional Mathematics.",
-    "entry": "Direct online application; meet the programme's minimum entry rules and subject prerequisites. IELTS 5.5 or an English-medium pre-university course.",
+    "entry": "Direct online application; meet the programme's minimum entry rules and subject prerequisites. IELTS 5.0 or an English-medium pre-university course.",
     "routes": [
       "other"
     ],
-    "cost": "About RM 113,008 in year 1 for Computer Science, Feb 2027 intake: tuition, one-time fees, cheapest campus room and living",
+    "cost": "About RM 112,705 in year 1 for Computer Science, Feb 2027 intake: tuition, one-time fees, cheapest campus room and living",
     "fee_band": "15-40l",
     "url": "https://university.taylors.edu.my/en/study/how-to-apply.html",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 54,
@@ -676,10 +676,10 @@
     "routes": [
       "other"
     ],
-    "cost": "About AED 239,038 a year for Computer Science BSc: tuition AED 156,718 (Sept 2026 entry) plus official living estimate; visa extra",
+    "cost": "About AED 244,523 a year for Computer Science BSc: tuition AED 162,203 (Sept 2027 entry) plus official living estimate; visa extra",
     "fee_band": "over-40l",
     "url": "https://www.birmingham.ac.uk/dubai/study/apply/index.aspx",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 56,
@@ -693,10 +693,10 @@
     "routes": [
       "ucas"
     ],
-    "cost": "About £45,239 a year for BSc Computer Science, 2027: tuition £34,700 plus living costs; visa and health surcharge extra",
+    "cost": "About £45,527 a year for BSc Computer Science, 2027: tuition £34,700 plus living costs; visa and health surcharge extra",
     "fee_band": "over-40l",
     "url": "https://www.bristol.ac.uk/study/undergraduate/2027/computer-science/bsc-computer-science/",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 57,
@@ -763,10 +763,10 @@
       "portfolio",
       "ucas"
     ],
-    "cost": "About £30,339 a year: tuition £19,800 (2027/28) plus UK visa living figure",
+    "cost": "About £30,627 a year: tuition £19,800 (2027/28) plus UK visa living figure",
     "fee_band": "15-40l",
     "url": "https://www.uca.ac.uk/about-us/",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 62,
@@ -780,10 +780,10 @@
     "routes": [
       "class-12-marks"
     ],
-    "cost": "About S$56,480 a year: BCom tuition S$34,008 plus admin fee and living benchmark (fees rise yearly)",
-    "fee_band": "15-40l",
+    "cost": "About S$56,644 a year: BCom tuition S$34,008 plus admin fee, medical insurance and living benchmark (fees rise yearly)",
+    "fee_band": "over-40l",
     "url": "https://www.curtin.edu.sg/",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 63,
@@ -831,10 +831,10 @@
     "routes": [
       "class-12-marks"
     ],
-    "cost": "About €23,650 for Year 1: tuition €10,450 plus EPITA's Paris living figure",
+    "cost": "About €24,890 for Year 1: tuition €8,490 plus €200 charges (2027-28) and a Paris living budget",
     "fee_band": "15-40l",
     "url": "https://www.epita.fr/en/admissions/",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 67,
@@ -861,16 +861,16 @@
     "region": "Singapore",
     "kind": "foreign-private",
     "cambridge": "with-conditions",
-    "cambridge_note": "GCE A Level accepted but no grade offer; a record well above average with steady or rising results is expected",
+    "cambridge_note": "A Levels not named; ESSEC asks for a diploma equivalent to the French Baccalaureate. No grade offer; a well above average record expected. Confirm with ESSEC",
     "entry": "Online application in rounds; committee reviews the file, references and CV, then a 30-minute interview. SAT optional",
     "routes": [
       "class-12-marks",
       "interview"
     ],
-    "cost": "About €22,193 Year 1 fees (2026 intake) plus about S$21,600 living benchmark",
-    "fee_band": "15-40l",
+    "cost": "About €25,630 Year 1 fees (2027 intake) plus up to S$40,800 living benchmark, about INR 55 lakh in all",
+    "fee_band": "over-40l",
     "url": "https://www.essec.edu/en/program/global-bba-international/",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 69,
@@ -879,16 +879,16 @@
     "region": "Italy",
     "kind": "foreign-private",
     "cambridge": "with-conditions",
-    "cambridge_note": "A Levels meet the 12-year schooling rule (IGCSE alone does not); needs a Declaration of Value or CIMEA statement",
+    "cambridge_note": "At least 3 A Levels in relevant subjects; AS, IGCSE and O Levels not accepted. Needs a Declaration of Value or CIMEA statement",
     "entry": "Direct application; admission test of academic record, portfolio or set project and language, then an interview. Places limited",
     "routes": [
       "portfolio",
       "interview"
     ],
-    "cost": "About €31,170 for Year 1: flat non-EU fee €20,800 (2026-27) plus tax and visa living minimum",
+    "cost": "About €32,170 for Year 1: flat non-EU fee €21,800 (2027-28) plus regional tax and visa living minimum",
     "fee_band": "15-40l",
     "url": "https://www.ied.edu/study-in-italy/undergraduate",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 70,
@@ -904,10 +904,10 @@
       "class-12-marks",
       "lnat"
     ],
-    "cost": "About £56,661 a year: Computer Science tuition £42,900 (2027-28) plus UK visa London living figure",
+    "cost": "About £57,030 a year: Computer Science tuition £42,900 (2027-28) plus UK visa London living figure",
     "fee_band": "over-40l",
     "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/entry-requirements",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 71,
@@ -976,10 +976,10 @@
       "portfolio",
       "interview"
     ],
-    "cost": "About £45,271 a year (tuition £31,510 plus London living, Sept 2027); a Foundation year adds about £38,916",
+    "cost": "About £45,640 a year (tuition £31,510 plus London living, Sept 2027); a Foundation year adds about £39,285",
     "fee_band": "over-40l",
     "url": "https://www.arts.ac.uk/study-at-ual/apply/undergraduate",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 77,
@@ -1028,10 +1028,10 @@
     "routes": [
       "ucas"
     ],
-    "cost": "About £32,039 a year (tuition up to £21,500 plus living, 2027/28)",
+    "cost": "About £32,327 a year (tuition up to £21,500 plus living, 2027/28)",
     "fee_band": "15-40l",
     "url": "https://www.mmu.ac.uk/study/international/how-to-apply/international-undergraduate-degrees",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 82,
@@ -1040,16 +1040,16 @@
     "region": "Singapore",
     "kind": "foreign-public",
     "cambridge": "with-conditions",
-    "cambridge_note": "Good passes in 4 A Levels from one sitting (3 case by case, not for Tuition Grant). No predicted grades; results needed by 31 July.",
+    "cambridge_note": "Good passes in 4 A Levels from one sitting (3 case by case, not for Tuition Grant). No predicted grades. May/June 2027 A Level sitters not considered this cycle.",
     "entry": "Direct online application, decided on actual final results plus subject rules. Interviews for some; international Olympiad medals help.",
     "routes": [
       "class-12-marks",
       "interview"
     ],
-    "cost": "About S$59,800 a year (Engineering non-subsidised tuition plus living, AY2026/27); S$40,600 with Tuition Grant",
+    "cost": "About S$68,320 a year (Engineering non-subsidised tuition, living and hall; AY2026/27 fees); S$49,120 with Tuition Grant",
     "fee_band": "over-40l",
     "url": "https://www.ntu.edu.sg/admissions/undergraduate/admission-guide/international-qualifications/uk-a-level-certificates-cambridge-pre-u",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 83,
@@ -1082,10 +1082,10 @@
     "routes": [
       "ucas"
     ],
-    "cost": "About £43,489 a year (Band 3 tuition £32,950 plus living, 2027/28)",
+    "cost": "About £43,777 a year (Band 3 tuition £32,950 plus living, 2027/28)",
     "fee_band": "over-40l",
     "url": "https://www.bath.ac.uk/guides/applying-for-an-undergraduate-course/",
-    "checked": "2026-10-18"
+    "checked": "2026-12-02"
   },
   {
     "vault": 86,
@@ -1115,16 +1115,17 @@
     "kind": "private",
     "cambridge": "check",
     "cambridge_note": "Class 12 pass in any stream; no Cambridge rule and no equivalence rule stated. Confirm with the admissions office.",
-    "entry": "Own entrance test (written test plus online interview with portfolio review). International applicants: interview and portfolio only.",
+    "entry": "Own entrance test (written test plus online interview with portfolio review); a valid CUET percentile may give direct admission. International: interview and portfolio.",
     "routes": [
       "own-test",
       "interview",
-      "portfolio"
+      "portfolio",
+      "cuet"
     ],
     "cost": "Up to ₹7.88 lakh a year, tuition only (BDes Fashion Design, 2026-27), plus ₹85,000 one-time fee",
     "fee_band": "6-15l",
     "url": "https://www.pearlacademy.com/admission",
-    "checked": "2026-10-31"
+    "checked": "2026-11-29"
   },
   {
     "vault": 88,
@@ -1178,10 +1179,10 @@
     "routes": [
       "class-12-marks"
     ],
-    "cost": "About INR 2,01,000 for B.Sc Year 1: tuition (2026-27) plus single AC hostel (2024-25 rate) (third-party figure)",
+    "cost": "About INR 2,31,000 for B.Sc Year 1: tuition (2026-27, third party) plus single AC hostel (2026-27, official)",
     "fee_band": "1-3l",
     "url": "https://drngpasc.ac.in/index.php",
-    "checked": "2026-10-31"
+    "checked": "2026-11-29"
   },
   {
     "vault": 91,
@@ -1190,15 +1191,15 @@
     "region": "Tamil Nadu",
     "kind": "private",
     "cambridge": "check",
-    "cambridge_note": "Cambridge not named; 10+2 or equivalent with programme subjects. Needs a Bharathiar University eligibility certificate and equivalence (now issued by UGC).",
+    "cambridge_note": "Cambridge not named; 10+2 or equivalent with programme subjects. A Bharathiar eligibility certificate may be insisted on, and equivalence (now issued by UGC).",
     "entry": "No entrance test. Merit on Class 12 marks and government criteria, then counselling; apply online or on campus.",
     "routes": [
       "class-12-marks"
     ],
-    "cost": "Fees not published; ask the admissions office",
-    "fee_band": "unknown",
+    "cost": "About INR 1,30,000 for BBA Year 1: tuition plus hostel (2025-26, official); university fees extra",
+    "fee_band": "1-3l",
     "url": "https://www.kasc.ac.in/admission/",
-    "checked": "2026-10-31"
+    "checked": "2026-11-29"
   },
   {
     "vault": 92,
@@ -1226,14 +1227,15 @@
     "kind": "private",
     "cambridge": "with-conditions",
     "cambridge_note": "At least 3 A Levels at grade C or better; programme subjects apply (Accountancy for B.Com and BBA). Equivalence certificate (now issued by UGC) asked for.",
-    "entry": "No entrance test for UG. Admission on Class 12 marks in the relevant subjects (third party).",
+    "entry": "No national test. Selection after the college's own online test (no name or date published) and Class 12 marks in the relevant subjects.",
     "routes": [
-      "class-12-marks"
+      "class-12-marks",
+      "own-test"
     ],
-    "cost": "INR 1,30,000 Year 1 tuition for B.Com (General) at the non-Karnataka rate (2026-27); hostel fee not published",
+    "cost": "INR 1,40,000 Year 1 tuition for B.Com (General) at the non-Karnataka rate (2027-28); hostel fee not published",
     "fee_band": "1-3l",
     "url": "https://msrcasc.edu.in/ug-landing-page",
-    "checked": "2026-10-31"
+    "checked": "2026-11-29"
   },
   {
     "vault": 94,
@@ -1296,15 +1298,17 @@
     "kind": "deemed",
     "cambridge": "check",
     "cambridge_note": "Cambridge not named; 10+2 or equivalent with 45%. Expect a VMRF eligibility certificate and an equivalence certificate (now issued by UGC).",
-    "entry": "Own online test (VLAT) plus Class 12 marks, then counselling. CLAT, AILET, LSAT-India or CUET accepted only in exceptional cases.",
+    "entry": "Own online test (VLAT) plus Class 12 marks, then counselling. CUET, CLAT, LSAT, AILET or MHCET scores also considered; confirm in writing.",
     "routes": [
       "own-test",
-      "class-12-marks"
+      "class-12-marks",
+      "cuet",
+      "other"
     ],
-    "cost": "About INR 2,00,000 a year tuition for B.A. LL.B. (Hons) (2025 listing); hostel fee not published (third-party figure)",
+    "cost": "INR 1,80,000 a year tuition for B.A. LL.B. (Hons) (2026-27, official); hostel fee not published",
     "fee_band": "1-3l",
     "url": "https://admissions.vmls.edu.in/",
-    "checked": "2026-11-04"
+    "checked": "2026-11-29"
   },
   {
     "vault": 99,
@@ -1314,14 +1318,14 @@
     "kind": "private",
     "cambridge": "check",
     "cambridge_note": "Not named. NMC rule: Physics, Chemistry, Biology and English, 50% in PCB. The eligibility or equivalence certificate depends on the counselling route.",
-    "entry": "NEET UG, then counselling. The 2026-27 route (MCC deemed or Tamil Nadu state) is unclear; confirm with the college.",
+    "entry": "NEET UG, then counselling: in 2026-27 the seats went through MCC deemed university counselling. 2027-28 route not published; confirm with the college.",
     "routes": [
       "neet"
     ],
     "cost": "About INR 26,25,000 for MBBS Year 1, management seat: tuition, AC hostel and one-time fees (college page, undated)",
     "fee_band": "15-40l",
     "url": "https://dsimsh.org/admissions/",
-    "checked": "2026-11-04"
+    "checked": "2026-11-29"
   },
   {
     "vault": 102,
@@ -1368,7 +1372,7 @@
     "kind": "deemed",
     "cambridge": "with-conditions",
     "cambridge_note": "No equivalence certificate needed for Cambridge. B.Tech needs 60% with Maths and Physics in a single sitting; must be under 19 on 1 August.",
-    "entry": "B.Tech: JEE Main percentile (Phase I), or JEE Main plus Class 12 or Class 12 alone (Phase II). Law: CLAT. Other UG: marks plus CUET.",
+    "entry": "B.Tech: half the seats on JEE Main plus Class 12, half on Class 12 alone (JEE not mandatory). Law: CLAT. Other UG: marks plus CUET.",
     "routes": [
       "jee-main",
       "class-12-marks",
@@ -1378,7 +1382,7 @@
     "cost": "About INR 3,02,000 for B.Tech Year 1: tuition and fees, shared AC hostel and mess (2026-27)",
     "fee_band": "3-6l",
     "url": "https://www.sastra.edu/admissions/ug-pg.html",
-    "checked": "2026-11-04"
+    "checked": "2026-11-29"
   },
   {
     "vault": 105,
@@ -1516,10 +1520,10 @@
       "jee-main",
       "jee-advanced"
     ],
-    "cost": "About INR 3,46,000 for B.Tech Year 1 incl. hostel and mess (2025 entry; hostel part is a third-party figure)",
+    "cost": "About INR 4,00,000 for B.Tech Year 1 incl. new-hostel single AC room and mess (2025 entry fees; hostel part third party)",
     "fee_band": "3-6l",
     "url": "https://home.iitd.ac.in/ug-admissions.php",
-    "checked": "2026-11-04"
+    "checked": "2026-11-29"
   },
   {
     "vault": 113,
@@ -1545,7 +1549,7 @@
     "region": "Karnataka",
     "kind": "deemed",
     "cambridge": "check",
-    "cambridge_note": "Not named, but international-board students in India have their own fee category. 40% aggregate; confirm documents needed.",
+    "cambridge_note": "Not named; international-board students have their own fee category. 40% aggregate; some Allied Health courses need 50 to 55%. Confirm documents.",
     "entry": "Online application, then the university's own entrance test or interview. No national test.",
     "routes": [
       "own-test",
@@ -1554,7 +1558,7 @@
     "cost": "About INR 3,61,000 for B.Com (ACCA) Year 1 incl. hostel (2027-28; hostel part is a third-party figure)",
     "fee_band": "3-6l",
     "url": "https://www.kristujayanti.edu.in/admission",
-    "checked": "2026-11-04"
+    "checked": "2026-11-29"
   },
   {
     "vault": 115,
@@ -1563,7 +1567,7 @@
     "region": "Chhattisgarh",
     "kind": "national-institute",
     "cambridge": "with-conditions",
-    "cambridge_note": "GCE A Level accepted through JoSAA; 75% in Class 12 or top 20 percentile of the board. B.Arch needs Maths.",
+    "cambridge_note": "GCE A Level accepted through JoSAA; 75% in Class 12 or top 20 percentile of the board. B.Arch needs Physics, Chemistry and Maths.",
     "entry": "JEE Main (Paper 1 for B.Tech, Paper 2 for B.Arch); seats through JoSAA and CSAB. No interview.",
     "routes": [
       "jee-main"
@@ -1571,7 +1575,7 @@
     "cost": "About INR 2,42,000 for B.Tech/B.Arch Year 1 incl. hostel and mess advance (2026-27)",
     "fee_band": "1-3l",
     "url": "https://nitrr.ac.in/admission.php",
-    "checked": "2026-11-04"
+    "checked": "2026-11-30"
   },
   {
     "vault": 116,
@@ -1652,17 +1656,16 @@
     "region": "Tamil Nadu",
     "kind": "deemed",
     "cambridge": "check",
-    "cambridge_note": "Not named; 10+2 or equivalent with Maths and Physics. Expect to be asked for an equivalence certificate (now issued by UGC).",
-    "entry": "Own SAEEE test (JEE Main accepted, third party), then rank-based counselling. B.Arch: NATA.",
+    "cambridge_note": "Not named. 10+2 first class with Maths and Physics; Class 10 (2024 or later) 60%; born on or after 1 Jan 2007; any arrears make you ineligible.",
+    "entry": "Admission solely on own SAEEE 2027 (apply 19 Nov 2026 to 24 Apr 2027); B.Arch adds NATA. NRI and foreign-origin candidates need not sit SAEEE.",
     "routes": [
       "own-test",
-      "jee-main",
       "other"
     ],
     "cost": "About INR 6,75,000 for B.E. CSE Year 1 incl. hostel, 2026-27 (third-party figure)",
     "fee_band": "6-15l",
     "url": "https://www.sathyabama.ac.in/admissions",
-    "checked": "2026-11-04"
+    "checked": "2026-12-01"
   },
   {
     "vault": 123,
@@ -1691,7 +1694,7 @@
     "kind": "private",
     "cambridge": "with-conditions",
     "cambridge_note": "University of Madras eligibility certificate needed for boards other than TN HSC, CBSE and ISC.",
-    "entry": "Online application on Class 12 merit; Visual Communication and Electronic Media add a test, portfolio and interview.",
+    "entry": "Online application on Class 12 merit; Visual Communication adds a test, portfolio and interview; Electronic Media a test and interview.",
     "routes": [
       "class-12-marks",
       "own-test",
@@ -1701,7 +1704,7 @@
     "cost": "About INR 69,000 tuition for B.Com (Hons) Year 1, 2026 listing; no college hostel (third-party figure)",
     "fee_band": "under-1l",
     "url": "https://mopvc.edu.in/",
-    "checked": "2026-11-04"
+    "checked": "2026-12-01"
   },
   {
     "vault": 125,
@@ -1716,10 +1719,10 @@
       "other",
       "jee-main"
     ],
-    "cost": "About INR 4,42,000 for B.E. CSE Year 1 on COMEDK fee incl. hostel (2025-26; hostel part is a third-party figure)",
-    "fee_band": "3-6l",
+    "cost": "About INR 6,27,000 for B.E. CSE Year 1 on COMEDK fee incl. single-room hostel (2026-27); about INR 4,22,000 sharing four",
+    "fee_band": "6-15l",
     "url": "https://www.acharya.ac.in/admissions.html",
-    "checked": "2026-11-15"
+    "checked": "2026-12-01"
   },
   {
     "vault": 126,
@@ -1798,7 +1801,7 @@
     "kind": "private",
     "cambridge": "with-conditions",
     "cambridge_note": "UGC equivalence and VTU eligibility certificates needed. Physics and Maths plus one subject, 45%; management seats need 60% in each of PCM.",
-    "entry": "NATA or JEE Main Paper 2 score; seats through COMEDK, KEA (Karnataka only) or the management quota.",
+    "entry": "NATA or JEE Main Paper 2 score for COMEDK and management seats; KEA seats (Karnataka only) need NATA.",
     "routes": [
       "other",
       "jee-main"
@@ -1806,7 +1809,7 @@
     "cost": "About INR 8,72,500 for B.Arch management quota Year 1 incl. hostel and mess (2026-27)",
     "fee_band": "6-15l",
     "url": "https://rvca.edu.in/admission/",
-    "checked": "2026-11-15"
+    "checked": "2026-12-01"
   },
   {
     "vault": 134,
@@ -1815,17 +1818,17 @@
     "region": "Tamil Nadu",
     "kind": "deemed",
     "cambridge": "check",
-    "cambridge_note": "No Cambridge rule; B.Arch needs Physics and Maths plus one listed subject, 45%. Ask SIMATS about an equivalence certificate.",
+    "cambridge_note": "No Cambridge rule; SIMATS asks Physics, Chemistry and Maths with 50% in PCM and 50% overall for B.Arch. Ask SIMATS about an equivalence certificate.",
     "entry": "Direct admission by SIMATS. B.Arch: NATA or JEE Main Paper 2A plus Class 12 marks; B.Des and B.Sc on merit.",
     "routes": [
       "other",
       "jee-main",
       "class-12-marks"
     ],
-    "cost": "About INR 4,40,000 for B.Arch Year 1 incl. hostel and mess, 2026-27 (third-party figure)",
+    "cost": "About INR 4,00,000 for B.Arch Year 1 incl. hostel and mess (fee year not stated; hostel third party)",
     "fee_band": "3-6l",
     "url": "https://scad.saveetha.com/admission-page",
-    "checked": "2026-11-15"
+    "checked": "2026-12-01"
   },
   {
     "vault": 135,
@@ -1841,9 +1844,9 @@
       "portfolio",
       "interview"
     ],
-    "cost": "About INR 6,80,000 for B.Des Year 1 incl. admission, software and meal plan; hostel extra (2026-27)",
+    "cost": "About INR 7,09,750 for B.Des Year 1 incl. admission, software and meal plan; hostel extra (fee year not stated)",
     "fee_band": "6-15l",
     "url": "https://www.udit.edu.in/admissions/",
-    "checked": "2026-11-15"
+    "checked": "2026-12-01"
   }
 ]

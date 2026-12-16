@@ -13,6 +13,8 @@ tags_audience: [parents]
 countries: [india]
 parent_summary: "A long-established engineering college in Coimbatore, filled mainly through TNEA on Class 12 Maths, Physics and Chemistry marks. There is no entrance exam. A government-quota seat cost roughly ₹25,000 to ₹92,000 a year in tuition in 2025-26, depending on the branch, plus about ₹1 lakh for the hostel. Cambridge students can apply, but should plan for marks, not just grades."
 official_links:
+  - label: "PSG Tech Mandatory Disclosure 2025-26 (Official, PDF)"
+    url: "https://psgtech.edu/files/general/Mandatory%20Disclosure.pdf"
   - label: "PSG College of Technology (Official)"
     url: "https://www.psgtech.edu/"
   - label: "PSG Tech Admission Procedure (Official)"
@@ -38,7 +40,7 @@ glance:
   fee_band: under-1l
   watch: "Grades alone can cost a Cambridge student marks. Get a marks statement, and check whether the seat is aided or self-supporting."
 author: "Madan Kumar PC"
-last_checked: 2026-11-15
+last_checked: 2026-12-16
 status: published
 published_date: 2026-11-15
 ---
@@ -110,7 +112,7 @@ TNEA also lets OCI or PIO cardholders who are Tamil Nadu natives apply under the
 - **There is no entrance exam.** Class 12 marks in Mathematics, Physics and Chemistry decide everything. Mathematics carries half the score.
 - **Grades alone can cost a Cambridge student marks.** Get a marks statement, not just grades, so TNEA does not count the bottom of each grade band.
 - **Aided or self-supporting?** The fee gap is large, even for the same branch. Read the seat type on the allotment.
-- **Management quota.** PSG's own site does not describe one for B.E. and B.Tech. Treat any agent or website that offers one with care, and ask the college directly.
+- **Management quota.** PSG's own [Mandatory Disclosure](https://psgtech.edu/files/general/Mandatory%20Disclosure.pdf) (2025-26) confirms management quota seats for B.E. and B.Tech. They are allotted through the Consortium of Self Financing Professional Colleges in Tamil Nadu and ranked on Mathematics, Physics and Chemistry marks; 405 students were admitted this way in 2025-26, plus 50 through the CIWGC and foreign national routes. PSG does not publish the fee for these seats; third-party sites put it at about ₹5.6 to 5.8 lakh a year. Apply through the Consortium, never through an agent.
 - **Exchange, not twinning.** We found no official "2+2" degree with a university abroad. Ask the college what exchange options run now.
 
 ## Talk to me
