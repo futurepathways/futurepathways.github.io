@@ -7,6 +7,8 @@ import Footer from '../components/Footer.astro';
 interface Props {
   title: string; // page title; the site name is added automatically
   description?: string;
+  /** Comma-separated search keywords for the page's meta keywords tag (home page). */
+  keywords?: string;
   /** Absolute or site-relative path to the preview image (PRD 6.8). */
   image?: string;
   /** Set true on pages that search engines must not list (PRD 5.4). */
@@ -21,6 +23,7 @@ interface Props {
 const {
   title,
   description = site.tagline,
+  keywords,
   image = '/images/preview-default.png',
   noindex = false,
   type = 'website',
@@ -42,6 +45,7 @@ const imageUrl = new URL(image, Astro.site);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    {keywords && <meta name="keywords" content={keywords} />}
     <link rel="canonical" href={canonical} />
     <link rel="alternate" type="application/rss+xml" title={`${site.name}: all posts`} href={new URL('/rss.xml', Astro.site)} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
