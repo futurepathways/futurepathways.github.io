@@ -19,6 +19,11 @@ export const site = {
   // Search Console / Bing Webmaster verification codes: paste only the content="..." value.
   googleVerification: '',
   bingVerification: '',
+  // Part B, PRD-ShortLinks-and-Support (16 Dec 2026). Both are public values, safe in the repo; never put a key secret here.
+  // Razorpay Payment Button ID ("pl_..."), from a live-mode button where the payer chooses the amount. Empty = placeholder.
+  razorpayButtonId: '',
+  // Web3Forms access key for the "Share an update" form (public by design). Empty = the form shows "not active yet".
+  web3formsKey: '00102c06-02e5-498f-a8df-92f5e91b1403', // same key as the portfolio contact form (Madan, 16 Dec 2026)
 } as const;
 
 export type CategoryKey = 'careers' | 'opportunities' | 'courses' | 'countries' | 'universities';
@@ -95,6 +100,11 @@ export const mainNav: NavItem[] = [
   { label: 'For Parents', path: '/parents/' },
   { label: 'Start here', path: '/start/' },
   { label: 'About', path: '/about/' },
+];
+// Part B links (16 Dec 2026): in the top bar on desktop, at the end of the menu panel on phones, so the menu row stays one line.
+export const extraNav: NavItem[] = [
+  { label: 'Share an update', path: '/share/' },
+  { label: 'Support', path: '/support/' },
 ];
 // "Browse all tags" now lives in the footer and on every tag chip, so the menu stays on one row.
 

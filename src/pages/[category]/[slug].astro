@@ -442,6 +442,9 @@ if (faq.length) {
           </a>
           <button type="button" class="btn btn--outline" data-ig-share title="Share on Instagram (DM or Story)">Share on Instagram</button>
         </div>
+        <p class="report-wrong" data-pagefind-ignore>
+          Spotted a wrong or changed date? <a href={`/share/?type=correction&page=${encodeURIComponent(post.title)}`}>Report a wrong date</a>
+        </p>
 
         {
           related.length > 0 && (
@@ -905,6 +908,11 @@ if (faq.length) {
   }
   .image-credit {
     font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+  .report-wrong {
+    margin: 0.8rem 0 0;
+    font-size: 0.92rem;
     color: var(--text-muted);
   }
 </style>

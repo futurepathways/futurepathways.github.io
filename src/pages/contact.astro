@@ -1,0 +1,24 @@
+---
+// Contact (PRD-ShortLinks-and-Support Part B, B4; FPC-237).
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../config/site';
+---
+
+<Base title="Contact" description="How to reach Madan Kumar PC, who runs Future Pathways.">
+  <div class="container section">
+    <div class="prose">
+      <h1>Contact</h1>
+      <p>{site.name} is run by {site.ownerName}, a {site.ownerTitle} in Tamil Nadu, India.</p>
+      <ul>
+        <li><strong>Email:</strong> <a href={`mailto:${site.contactEmail}`}><Icon name="mail" size={16} /> {site.contactEmail}</a></li>
+        <li><strong>Contact form:</strong> <a href={site.contactUrl}>on my portfolio site</a></li>
+        <li>
+          <strong>A deadline, opportunity or correction for this site:</strong> use <a href="/share/">Share an update</a>.
+        </li>
+        <li><strong>A question about a contribution or refund:</strong> email me with the payment date and amount.</li>
+      </ul>
+      <p>I reply within 3 working days.</p>
+    </div>
+  </div>
+</Base>

@@ -17,6 +17,9 @@ Future Pathways (https://futurepathways.github.io) is Madan Kumar PC's own guida
 
 ## Rules
 
+- Time: before any time-of-day reference, run `TZ="Asia/Kolkata" date`. Never guess the time.
+- Support page (`/support/`): say "support" or "contribution", never "donate" or "donation", anywhere in the feature. The Razorpay Payment Button ID (`razorpayButtonId`) and the Web3Forms key (`web3formsKey`) in `src/config/site.ts` are public values; never put a key secret in the repo.
+- Reader entries (`/share/`): nothing sent through "Share an update" goes on the site unless Madan asks for it, and only after the usual official-page check. A contributor's name is added to `src/data/contributors.json` (name to show, month as YYYY-MM, what they shared) only when their mail says "Credit: yes". Never show an email address.
 - Plain, friendly English a Grade 6 student and parent can follow. First person is fine; the site is written by one person. Gloss jargon on first use.
 - Nothing specific to one school. Tamil Nadu examples are welcome. No private information in any post, even a draft (the repository is public).
 - Every fee, salary, cut-off and deadline is approximate, with a year and an official link.

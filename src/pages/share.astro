@@ -1,0 +1,317 @@
+---
+// "Share an update" (PRD-ShortLinks-and-Support Part B, B6; FPC-237, 16 Dec 2026). Readers send a deadline,
+// opportunity or correction; Web3Forms emails it to Madan. Nothing reaches the site until Madan checks it and asks for it.
+// Public credit only when the reader ticks the box; names come from src/data/contributors.json; emails are never shown.
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+import contributors from '../data/contributors.json';
+
+const key = site.web3formsKey;
+const people = (contributors as { name: string; month: string; shared: string }[])
+  .slice()
+  .sort((a, b) => b.month.localeCompare(a.month));
+const monthLabel = (m: string) => {
+  const [y, mo] = m.split('-');
+  return `${['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][+mo - 1]} ${y}`;
+};
+const kinds = [
+  'Competition',
+  'Scholarship',
+  'Summer programme',
+  'University deadline',
+  'Internship or course',
+  'Correction to something on this site',
+  'Other',
+];
+---
+
+<Base title="Share an update" description="Know a competition, scholarship, programme or deadline students in India should hear about, or spotted a date that has changed? Send it here.">
+  <div class="container section">
+    <div class="prose share">
+      <h1>Share an update</h1>
+      <p class="lead">
+        Know a competition, scholarship, programme or deadline that students in India should hear about? Spotted a date
+        that has changed? Send it here. Every entry is checked against the official source before it goes on the site.
+      </p>
+
+      {
+        !key && (
+          <p class="form-off" role="status">
+            <strong>This form is not active yet.</strong> Until it is, please send updates through the <a href={site.contactUrl}>contact page</a>.
+          </p>
+        )
+      }
+
+      <form
+        class="share-form"
+        action="https://api.web3forms.com/submit"
+        method="POST"
+        data-share-form
+        data-active={key ? 'yes' : 'no'}
+      >
+        <input type="hidden" name="access_key" value={key || 'NOT-SET'} />
+        <input type="hidden" name="subject" value="[FP update] New reader update" data-subject />
+        <input type="hidden" name="from_name" value="Future Pathways: Share an update" />
+        <input type="hidden" name="redirect" value={new URL('/share/?sent=1', Astro.site).toString()} />
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+        <label class="f">
+          <span class="lbl">What are you sharing? <span class="req">*</span></span>
+          <select name="What" required data-kind>
+            <option value="">Choose one</option>
+            {kinds.map((k) => <option value={k}>{k}</option>)}
+          </select>
+        </label>
+
+        <label class="f">
+          <span class="lbl">Name of the opportunity <span class="req">*</span></span>
+          <input name="Name of the opportunity" required maxlength="200" data-oppname />
+        </label>
+
+        <label class="f">
+          <span class="lbl">Official link <span class="req">*</span></span>
+          <input name="Official link" type="url" required pattern="https?://.+" placeholder="https://" inputmode="url" />
+          <span class="hint">I need this to check the entry. It must start with http:// or https://.</span>
+        </label>
+
+        <label class="f" data-correction-field hidden>
+          <span class="lbl">Which page is wrong?</span>
+          <input name="Page with the mistake" maxlength="300" data-page />
+        </label>
+
+        <label class="f">
+          <span class="lbl">Deadline or key date</span>
+          <input name="Deadline or key date" maxlength="120" placeholder="For example 31 January 2027, or not announced yet" />
+        </label>
+
+        <label class="f">
+          <span class="lbl">Who can apply</span>
+          <input name="Who can apply" maxlength="200" placeholder="For example Classes 9 to 12, age 14 to 18, students in India" />
+        </label>
+
+        <label class="f">
+          <span class="lbl">Details</span>
+          <textarea name="Details" rows="5" maxlength="3000"></textarea>
+        </label>
+
+        <fieldset class="f about-you">
+          <legend>About you (optional)</legend>
+          <p class="hint">
+            Your name and email are used only to reply if I have a question. Your name is shown on the site only if you
+            tick the box below. Email addresses are never shown.
+          </p>
+          <label class="f">
+            <span class="lbl">Your name</span>
+            <input name="name" maxlength="100" autocomplete="name" />
+          </label>
+          <label class="f">
+            <span class="lbl">Your email</span>
+            <input name="email" type="email" maxlength="200" autocomplete="email" />
+          </label>
+          <label class="f">
+            <span class="lbl">I am a</span>
+            <select name="I am a">
+              <option value="">Prefer not to say</option>
+              <option>Student</option>
+              <option>Parent</option>
+              <option>Teacher or counsellor</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label class="check">
+            <input type="checkbox" name="Credit" value="yes" data-credit />
+            <span>If my update is added, you may thank me by name on this site.</span>
+          </label>
+          <label class="f" data-credit-field hidden>
+            <span class="lbl">Name to show <span class="req">*</span></span>
+            <input name="Name to show" maxlength="60" data-credit-name />
+            <span class="hint">Write it the way you want it shown. A first name or initials is fine.</span>
+          </label>
+        </fieldset>
+
+        <button type="submit" class="btn" data-submit disabled={!key}>Send update</button>
+        <p class="form-msg" data-msg role="alert" hidden></p>
+      </form>
+
+      <div class="thanks" data-thanks hidden tabindex="-1">
+        <h2>Thank you</h2>
+        <p>Your update has reached Madan. He checks each one before adding it.</p>
+        <p><a href="/share/">Share another update</a></p>
+      </div>
+
+      {
+        people.length > 0 && (
+          <section class="contributors" aria-labelledby="contrib-h">
+            <h2 id="contrib-h">Thank you to our contributors</h2>
+            <ul>
+              {people.map((p) => (
+                <li>
+                  <strong>{p.name}</strong> · {monthLabel(p.month)} · {p.shared}
+                </li>
+              ))}
+            </ul>
+            <p class="hint">Want your name removed? Write to us through this form.</p>
+          </section>
+        )
+      }
+    </div>
+  </div>
+</Base>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-share-form]')!;
+  const kind = form.querySelector<HTMLSelectElement>('[data-kind]')!;
+  const corr = form.querySelector<HTMLElement>('[data-correction-field]')!;
+  const page = form.querySelector<HTMLInputElement>('[data-page]')!;
+  const credit = form.querySelector<HTMLInputElement>('[data-credit]')!;
+  const creditField = form.querySelector<HTMLElement>('[data-credit-field]')!;
+  const creditName = form.querySelector<HTMLInputElement>('[data-credit-name]')!;
+  const msg = form.querySelector<HTMLElement>('[data-msg]')!;
+  const submit = form.querySelector<HTMLButtonElement>('[data-submit]')!;
+  const thanks = document.querySelector<HTMLElement>('[data-thanks]')!;
+  const CORRECTION = 'Correction to something on this site';
+
+  const sync = () => {
+    corr.hidden = kind.value !== CORRECTION;
+    creditField.hidden = !credit.checked;
+    creditName.required = credit.checked;
+  };
+  kind.addEventListener('change', sync);
+  credit.addEventListener('change', sync);
+
+  // Arriving from a "Report a wrong date" link: ?type=correction&page=<post title>
+  const params = new URLSearchParams(location.search);
+  if (params.get('type') === 'correction') kind.value = CORRECTION;
+  if (params.get('page')) page.value = params.get('page')!.slice(0, 300);
+  sync();
+
+  const showThanks = () => {
+    form.hidden = true;
+    thanks.hidden = false;
+    thanks.focus();
+  };
+  if (params.get('sent') === '1') showThanks();
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    msg.hidden = true;
+    if (form.dataset.active !== 'yes') return;
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    const data = new FormData(form);
+    const what = String(data.get('What') || 'Update');
+    const name = String(data.get('Name of the opportunity') || '').trim();
+    data.set('subject', `[FP update] ${what}: ${name}`.slice(0, 200));
+    data.set('Credit', credit.checked ? `yes, show as "${creditName.value.trim()}"` : 'no');
+    if (!credit.checked) data.delete('Name to show');
+    data.delete('redirect');
+    submit.disabled = true;
+    submit.textContent = 'Sending…';
+    try {
+      const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || !j.success) throw new Error(j.message || String(r.status));
+      showThanks();
+    } catch {
+      msg.textContent = 'Sorry, that did not send. Your answers are still here: please try again in a moment.';
+      msg.hidden = false;
+    }
+    submit.disabled = false;
+    submit.textContent = 'Send update';
+  });
+</script>
+
+<style>
+  .share .lead {
+    font-size: 1.08rem;
+  }
+  .form-off {
+    padding: 0.8rem 1rem;
+    border: 1px dashed var(--border);
+    border-radius: var(--radius-sm);
+  }
+  .share-form {
+    display: grid;
+    gap: 1rem;
+    max-width: 640px;
+    margin-top: 1.2rem;
+  }
+  .f {
+    display: grid;
+    gap: 0.3rem;
+  }
+  .f[hidden] {
+    display: none;
+  }
+  .lbl {
+    font-weight: 600;
+  }
+  .req {
+    color: var(--gold);
+  }
+  .hint {
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    margin: 0;
+  }
+  .share-form input,
+  .share-form select,
+  .share-form textarea {
+    font: inherit;
+    color: var(--text);
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 0.55rem 0.7rem;
+    min-height: 44px;
+    width: 100%;
+  }
+  .about-you {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.9rem 1rem 1rem;
+    gap: 0.8rem;
+  }
+  .about-you legend {
+    font-weight: 700;
+    padding: 0 0.3rem;
+  }
+  .check {
+    display: flex;
+    gap: 0.6rem;
+    align-items: flex-start;
+  }
+  .share-form .check input {
+    width: 20px;
+    min-height: 20px;
+    margin-top: 0.2rem;
+    accent-color: var(--blue);
+  }
+  .hp {
+    position: absolute;
+    left: -9999px;
+  }
+  .share-form button[disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  .form-msg {
+    color: #ff8a80;
+    margin: 0;
+  }
+  .thanks {
+    margin-top: 1.4rem;
+    padding: 1rem 1.2rem;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--gold);
+    border-radius: var(--radius);
+  }
+  .contributors {
+    margin-top: 2.4rem;
+  }
+  .contributors ul {
+    padding-left: 1.2rem;
+  }
+</style>

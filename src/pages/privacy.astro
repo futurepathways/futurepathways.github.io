@@ -1,0 +1,49 @@
+---
+// Short, plain privacy note (PRD-ShortLinks-and-Support Part B, B4 and B6; FPC-237). Wording shown to Madan first.
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+---
+
+<Base title="Privacy" description="What Future Pathways collects, why, and what it never does.">
+  <div class="container section">
+    <div class="prose">
+      <h1>Privacy</h1>
+      <p class="muted">Last updated 16 December 2026</p>
+      <p>{site.name} is run by {site.ownerName}. This page explains, in plain words, what the site collects.</p>
+      <h2>Reading the site</h2>
+      <ul>
+        <li>You do not need an account. There are no ads and no tracking cookies.</li>
+        <li>
+          I count visits with GoatCounter, which records page views without cookies and without identifying you.
+        </li>
+        <li>
+          Your saved posts and your light or dark theme choice are stored only in your own browser. I cannot see them.
+        </li>
+      </ul>
+      <h2>Share an update</h2>
+      <ul>
+        <li>
+          The form is sent to my email through Web3Forms. Your name and email are optional and are used only to reply if
+          I have a question.
+        </li>
+        <li>
+          A name is shown on the site only if you tick the box to be thanked by name, and then only the name you write
+          for that purpose, with the month. Email addresses are never shown. To have your name removed, write to me
+          through the same form.
+        </li>
+      </ul>
+      <h2>Contributions</h2>
+      <ul>
+        <li>
+          Payments on the <a href="/support/">Support this site</a> page are handled by Razorpay. Your card, UPI or bank
+          details go to Razorpay, not to me. I see the amount, the date and the contact details you give Razorpay.
+        </li>
+      </ul>
+      <h2>What I never do</h2>
+      <ul>
+        <li>I never sell or share your details with anyone, and I never add you to a mailing list without asking.</li>
+      </ul>
+      <p>Questions or a request to delete your details: see the <a href="/contact/">contact</a> page.</p>
+    </div>
+  </div>
+</Base>

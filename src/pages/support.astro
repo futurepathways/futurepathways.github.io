@@ -1,0 +1,87 @@
+---
+// "Support this site" (PRD-ShortLinks-and-Support Part B, B2; FPC-237, 16 Dec 2026). Wording rule: "support" and
+// "contribution" only. The Razorpay Payment Button ID is public; it lives in src/config/site.ts (razorpayButtonId).
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+const buttonId = site.razorpayButtonId;
+---
+
+<Base title="Support this site" description="Future Pathways is free. If it has helped you or your child, you can chip in any amount you choose.">
+  <div class="container section">
+    <div class="prose support">
+      <h1>Support this site</h1>
+      <p class="lead">
+        {site.name} is a free resource of deadlines, competitions, scholarships and university guides for students in
+        India and their parents. I keep it up to date myself.
+      </p>
+
+      <h2>Why support</h2>
+      <p>
+        Every date on this site is checked on the organiser's own page before it goes up, and checked again every
+        month. That takes time. If the site has helped you or your child, you can chip in any amount you choose. It
+        keeps the site free and ad-free for everyone.
+      </p>
+
+      <div class="pay-box">
+        {
+          buttonId ? (
+            <form class="pay-form">
+              <script is:inline src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id={buttonId} async></script>
+            </form>
+          ) : (
+            <p class="pay-soon" data-pay-placeholder>
+              <strong>The payment button is being set up.</strong> Please check back soon.
+            </p>
+          )
+        }
+        <p class="pay-note">
+          Payments are handled securely by Razorpay. You choose the amount; UPI, cards and net banking work.
+        </p>
+      </div>
+
+      <p class="plain-note">
+        This is a voluntary contribution to the person who runs this site. It is not a charity donation and no tax
+        receipt is issued. See the <a href="/refunds/">refunds</a>, <a href="/terms/">terms</a> and <a href="/privacy/">privacy</a> pages.
+      </p>
+
+      <h2>Other ways to help</h2>
+      <p>
+        You can also help by <a href="/share/">sharing an update</a>: a competition, scholarship or deadline students
+        should hear about, or a date on this site that has changed. Telling a friend about the site helps too.
+      </p>
+
+      <p>Thank you for reading, and for any support you give. Questions? <a href="/contact/">Get in touch</a>.</p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .support .lead {
+    font-size: 1.12rem;
+  }
+  .pay-box {
+    margin: 1.6rem 0;
+    padding: 1.3rem 1.2rem;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--gold);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+  .pay-form {
+    margin: 0 0 0.6rem;
+  }
+  .pay-soon {
+    margin: 0 0 0.6rem;
+  }
+  .pay-note,
+  .plain-note {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    margin: 0;
+  }
+  .plain-note {
+    margin-top: 1rem;
+    padding-left: 0.8rem;
+    border-left: 3px solid var(--border);
+  }
+</style>
