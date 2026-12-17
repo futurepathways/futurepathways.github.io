@@ -104,7 +104,7 @@ export const mainNav: NavItem[] = [
 // Part B links (16 Dec 2026): in the top bar on desktop, at the end of the menu panel on phones, so the menu row stays one line.
 export const extraNav: NavItem[] = [
   { label: 'Share an update', path: '/share/' },
-  { label: 'Support', path: '/support/' },
+  { label: 'Support site', path: '/support/' },
 ];
 // "Browse all tags" now lives in the footer and on every tag chip, so the menu stays on one row.
 
