@@ -21,7 +21,7 @@ export const site = {
   bingVerification: '',
   // Part B, PRD-ShortLinks-and-Support (16 Dec 2026). Both are public values, safe in the repo; never put a key secret here.
   // Razorpay Payment Button ID ("pl_..."), from a live-mode button where the payer chooses the amount. Empty = placeholder.
-  razorpayButtonId: '',
+  razorpayButtonId: 'pl_UCzMKMGRDMMYBn', // live Donations-type button 'Support Future Pathways' (Madan, 17 Dec 2026)
   // Web3Forms access key for the "Share an update" form (public by design). Empty = the form shows "not active yet".
   web3formsKey: '00102c06-02e5-498f-a8df-92f5e91b1403', // same key as the portfolio contact form (Madan, 16 Dec 2026)
 } as const;
